@@ -10,7 +10,7 @@ export interface InteractiveNeuralVortexProps {
 
 const InteractiveNeuralVortex: React.FC<InteractiveNeuralVortexProps> = ({
   title = 'Sharpen Every Prompt, Locally.',
-  subtitle = 'A lightweight 0.8B local AI that upgrades vague wording into clear, directional prompts as you type—without leaving your laptop.',
+  subtitle = 'Prompter v1 is a lightweight local model that turns vague wording into clear, directional prompts as you type—without leaving your laptop.',
   ctaLabel = 'See Examples',
   ctaHref = '#examples',
   children,
@@ -82,9 +82,9 @@ const InteractiveNeuralVortex: React.FC<InteractiveNeuralVortexProps> = ({
         noise += pow(noise, 10.);
         noise = max(.0, noise - .5);
         noise *= (1. - length(vUv - .5));
-        color = vec3(0.5, 0.15, 0.65);
-        color = mix(color, vec3(0.02, 0.7, 0.9), 0.32 + 0.16 * sin(2.0 * u_scroll_progress + 1.2));
-        color += vec3(0.15, 0.0, 0.6) * sin(2.0 * u_scroll_progress + 1.5);
+        color = vec3(0.05, 0.48, 0.50);
+        color = mix(color, vec3(0.92, 0.66, 0.34), 0.34 + 0.16 * sin(2.0 * u_scroll_progress + 0.6 * t + 1.2));
+        color += vec3(0.04, 0.24, 0.32) * sin(2.0 * u_scroll_progress + 1.5);
         color = color * noise;
         gl_FragColor = vec4(color, noise);
       }
@@ -208,23 +208,27 @@ const InteractiveNeuralVortex: React.FC<InteractiveNeuralVortexProps> = ({
   }, [])
 
   return (
-    <div className="relative min-h-screen flex flex-col items-center overflow-x-hidden font-sans bg-[#05030a] text-white">
+    <div className="relative min-h-screen flex flex-col items-center overflow-x-hidden font-sans bg-[#050c11] text-[#f3f7f6]">
       <canvas
         ref={canvasRef}
         id="neuro"
         aria-hidden="true"
         className="fixed inset-0 w-full h-full pointer-events-none opacity-95 z-0"
       />
+      <div
+        aria-hidden="true"
+        className="fixed inset-0 pointer-events-none hero-scrim z-[1]"
+      />
 
-      <section className="flex flex-col items-center justify-center min-h-screen w-full px-6 z-10">
-        <div className="max-w-2xl w-full outline-style rounded-3xl px-8 py-14 text-center backdrop-blur-md animate-seq">
-          <h1 className="geist-heading geist-h1 mb-5">{title}</h1>
-          <p className="geist-heading geist-h2 mb-9 text-white/70 max-w-xl mx-auto">
+      <section className="relative flex flex-col items-center justify-center min-h-screen w-full px-6 z-10">
+        <div className="max-w-3xl w-full text-center animate-seq">
+          <h1 className="hero-headline mb-7">{title}</h1>
+          <p className="hero-subtitle mb-11 max-w-[52ch] mx-auto">
             {subtitle}
           </p>
           <a
             href={ctaHref}
-            className="inline-block px-8 py-4 rounded-xl outline-btn font-medium text-white no-underline"
+            className="inline-flex items-center justify-center px-9 py-4 rounded-full hero-cta no-underline"
           >
             {ctaLabel}
           </a>
