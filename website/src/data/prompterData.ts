@@ -9,10 +9,10 @@ export interface StageMeta {
 }
 
 export const STAGES: readonly StageMeta[] = [
-  { index: 0, letter: '( A )', counter: '[ 001.004 ]', navLabel: 'overview', id: 'overview' },
-  { index: 1, letter: '( B )', counter: '[ 002.004 ]', navLabel: 'iris core', id: 'core' },
-  { index: 2, letter: '( C )', counter: '[ 003.004 ]', navLabel: 'examples', id: 'examples' },
-  { index: 3, letter: '( D )', counter: '[ 004.004 ]', navLabel: 'local setup', id: 'setup' },
+  { index: 0, letter: '( A )', counter: '[ 001.004 ]', navLabel: 'Overview', id: 'overview' },
+  { index: 1, letter: '( B )', counter: '[ 002.004 ]', navLabel: 'Iris Core', id: 'core' },
+  { index: 2, letter: '( C )', counter: '[ 003.004 ]', navLabel: 'Examples', id: 'examples' },
+  { index: 3, letter: '( D )', counter: '[ 004.004 ]', navLabel: 'Local Setup', id: 'setup' },
 ] as const
 
 export type ExampleMode =
@@ -165,94 +165,100 @@ export const PROMPTER_EXAMPLES: readonly PromptExample[] = [
   },
 ] as const
 
+export interface StageStrandAnchor {
+  dxS: number
+  dyS: number
+  cardSide: 'left' | 'right'
+}
+
 export interface InspectionNode {
   id: string
-  tag: string
   title: string
   metric: string
   explanation: string
-  anchorX: number // normalized 0..1
-  anchorY: number // normalized 0..1
-  cardSide: 'left' | 'right'
+  chips?: readonly string[]
+  /** Exact projected offsets in S-units so every hotspot sits directly ON the yellow 3D strands */
+  anchors: Partial<Record<StageIndex, StageStrandAnchor>>
 }
 
 export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
   {
-    id: 'token-masker',
-    tag: '[ NODE_01 ]',
-    title: 'Protected-Token Masker',
-    metric: '100.0% LOCKED',
+    id: 'mode-router',
+    title: '8-Mode Instant Router',
+    metric: '0 MODEL SWAPS',
     explanation:
-      'Deterministically shields inline code, file paths, URLs, and quoted strings before inference—raising preservation from 44.4% to 100.0%.',
-    anchorX: 0.25,
-    anchorY: 0.27,
-    cardSide: 'left',
+      'Switch rewriting styles on the fly without reloading weights—one compact local file adapts to every task.',
+    chips: ['Normal', 'Technical', 'Concise', 'Diagnostic', 'Formal', 'Spec', 'Polish', 'Advanced'],
+    anchors: {
+      0: { dxS: 0.075, dyS: -0.145, cardSide: 'right' },
+      1: { dxS: 0.0, dyS: -0.271, cardSide: 'right' },
+    },
+  },
+  {
+    id: 'token-masker',
+    title: 'Protected-Token Masker',
+    metric: '100% LOCKED',
+    explanation:
+      'Shields inline code, file paths, URLs, and quoted error strings before inference—raising preservation from 44.4% to 100.0%.',
+    anchors: {
+      0: { dxS: 0.032, dyS: -0.255, cardSide: 'left' },
+      1: { dxS: -0.142, dyS: -0.245, cardSide: 'left' },
+    },
   },
   {
     id: 'lora-targets',
-    tag: '[ NODE_02 ]',
     title: '12-Layer LoRA Specialist',
-    metric: '2,250 TRAIN PAIRS',
+    metric: '2,250 PAIRS',
     explanation:
-      'Fine-tuned across 12 attention, MLP, and gated projection modules on 2,250 curated prompt-upgrade pairs plus 250 validation checks.',
-    anchorX: 0.75,
-    anchorY: 0.27,
-    cardSide: 'right',
+      'Fine-tuned across 12 attention, MLP, and gated projection layers on 2,250 curated prompt-upgrade pairs plus 250 validation checks.',
+    anchors: {
+      0: { dxS: 0.135, dyS: 0.01, cardSide: 'left' },
+      1: { dxS: 0.214, dyS: -0.167, cardSide: 'right' },
+    },
   },
   {
     id: 'perplexity-drop',
-    tag: '[ NODE_03 ]',
     title: 'Perplexity Compression',
     metric: '22.23 → 9.99',
     explanation:
       'Two epochs of specialist training cut validation perplexity by 55.1% and dropped validation loss from 3.1016 to 2.3010.',
-    anchorX: 0.18,
-    anchorY: 0.50,
-    cardSide: 'left',
+    anchors: {
+      0: { dxS: 0.205, dyS: 0.145, cardSide: 'right' },
+      3: { dxS: 0.215, dyS: -0.185, cardSide: 'right' },
+    },
   },
   {
     id: 'local-footprint',
-    tag: '[ NODE_04 ]',
     title: 'Q4_K_M Laptop Footprint',
     metric: '509.9 MB GGUF',
     explanation:
-      'Quantized into a single 509.9 MB weight file engineered to run offline on standard 8 GB RAM CPU-only laptops without a GPU.',
-    anchorX: 0.82,
-    anchorY: 0.50,
-    cardSide: 'right',
+      'Quantized into a single 509.9 MB file engineered to run completely offline on standard 8 GB RAM CPU-only laptops.',
+    anchors: {
+      0: { dxS: 0.175, dyS: 0.245, cardSide: 'left' },
+      1: { dxS: 0.265, dyS: 0.056, cardSide: 'right' },
+      3: { dxS: -0.215, dyS: 0.195, cardSide: 'left' },
+    },
   },
   {
     id: 'signal-density',
-    tag: '[ NODE_05 ]',
     title: 'Zero-Filler Signal Density',
-    metric: '49.9 → 27.8 WORDS',
+    metric: '-44.3% WORDS',
     explanation:
-      'Compresses bloated preambles and conversational refusals by 44.3% into crisp, directional prompts with 100% filler-free output.',
-    anchorX: 0.25,
-    anchorY: 0.73,
-    cardSide: 'left',
+      'Strips bloated preambles and conversational refusals down to crisp, directional prompts with 100% filler-free output.',
+    anchors: {
+      1: { dxS: -0.136, dyS: 0.235, cardSide: 'left' },
+    },
   },
   {
     id: 'decode-profile',
-    tag: '[ NODE_06 ]',
     title: 'Deterministic Decode Profile',
-    metric: 'TEMP 0.2 · TOP_P 0.9',
+    metric: 'TEMP 0.2',
     explanation:
-      'Low-temperature decoding with a 1.15 repeat penalty and ChatML stop tokens keeps every rewrite sharp, bounded, and repeatable.',
-    anchorX: 0.75,
-    anchorY: 0.73,
-    cardSide: 'right',
-  },
-  {
-    id: 'mode-router',
-    tag: '[ NODE_07 ]',
-    title: '8-Mode Instant Router',
-    metric: '0 MODEL SWAPS',
-    explanation:
-      'Steers output across Normal, Advanced, Technical, Formal, Concise, Spec, Diagnostic, and Polish via compact system prompts.',
-    anchorX: 0.50,
-    anchorY: 0.21,
-    cardSide: 'right',
+      'Low-temperature decoding with a 1.15 repeat penalty and ChatML stop tokens keeps every rewrite sharp and repeatable.',
+    anchors: {
+      1: { dxS: 0.136, dyS: 0.235, cardSide: 'right' },
+      3: { dxS: 0.215, dyS: 0.195, cardSide: 'right' },
+    },
   },
 ] as const
 
@@ -261,13 +267,40 @@ export interface BenchmarkRow {
   before: string
   after: string
   delta: string
+  fillPct: number
+  featured?: boolean
 }
 
 export const BENCHMARK_ROWS: readonly BenchmarkRow[] = [
-  { metric: 'Protected Tokens', before: '44.4%', after: '100.0%', delta: '+55.6%' },
-  { metric: 'Validation Perplexity', before: '22.23', after: '9.99', delta: '-55.1%' },
-  { metric: 'Avg Output Length', before: '49.9 w', after: '27.8 w', delta: '-44.3%' },
-  { metric: 'Filler-Free Output', before: '100%', after: '100%', delta: 'HELD' },
+  {
+    metric: 'Protected Tokens',
+    before: '44.4%',
+    after: '100.0%',
+    delta: '+55.6%',
+    fillPct: 100,
+    featured: true,
+  },
+  {
+    metric: 'Validation Perplexity',
+    before: '22.23',
+    after: '9.99',
+    delta: '-55.1%',
+    fillPct: 82,
+  },
+  {
+    metric: 'Avg Output Length',
+    before: '49.9 w',
+    after: '27.8 w',
+    delta: '-44.3%',
+    fillPct: 68,
+  },
+  {
+    metric: 'Filler-Free Output',
+    before: '100%',
+    after: '100%',
+    delta: 'HELD',
+    fillPct: 100,
+  },
 ] as const
 
 export const OLLAMA_SETUP_COMMANDS = [
