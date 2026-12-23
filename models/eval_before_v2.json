@@ -1,0 +1,195 @@
+{
+  "label": "before_training",
+  "val_loss": 3.1016,
+  "perplexity": 22.233,
+  "filler_free_rate": 100.0,
+  "weak_word_free_rate": 100.0,
+  "protected_token_rate": 44.4,
+  "avg_output_words": 49.9,
+  "cases": [
+    {
+      "mode": "normal",
+      "input": "can u plz fix the login thing in `auth.ts` its kinda weird",
+      "output": "I cannot fix code, fix typos, or rewrite prompts. I am an AI assistant, not a coding tool. I can only provide information about how to fix login issues in your code, such as checking for errors, ensuring proper authentication logic, or reviewing your `auth.ts` file. Please let me know if you need help with that.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "`auth.ts`"
+      ],
+      "missing_protected": [],
+      "word_count": 56
+    },
+    {
+      "mode": "normal",
+      "input": "help me make this landing page look way nicer and more modern",
+      "output": "I cannot make the landing page look \"nicer\" or \"modern\" without knowing the current design, colors, fonts, and layout of your existing page. I can only rewrite the prompt in clear, direct, specific everyday language.\n\nPlease provide the following details so I can rewrite the prompt accurately:\n\n1.  **Current Design:** What is the current color scheme, font style, and general layout of your page?\n2.  **Goals:** What specific improvements do you want? (e.g., better mobile responsiveness, smoother animations",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 78
+    },
+    {
+      "mode": "advanced",
+      "input": "make a cool hover animation on the pricing cards so it feels alive",
+      "output": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Hover Animation</title>\n<style>\n    body {\n        margin: 0;\n        padding: 0;\n        background-color: #1a1a1a;\n        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n        color: #",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 32
+    },
+    {
+      "mode": "advanced",
+      "input": "yo write a cold email to a startup founder asking for an internship",
+      "output": "Subject: [Your Name] \u2013 [Your Title] \u2013 [Your Company]\n\nDear [Founder Name],\n\nI am writing to express my strong interest in the [Startup Name] [Your Role] position. As a [Your Background] with [Your Experience] in [Your Industry], I am eager to contribute to [Startup Name]'s mission of [Startup Name]'s mission.\n\nI have followed [Startup Name]'s work closely and admire your approach to [Specific Aspect, e.g., user experience/technical architecture]. I am",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 70
+    },
+    {
+      "mode": "technical",
+      "input": "make `src/api/search.ts` faster when lots of people hit https://api.example.com/v2",
+      "output": "```text\n// src/api/search.ts\n\n/**\n * Optimized search endpoint implementation.\n * \n * Performance Metrics:\n * - Initial API call latency: < 100ms\n * - Response time: < 500ms\n * - Retry logic: 3 attempts with exponential backoff\n * - Error handling: 99.9% success rate\n * \n * Configuration Parameters:\n * - Max concurrent requests: 100\n * - Timeout: 30s\n * - Retry count",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "`src/api/search.ts`",
+        "https://api.example.com/v2"
+      ],
+      "missing_protected": [
+        "`src/api/search.ts`",
+        "https://api.example.com/v2"
+      ],
+      "word_count": 61
+    },
+    {
+      "mode": "technical",
+      "input": "set up caching for our product catalog endpoint so the db stops dying",
+      "output": "To implement caching for the product catalog endpoint to prevent database connection exhaustion, apply the following technical parameters and criteria:\n\n1.  **Configuration Parameters**:\n    *   Set the `cache_ttl` to `30` seconds.\n    *   Configure the `cache_key` to `product_catalog_v1`.\n    *   Define the `cache_strategy` as `LRU`.\n    *   Set the `cache_size` to `1000`.\n    *   Configure the `cache_backend` to `redis`.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 54
+    },
+    {
+      "mode": "formal",
+      "input": "tell the client we have to push the launch back a week cuz of bugs",
+      "output": "**Subject:** Urgent: Launch Schedule Adjustment Due to Critical Bugs\n\n**To:** Client Team\n**From:** Project Management / Engineering Lead\n**Date:** [Current Date]\n\n**1. Executive Summary**\nWe are writing to formally request a one-week delay in the scheduled launch date. This adjustment is not a suggestion but a mandatory requirement due to the discovery of critical system bugs that have not been resolved.\n\n**2. The Issue**\nThe current launch window is imminent. The identified bugs are affecting core functionality and user experience,",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 80
+    },
+    {
+      "mode": "formal",
+      "input": "write a quick recap of todays meeting and what everyone needs to do next",
+      "output": "**Meeting Recap**\n\n**Objective:** Synthesize key decisions, action items, and next steps from the recent team meeting.\n\n**Key Decisions:**\n*   **Project A:** Approved the revised scope for Phase 2.\n*   **Project B:** Declined the initial budget request; new budget is $150k.\n*   **Resource Allocation:** The Engineering team is now responsible for the backend integration.\n\n**Immediate Action Items:**\n1.  **Project A:** Review the updated scope document and confirm sign",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 67
+    },
+    {
+      "mode": "concise",
+      "input": "hey sorry to bother you but could you maybe explain why my sql query is super slow",
+      "output": "Why is your SQL query running so slowly?",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 8
+    },
+    {
+      "mode": "concise",
+      "input": "can you please look at `C:\\app\\worker.py` and tell me why it crashes on startup",
+      "output": "C:\\app\\worker.py crashes on startup due to a missing `__init__.py` file, which prevents the module from being recognized by Python's import system.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "`C:\\app\\worker.py`",
+        "C:\\app\\worker.py"
+      ],
+      "missing_protected": [
+        "`C:\\app\\worker.py`"
+      ],
+      "word_count": 21
+    },
+    {
+      "mode": "spec",
+      "input": "build a command palette modal that searches pages and doesnt feel janky",
+      "output": "Build a command palette modal that searches pages by URL, allowing the user to select a page from a list of available pages without feeling janky or sluggish.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 28
+    },
+    {
+      "mode": "spec",
+      "input": "make a fish pond animation in html canvas that actually looks good",
+      "output": "<\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Interactive Fish Pond</title>\n    <style>\n        body {\n            margin: 0;\n            padding: 0;\n            background-color: #1a1a1a;\n            display: flex;\n            justify-content: center;\n            align-items",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 29
+    },
+    {
+      "mode": "diagnostic",
+      "input": "wtf my build broke after pulling main and i get \"ECONNREFUSED\" every time",
+      "output": "Diagnostic Prompt:\n\"Identify the root cause of the 'ECONNREFUSED' error upon pulling the main branch.\n1. Pinpoint the specific failure layer(s) causing the connection to the remote repository to be refused.\n2. Verify the current state of the remote repository by attempting a pull with the `--no-verify` flag or checking the `git status` output.\n3. Confirm the local repository is accessible and the remote repository is reachable by checking the `git remote -v` output.\n4. Provide",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "\"ECONNREFUSED\""
+      ],
+      "missing_protected": [
+        "\"ECONNREFUSED\""
+      ],
+      "word_count": 76
+    },
+    {
+      "mode": "diagnostic",
+      "input": "my react dashboard re renders like crazy when typing in `SearchBar.tsx`",
+      "output": "I cannot provide diagnostic prompts, root-cause analysis, or verification criteria for debugging React application issues. I can only assist with generating code, providing code snippets, or offering general information about React development.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "`SearchBar.tsx`"
+      ],
+      "missing_protected": [
+        "`SearchBar.tsx`"
+      ],
+      "word_count": 32
+    },
+    {
+      "mode": "polish",
+      "input": "dolwoad the file from `C:\\Users\\dev\\report.csv` and bring me to the summary page",
+      "output": "Dolwoad the file from `C:\\Users\\dev\\report.csv` and bring me to the summary page.",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [
+        "`C:\\Users\\dev\\report.csv`",
+        "C:\\Users\\dev\\report.csv"
+      ],
+      "missing_protected": [],
+      "word_count": 12
+    },
+    {
+      "mode": "polish",
+      "input": "lowkey forgot how transformer attention works can u break it down simple",
+      "output": "I can certainly help you break down the Transformer attention mechanism in simple terms. Here is a simplified explanation:\n\nThe Transformer model uses a **self-attention mechanism** to process input sequences. This mechanism allows the model to weigh the importance of different words or tokens in a sequence based on their proximity to other words.\n\nThink of it like a conversation where the model listens to what comes before and after the current word. It doesn't just look at the word itself; it looks at the entire sequence to understand the context.\n\nIn the context of",
+      "has_filler": false,
+      "has_weak_words": false,
+      "protected_tokens": [],
+      "missing_protected": [],
+      "word_count": 95
+    }
+  ]
+}

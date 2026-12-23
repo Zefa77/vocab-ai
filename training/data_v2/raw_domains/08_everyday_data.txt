@@ -1,0 +1,325 @@
+hey can u help me fix this VLOOKUP that keeps spitting out "#N/A" even tho the names match
+whats an easy way to split first and last names in google sheets without breaking stuff
+my budget_2026.xlsx file has "#REF!" everywhere after i deleted one tab how do i undo that
+highlight duplicate emails in column B pls
+why does excel turn my product codes like 00451 into 451 every time i open the csv
+can u write a simple SUMIFS that only counts paid invoices from last month
+idk why my pivot table wont group dates by month it just leaves them as weird text
+whats the fastest way to merge three messy tabs in sheets into one clean list
+help me make sense of this huge sales_2026.csv file it has like 40 columns and half are blank
+freeze top two rows in excel pls
+my google sheet is lagging like crazy whenever i add new rows any easy fix
+need a formula to pull the latest price from another tab based on sku and date
+can u show me how to remove extra spaces and weird line breaks from pasted addresses in sheets
+why is XLOOKUP giving me "#VALUE!" when i try to match two columns together
+whats a good cheap way to track shared apartment expenses without using a super complicated app
+hey how do i get excel to stop auto formatting fractions like 3/4 into march 4th
+i got C:\Users\me\Downloads\bank_export.csv and all the negative numbers have parentheses around them pls help clean up
+simple query to find customers who bought twice in january but never came back in feb
+why is my sql join duplicating rows like crazy when i link orders to order_items
+can u help me write a quick python script to combine all csvs in one folder
+how do i convert unix timestamps in my export_data.csv into normal readable dates in sheets
+need a clean way to group ages into buckets like 18-24 and 25-34 in sql
+tbh i barely know postgres how do i see which tables are taking up all the disk space
+whats the easiest way to strip dollar signs and commas out of a price column before importing
+my pandas script keeps throwing unicode decode error on C:\Users\me\Desktop\survey_results.csv idk why
+can u look at why my COUNTIF ignores cells that clearly have the word pending in them
+need a quick regex or formula to grab just the domain name from a bunch of messy urls
+how do i calculate percent change month over month in google sheets without dividing by zero errors
+why does my chart in excel skip empty days instead of showing zero on the line
+easy way to dedupe a mailing list of 8000 rows keeping the newest signup date
+hey can u turn this messy sql query into something readable with CTEs instead of nested subqueries
+my vlookup works on half the sheet and gives "#NAME?" on the rest what did i typo
+whats a simple way to compare two columns in excel and spit out whats missing from list two
+how do i export a google sheet tab straight to pdf without cutting off the last two columns
+need help cleaning up phone numbers in leads_final_v3.csv so they all look the same
+why is my SQLite query super slow when filtering by created_at on 2 million rows
+can u give me a quick formula for weighted average grade in sheets pls
+how do i make a dropdown menu in excel that changes options based on the first dropdown
+tbh i messed up my formulas and now i have circular reference warnings popping up nonstop
+easy way to pull exchange rates automatically into google sheets for eur and gbp
+why does power query keep failing on step 3 when the column header changed slightly
+need a quick python snippet to find rows where total doesnt equal price times quantity in orders_2025.csv
+how do i conditionally format an entire row red if the due date already passed
+whats the best way to unpivot 12 monthly columns into one date column in excel
+can u help me make a simple monthly budget template that tracks needs wants and savings automatically
+idk where all my paycheck goes every month can u help me categorize transactions from checking_jan.csv
+whats a realistic grocery budget for two people trying to eat decent without buying fancy organic stuff
+need a quick way to figure out if refinancing my car loan actually saves money after fees
+how do i split a group trip bill fairly when some people stayed 2 nights and others stayed 4
+tbh im terrible at saving money whats a dead simple system that doesnt feel like a punishment
+should i pay off my 6 percent student loan faster or put extra cash into a high yield savings
+help me figure out how much tax to set aside from freelance gigs so i dont get wrecked in april
+whats an easy way to track credit card rewards without making a whole spreadsheet hobby out of it
+can u tell me if this 0 percent apr balance transfer offer actually makes sense for 4k debt
+my electric bill doubled last month and idk what changed how do i figure out whats eating power
+quick meal prep ideas for work lunches that dont taste soggy by thursday
+i have chicken thighs spinach half a lemon and stale rice what can i make for dinner tonight
+whats a good cheap high protein breakfast i can make in under 10 mins before work
+my homemade chili came out way too salty how do i fix it without ruining the flavor
+need simple dinner ideas for a picky 7 year old that arent just chicken nuggets again
+how do i sub buttermilk in pancakes if i only have regular milk and vinegar or lemon juice
+whats the easiest way to cook salmon in an air fryer so it stays juicy inside
+can u build me a 5 day grocery list under 70 bucks for one person who hates leftovers
+why does my pasta sauce always taste kinda watery even after simmering for 20 mins
+need a quick marinade for pork chops using normal pantry stuff nothing weird
+how long can cooked ground beef actually stay in the fridge before it gets sketchy
+whats a good vegetarian potluck dish that travels well and wont turn weird at room temp
+my sourdough starter looks dead and smells like nail polish remover is it salvageable or trash
+crispy roasted broccoli without getting mushy
+can u scale this banana bread recipe down for a tiny loaf pan without messing up the eggs
+hey my windows 11 laptop fan goes crazy every time i open chrome with like 8 tabs
+C:\Users\me\AppData\Local\Temp is taking up 45gb is it safe to just delete everything in there
+why does my macbook keep asking for my icloud password three times a day
+how do i stop windows update from rebooting my pc while im in the middle of rendering
+my bluetooth headphones connect to my pc fine then drop sound every 10 minutes pls help
+whats a simple free tool to batch rename 300 vacation photos by the date taken
+my external hard drive shows up in disk management on windows but has no drive letter idk what to do
+how do i free up space on a 256gb macbook when "System Data" is eating like 90 gigs
+why is outlook search completely broken
+can u walk me through setting up a simple scheduled backup to my nas without buying software
+my laptop screen randomly flickers black for half a second when plugged into my monitor
+how do i turn off all the annoying startup apps slowing down windows boot time
+accidentally deleted a whole folder on mac and emptied trash any chance of getting it back
+why does copying files to my usb stick crawl at 2 mb per second after the first gigabyte
+whats the easiest way to move all my chrome passwords and bookmarks to a new pc
+hey my iphone storage is full even after deleting tons of photos what else is hogging it
+how do i stop android from killing my podcast app in the background when the screen locks
+my home wifi drops in the bedroom every night around 9pm is my router dying or is it interference
+whats a simple way to share large 2gb videos from iphone to a friend on android without ruining quality
+why do my airpods keep switching back to my ipad when im trying to take a call on my phone
+can u help me set up pihole or a simple ad blocker on my home network without breaking streaming apps
+my android phone battery drains 30 percent overnight just sitting on the nightstand
+how do i turn off that annoying ai summary thing on my new samsung keyboard
+iphone bottom touchscreen keeps freezing up
+whats the best way to scan old paper receipts into searchable pdfs using just my phone
+why does my chromecast keep disconnecting from spotify after two songs
+need a good cheap mesh wifi system for a two story house with thick plaster walls
+whats the actual difference between the base ipad and ipad air for just reading and light notes
+looking for a reliable laser printer under 200 bucks that doesnt pull shady ink subscription tricks
+best one between garmin and apple watch if i mostly just run 3 times a week and hate charging daily
+should i buy a refurbished thinkpad or a brand new budget laptop around 500 dollars for school
+need recommendations for decent noise cancelling earbuds under 100 that dont hurt small ears
+whats a solid 27 inch monitor for coding and occasional gaming without paying oled prices
+are those cheap standing desk frames on amazon actually sturdy or do they wobble when typing
+help me pick between an induction range and a normal glass top electric stove for a small kitchen
+whats a good cheap dashcam that doesnt melt in texas summer heat
+trying to pick a starter espresso machine under 400 that isnt a nightmare to clean
+my kitchen sink drains super slow even after using drano twice whats the next easy step
+why is my car making a faint clicking noise only when i turn sharp left into a driveway
+toilet keeps running for 10 seconds every half hour is that just the flapper needing replacement
+my check engine light came on right after getting gas could it literally just be a loose gas cap
+how do i patch a quarter sized drywall hole left by an anchor without it looking lumpy
+garage door goes down halfway then reverses back up even when nothing is in the way
+ac blows cool air in the morning then feels lukewarm around 4pm when its hot outside
+noticed a musty smell from my front load washing machine how do i clean the gasket and filter properly
+car battery died twice this month after sitting two days is it the battery or alternator
+best way to get stubborn hard water stains off a glass shower door without scratching it
+planning a 4 day trip to chicago in october whats a chill itinerary without overpacking every hour
+how do i pack for 8 days in japan with only a carry on backpack and still have room for snacks
+need gift ideas for my dad who says he doesnt want anything and mostly just grills and reads history
+whats a thoughtful under 40 dollar housewarming gift that isnt another scented candle
+going to lisbon for the first time any neighborhood recs for staying somewhere walkable but quiet at night
+help me pick a funny but not cringe white elephant gift around 25 bucks for an office party
+how early do i actually need to get to newark airport for an early tuesday morning domestic flight
+can u summarize these messy meeting notes into 5 clear action items and who owns each one
+turn this rambling voice memo transcript into a polite quick email to my landlord about the leaky faucet
+whats an easy way to automate renaming downloaded pdf invoices every friday on windows
+can u write a simple applescript or shortcut to resize screenshots in ~/Desktop/screens down to 1200px wide
+i keep getting the same 5 customer questions by email how can i set up quick reusable replies in gmail
+help me clean up my rough notes from a 1 hour podcast into a short bullet summary i can skim later
+need a google sheets formula to count how many days left until each deadline skipping weekends
+why does my csv export open in one giant column A with semicolons instead of splitting cleanly
+can u fix this messy INDEX MATCH formula it keeps pulling the row right below the one i want
+whats a quick sql query to find duplicate user accounts that share the same phone number
+my expenses_q1.xlsx keeps throwing "#DIV/0!" in the margin column how do i hide that cleanly
+easy way to combine first name middle initial and last name in excel without extra spaces when middle is blank
+why did pandas turn my zip codes into floats like 90210.0 when reading customers.csv
+can u help me write a simple macro or script to export each excel sheet tab as its own csv
+how do i find which rows in table_a dont exist in table_b in mysql without timing out
+my pivot table grand total is wrong because the source column has calculated percentages in it
+tbh i have no clue how to read this JSON file C:\Users\me\Downloads\api_dump.json can u turn it into a flat csv
+whats the easiest way to lock certain formula cells in google sheets so coworkers stop breaking them
+how do i calculate running total balance down a bank statement column in sheets
+need a quick query to get top 5 selling products per category in postgres
+why does excel say "We found a problem with some content" every time i open report_final.xlsx
+can u help me build a simple savings tracker for an emergency fund with a target date
+is it dumb to keep 15k sitting in a regular checking account earning basically zero interest
+whats a simple way to check if a meal delivery box is actually cheaper than groceries for one person
+how do i meal prep salads for the week without the lettuce turning slimy by wednesday
+my baked chicken breast always turns out dry and chalky what temperature and time should i actually use
+easy way to thicken beef stew right before serving without making weird flour lumps
+whats a good quick side dish for tacos besides plain rice and canned beans
+how do i season a cast iron skillet from scratch if rust spots showed up after someone washed it
+can u help me debug why my windows pc takes 40 seconds to wake up from sleep mode
+my mac keeps popping up "disk not ejected properly" even tho the drive is still plugged in
+whats the fastest way to convert 60 heic photos from iphone into jpgs on windows 11
+why is my home internet slow on just my desktop while my phone gets 300 mbps right next to it
+need a quick way to stop my android phone from auto downloading huge videos in whatsapp groups
+whats a good reliable portable ssd for editing 4k videos straight off the drive without dropping frames
+my fridge is making a buzzing rattle sound from the back bottom area should i unplug and vacuum the coils
+car ac smells kinda sour like dirty socks for the first 30 seconds after turning it on
+planning a cheap weekend road trip from austin where can we go within 3 hours that has good food
+need a last minute birthday gift idea for my sister who just moved into her first apartment
+can u turn these scattered bullet points from my notebook into a clean 1 page project brief
+whats an easy free way to watch a folder and auto move downloaded zip files into C:\Users\me\Archives
+hey why does google sheets say "#N/A" "Did not find value" when i clearly see the id in column A
+how do i make a quick sparkline chart inside one cell in google sheets to show weekly trends
+my inventory_march.csv has trailing spaces after half the skus whats the fastest way to trim the whole sheet
+can u write a simple SQL query to calculate 7 day rolling average of daily signups
+why does excel refuse to sum a column of numbers i pasted from a webpage even after changing format to number
+need an easy way to pull just the numbers out of strings like "Order #8492 - Paid" in sheets
+C:\Users\me\Documents\tax_2025.xlsx takes forever to calculate every edit how do i find which formula is the culprit
+how do i write an IF statement with three conditions in excel without nesting a huge ugly mess
+my postgres query works fine in dev but times out on prod when sorting by last_login desc
+whats a simple python one liner or script to split a 500mb csv into smaller 50mb chunks
+why does IMPORTRANGE in google sheets get stuck on "Loading..." forever after i added more rows
+can u help me make sense of why my funnel conversion rate jumped to 120% in analytics_export.csv
+easy way to highlight weekends gray in a daily schedule sheet automatically
+how do i join two tables in sql when one has lowercase emails and the other has mixed case
+my VLOOKUP keeps returning the wrong match because the table isnt sorted and i forgot FALSE at the end right
+whats a quick way to count unique customers per month in excel without using a helper column
+why did my sql UPDATE change way more rows than i expected good thing i didnt commit yet
+can u show me how to make a clean two axis chart in sheets for revenue vs order count
+tbh my data in raw_leads.xlsx has dates in like 4 different formats how do i standardize them all
+need a simple formula to check if a cell contains any word from a list of banned keywords
+how do i stop excel from recalculating random numbers every single time i type in another cell
+whats an easy way to track irregular yearly bills like car insurance and amazon prime in a monthly budget
+trying to figure out if buying a used honda civic with 90k miles makes more sense than leasing cheap
+can u help me spot obvious subscriptions im wasting money on from my bank_2026_q1.csv
+how much house can i actually afford on 85k salary without ending up house poor
+whats a simple method for dividing household chores and bills with a partner who makes way more than me
+why did my tax refund shrink so much this year when my paycheck barely changed
+need a quick rule of thumb for whether extended warranties on appliances are ever worth it
+how do i make cheap ramen taste way better using eggs scallions and whatever condiments i have
+whats an easy slow cooker recipe i can dump in before work and eat at 6pm without mushy veggies
+my homemade pizza dough keeps shrinking back when i try to stretch it out on the counter
+can u give me 4 fast weeknight dinners that all reuse the same rotisserie chicken
+how do i keep fresh cilantro and parsley from turning into black slime in the fridge after 3 days
+whats a good dairy free swap for heavy cream in creamy pasta sauce that doesnt taste like coconut
+quick seasoning mix for roasted potatoes
+why did my chocolate chip cookies spread out flat like pancakes on the baking sheet
+easy way to peel hard boiled eggs without ripping half the white off every time
+whats a decent cheap rice cooker that wont boil starchy water all over my counter
+my windows pc keeps waking up at 3am by itself how do i check what device is triggering it
+can u help me fix this weird bug where copy paste stops working on windows until i restart explorer
+how do i batch convert 20 docx files in C:\Users\me\Documents\contracts into pdfs without opening each one
+my macbook trackpad click feels stuck or super stiff randomly is there a quick fix before apple store
+why does discord make all my other windows audio super quiet whenever someone talks
+whats the safest way to wipe an old laptop before selling it on facebook marketplace
+my mouse cursor freezes for 2 seconds every minute on windows 11 even with fresh batteries
+how do i see whats actually using my upload bandwidth right now on macos
+accidentally saved over an important spreadsheet on desktop is there a version history anywhere in windows
+why does my second monitor keep rearranging all my open windows every time it wakes from sleep
+can u give me a simple terminal command to find the 10 biggest folders eating space on my mac
+my iphone keeps autocorrecting normal words into weird all caps names how do i reset that
+whats an easy way to transfer photos off a cracked screen android phone if touch barely works
+why does my home wifi feel super fast on speedtest but websites still take 4 seconds to start loading
+how do i stop spam calendar invites from popping up on my iphone every week
+my smart tv apps are lagging terribly is adding a 30 dollar streaming stick better than buying a new tv
+can u help me figure out why my airtag keeps beeping at random times even when my phone is right there
+whats the easiest way to block sketchy scam texts on android without blocking real delivery alerts
+iphone charger keeps saying "Liquid Detected" even though the port is completely dry
+best budget mechanical keyboard under 80 bucks thats actually quiet enough for an office
+should i get a kindle paperwhite or just use an old tablet for reading books at night
+whats a good cheap webcam that doesnt make me look washed out on zoom calls
+trying to decide between airpods pro and sony xm5 earbuds mainly for noisy subway commutes
+need a solid cordless stick vacuum under 250 that handles dog hair on rugs without dying in a year
+whats the best budget air purifier for a dusty bedroom that doesnt need expensive proprietary filters
+should i repair my 6 year old washing machine for 300 bucks or just buy a basic new one
+loud bathroom fan motor replacement steps
+why is one radiator in my apartment ice cold while all the others are blazing hot
+car windshield fogs up nonstop inside whenever it rains even with defrost cranked up
+noticed tiny black ants coming through the baseboard by my kitchen window whats the best way to wipe them out
+my dishwasher leaves white chalky film on all the glasses lately is it hard water or too much soap
+weird scraping noise from front right wheel only when braking gently at low speed
+how do i stop my wooden front door from sticking every summer when humidity spikes
+planning a 5 day solo trip to mexico city any tips on safe neighborhoods and getting around easily
+whats a realistic carry on packing list for 10 days in scotland when the weather keeps changing
+need a good gift for my mom who loves gardening and tea but already has way too many mugs
+whats a solid anniversary gift idea when neither of us wants more clutter around the house
+trying to book cheap flights to europe in september when is actually the sweet spot to buy
+can u clean up these messy notes from a doctor appointment into questions i should ask next visit
+rewrite this blunt slack message so i sound helpful instead of annoyed at accounting
+whats a simple way to automatically save email attachments with "invoice" in the subject into google drive
+can u help me organize 50 random browser bookmarks and project ideas into simple categories
+my google sheet keeps throwing "#ERROR!" "Formula parse error" on a simple QUERY function pls spot the typo
+how do i do a case sensitive lookup in excel when regular VLOOKUP ignores uppercase vs lowercase
+need a quick sql query to find gaps in sequential invoice numbers in billing_2026.csv
+why does excel add a bunch of blank pages when i hit print preview on a tiny 1 page table
+whats the easiest way to calculate median ignoring zeros in google sheets
+C:\Users\me\Downloads\shopify_orders.csv has multiple items per order on separate rows how do i collapse to one row per order
+can u show me how to subtract two timestamps in sheets and show total hours like 36.5 instead of wrapping at 24
+my sql query returns NULL for the whole sum whenever one row has a null fee how do i avoid that
+easy way to turn a messy comma separated tag column into separate rows in python or excel
+why is my SUMPRODUCT formula giving "#VALUE!" just because one cell has text like "TBD"
+help me figure out a clean way to track reimbursable work expenses vs personal charges on one credit card
+whats a simple sanity check to see if my monthly grocery spending is actually normal for my city
+can u compare renting a 1br vs buying a small condo if i might move cities in 3 years
+my homemade fried rice always turns clumpy and mushy what am i doing wrong with the rice
+quick high fiber desk drawer snacks
+how do i save a soup that i accidentally made way too spicy with cayenne pepper
+whats an easy sheet pan dinner with sausage and veggies that needs zero babysitting
+why does my windows laptop battery drop from 25 percent straight to shutting off
+how do i stop adobe reader or edge from stealing pdf file associations after every update
+my mac spotlight search stopped finding apps i literally just installed how do i rebuild the index
+whats an easy way to share one keyboard and mouse between my work mac and personal windows pc
+my wifi printer goes offline every few days until i delete and readd it on windows 11
+how do i stop google photos from backing up screenshots and random meme downloads from reddit
+whats a good cheap surge protector or ups just to keep my router and modem alive during quick power blips
+should i buy an external blu ray drive or just a cheap usb dvd player to rip old family home videos
+my oven takes 25 minutes just to reach 350 degrees is the heating element going bad
+how do i get cat pee smell out of a hardwood floor seam before it ruins the wood forever
+car steering wheel shakes a bit only around 65 mph on the highway is that tire balance or alignment
+whats a good 3 day weekend road trip from seattle that isnt packed with tourists
+need a quick wedding gift idea for a couple who didnt make a registry and loves cooking
+can u turn this sloppy text dump from my phone notes into a clean packing checklist grouped by category
+whats a simple batch script or powershell command to delete empty folders inside C:\Users\me\Projects\scratch
+how do i automate pulling my weekly timesheet hours from a google sheet into a plain text summary every friday
+why does my excel file size blow up to 35mb when it only has 400 rows of text
+can u write a simple regex to validate messy US zip codes both 5 digit and 9 digit formats
+my sqlite database locked error keeps happening when two scripts read and write at the same time
+whats an easy way to make a progress bar inside a spreadsheet cell for project tasks
+how do i check if two columns in google sheets match ignoring extra spaces and capitalization
+need a quick sql query to get the most recent status for each ticket id without duplicates
+why does excel convert my CSV dates from DD/MM/YYYY to MM/DD/YYYY and scramble half the month
+how do i figure out how much emergency fund i actually need if my income changes every month
+whats a good cheap lunchbox thermos that actually keeps soup hot until 1pm
+my iced coffee always tastes watered down and weak compared to coffee shops how do i fix it at home
+easy way to roast chickpeas so they stay crunchy for more than two hours
+can u tell me why my windows bluetooth toggle completely disappeared from settings after sleep
+how do i stop one specific app on mac from opening automatically every time i reboot
+my iphone hotspot keeps disconnecting from my laptop after 5 minutes of not actively loading pages
+cheap drawing tablet for math notes
+kitchen faucet sprayer hose wont retract back up all the way anymore is the weight under the sink stuck
+my car key fob barely works unless im standing two inches from the door even with a new battery
+best way to plan a 2 week italy trip without spending half the vacation on trains
+need a funny practical gift under 30 bucks for a coworker leaving for a remote job
+can u summarize these 12 messy slack messages into a clear list of decisions we actually made
+whats an easy way to auto sort new downloads on mac into folders by file type
+hey my VLOOKUP is matching partial text or failing on numbers stored as text in report_2026.xlsx how do i fix both
+how do i write a simple google sheets QUERY to filter rows from the last 30 days sorted by amount
+my python script reading C:\Users\me\Downloads\transactions.csv crashes on blank rows at the bottom
+whats a quick way to calculate compound interest monthly contributions in excel without messing up the sign
+why does my postgres CTE run slower than the ugly subquery i replaced
+can u help me build a simple grocery price comparison sheet across aldi costco and trader joes
+tbh i keep forgetting to cancel free trials whats a painless system to track them before getting charged
+easy way to thicken pan sauce with butter so it gets glossy instead of greasy
+how long can dry spices in my pantry actually sit there before they basically taste like dust
+windows 11 taskbar keeps freezing randomly
+how do i check if an old external ssd is actually dying or if the usb cable is just garbage
+android auto keeps cutting out every time i hit a bump is that just a worn out usb c cable
+whats a good reliable mesh router that doesnt force me to pay a monthly subscription for basic controls
+should i upgrade my old 2019 macbook air battery or just trade it in toward a new m3 air
+bathroom mirror fogs up so fast even with the fan on is there an anti fog trick that actually lasts
+my car makes a loud squeal for 5 seconds on cold mornings then stops is that the serpentine belt
+whats a cheap chill beach town to fly to in november from boston without crazy resort prices
+need a last minute thank you gift idea for a neighbor who watered my plants all week
+can u take my rough bullet notes from today and turn them into a clean daily standup update
+whats a quick powershell command to list all files bigger than 500mb under C:\Users\me
+my pivot table wont refresh automatically when i open budget_master.xlsx is there a setting for that
+how do i write an excel formula that rounds prices up to the nearest .99 cleanly
+why does my CSV export from quickbooks put negative signs after the number like 45.00- and break SUM
+easy way to compare two messy grocery receipts and see where prices jumped the most this year
+my airpods case drains to zero in two days even without using the earbuds is it shot
+can u help me write a quick script to watch C:\Users\me\Desktop and move screenshots older than 7 days

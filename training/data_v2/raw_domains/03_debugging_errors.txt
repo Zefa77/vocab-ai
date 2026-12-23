@@ -1,0 +1,325 @@
+my react app builds fine locally but keeps failing in prod with some weird chunk error
+npm install keeps fialing halfway thru bro
+vite dev server stops working randomly wtf
+tsc is yelling about missing types in tsconfig.json even tho the package is right there
+bro my webpack build takes like 4 minutes now and then crashes out of memory
+getting ERR_MODULE_NOT_FOUND right after upgrading node to 22 plz help
+package.json looks fine why does node say cannot find module broekn imports everywhere
+pnpm acts super funky with peer deps today
+my nextjs build is totally messed up right now saying window is not defined during prerender even tho i checked typeof window everywhere
+eslint and prettier are fighting each other and breaking every single save in vscode
+why did updating one minor package completely nuke my entire lockfile and break builds
+rollup fails on dynamic imports whenever the path has a variable inside it
+babel wont transpile optional chaining in my old project even after adding the plugin
+cargo build hangs forever on compiling dependencies and my laptop fan goes crazy
+gradle sync failed with some vague daemon error and android studio wont even open the project
+maven keeps pulling an old cached jar even after i wiped the m2 folder
+pip install fails with could not build wheels for this package on windows
+why does vite hmr stop working randomly until i restart the whole terminal
+my production bundle has duplicated react instances and hooks are throwing invalid hook call
+ts-node crashes with unknown file extension .ts when i switched to esm modules
+storybook build literally worked yesterday and now throws a postcss syntax error for no reason
+esbuild cant resolve path aliases from tsconfig.json when running my test script
+yarn berry unplugged something and now half my imports are broken red squiggles
+swc loader is stripping decorators wrong and breaking my nestjs dependency injection
+why does turbo cache keep serving stale build artifacts after i changed the source code
+my c++ cmake build cant find openssl headers even tho i just installed them
+rust analyzer keeps crashing every ten minutes in vscode and eating 8gb of ram
+poetry lock is stuck resolving dependencies for twenty minutes straight idk what to do
+npm run build exits with code 137 halfway through minifying the client bundle
+android release apk crashes on launch with proguard stripping out my data classes
+parcel watcher blew up with EMFILE too many open files on my macbook
+why does postcss complain about unknown word when im importing normal tailwind utilities
+composer install ran out of memory trying to update symfony packages on a tiny vps
+my go build fails with missing go.sum entry even after running go mod tidy
+xcodebuild keeps failing code signing on ci even tho the provisioning profile isnt expired
+my useEffect runs like fifty times in a row and locks up the whole browser tab
+why is my react state always one step behind when i click the submit button
+getting a super weird hydration mismatch warning on nextjs only in safari
+cors keeps blocking my frontend at http://localhost:3000 from hitting the backend api
+why does axios send an options preflight request that comes back 403 forbidden
+my page flickers weirdly on initial load before the css classes finally kick in
+react router just gives a 404 whenever i refresh any nested route on deployed site
+bro this infinite re-render bug is making my laptop overheat and i cant spot where it is
+why does localStorage return null for a split second when my component first mounts
+my websocket connection keeps dropping every 30 seconds with code 1006 for no clear reason
+tailwind styles randomly disappeared on half my buttons after i renamed a folder
+why does fetch throw network error with no status code when the server is clearly running
+click handler fires twice whenever i wrap the button inside that modal component
+my chart library overflows the container width and breaks mobile layout completely
+iframe refuses to load my auth callback saying x-frame-options deny even on same domain
+why is useMemo recalculating on every keystroke when the dependency array didnt change
+redux toolkit slice mutates something weird and throws proxy revoked error after logout
+browsers console shows uncaught syntaxerror unexpected token < in json at position 0
+service worker cached the old index.html so users are stuck on last weeks broken build
+scroll position jumps back to the top whenever a parent component updates state
+my file upload input stops firing onChange if the user picks the same file twice
+why does Safari ignore overflow hidden on rounded corners when there is a video inside
+nextjs server action keeps throwing failed to find server action after a new deploy
+floating dropdown menu gets clipped behind the table header and z-index does nothing
+my custom hook returns undefined on first render then crashes destructuring the result
+graphql apollo client keeps serving old cached user data after i switch accounts
+why does react strict mode double fire my checkout mutation in dev mode
+sse event stream works locally at http://localhost:5173/events but buffers forever behind nginx
+canvas drawing looks super blurry on retina screens no matter what width i set
+memory usage in chrome climbs to 3gb if you leave the dashboard tab open overnight
+access-control-allow-origin header is missing even tho i literally put app.use(cors()) at the top
+my date picker shifts every date back by one day for users in negative utc timezones
+why does focus jump out of the text input on every single character typed
+drag and drop breaks on touch screens and throws passive event listener console errors
+svg icons turn completely black in production build after svgo optimizes them
+getting "ECONNREFUSED" when my node api tries talking to postgres inside the same compose stack
+my express server randomly crashes with unhandled promise rejection and doesnt even log where
+why do i keep getting 401 unauthorized even tho the bearer token is clearly in headers
+nginx keeps returning 502 bad gateway right after my backend container restarts
+fastapi returns 422 unprocessable entity and the error message doesnt tell me which field failed
+my jwt cookie gets set in postman but the browser refuses to store or send it
+getting 403 forbidden from s3 presigned url even tho my iam role has full access
+node process hits heap out of memory after processing a few thousand csv rows
+why does my api hang for 60 seconds and then return 504 gateway timeout
+rate limiter is blocking everyone at once because express sees the proxy ip instead of user ip
+EADDRINUSE port 8080 already in use even after i killed every node process i can find
+my webhook endpoint fails signature verification because express json middleware already parsed the body
+django throws csrf verification failed on post requests from my separate react frontend
+why does my background worker silently swallow exceptions without printing a single stack trace
+stripe webhook keeps retrying and hitting 500 internal server error on one weird customer payload
+passport js session disappears on redirect back from google oauth callback
+my graphql resolver makes like 400 database calls for a single list query super slow
+redis connection keeps timing out with ETIMEDOUT under even light traffic
+spring boot returns 404 for all controllers after i moved the main application class
+why does multer fail with unexpected field when uploading multiple images from react
+my cron job inside node-cron runs twice at midnight every single day idk why
+auth middleware lets expired tokens thru when clock skew happens between two servers
+socket.io keeps falling back to long polling instead of upgrading to websockets
+flask app works fine with flask run but throws 500 errors under gunicorn with multiple workers
+grpc client throws deadline exceeded even when the server method finishes in 50ms
+my go http server leaks goroutines every time a client cancels the request early
+why does helmet block my inline scripts and break the whole admin panel login
+oauth refresh token rotation invalidates the session whenever two tabs refresh at once
+rabbitmq consumer stops acking messages after a tiny network blip and queue backs up
+my rest endpoint returns empty body with 200 ok instead of throwing an error on bad input
+cloudflare keeps throwing 524 timeout on my export endpoint because it takes over 100s
+why does nodemailer fail with self signed certificate in certificate chain on my vps
+session store in redis keeps throwing WRONGTYPE operation against a key holding the wrong kind of value
+my api returns 413 payload too large even after i bumped nginx client_max_body_size
+rust axum handler wont compile because the future isnt Send across an await point
+python script at C:\Users\dev\app.py keeps throwing module not found even tho venv is active
+pandas read_csv crashes with utf-8 codec cant decode byte on a normal looking excel export
+why does my python async function block the whole event loop when calling requests.get
+pytorch throws cuda out of memory on batch size 4 even on a 24gb gpu
+celery worker receives the task and just sits there never actually executing it
+getting IndentationError in python even tho all the spaces look completely lined up to me
+sqlalchemy throws detachedinstanceerror whenever i access a relationship outside the route
+why is pip installing packages into global python instead of my activated virtualenv
+multiprocessing in python spawns infinite windows processes and freezes my pc when i run the script
+uvicorn reload mode misses half my edits or crashes with permission denied on windows
+numpy version mismatch broke scipy and now pandas wont even import
+why does pydantic v2 throw validation error on a dict that worked fine in v1
+matplotlib crashes with main thread is not in main loop when generating charts in flask
+alembic autogenerate keeps trying to drop tables that are supposed to stay there
+my fastapi dependency yields a db session that closes before streamingresponse finishes
+beautifulsoup returns empty list for a selector that clearly exists in chrome devtools
+poetry run python uses python 3.9 instead of 3.12 even tho i changed pyenv local
+django migrations are completely out of sync between staging and local and migrate refuses to run
+pytest fixtures are leaking database rows between tests and breaking assertions randomly
+why does asyncio.run fail with event loop is already running inside my jupyter notebook
+pillow throws cannot write mode RGBA as JPEG whenever someone uploads a transparent png
+langchain script keeps hitting rate limit errors and retrying in an infinite loop
+my python logging config duplicates every single log line three times in the console
+psycopg2 fails to install because pg_config executable not found on ubuntu
+fastapi background tasks never run if an exception gets caught earlier in middleware
+boto3 ignores my aws profile env var and tries using default credentials instead
+why does json.dumps crash with Object of type Decimal is not JSON serializable from postgres
+virtualenv on windows wont activate in powershell because running scripts is disabled
+scikit-learn model pickle file wont load on server due to slightly different python patch version
+ruff and black keep reformatting the same multiline string back and forth forever
+getting NullPointerException in java right on a line where nothing can possibly be null
+my c++ program segfaults only in release mode with -O2 enabled and works fine in debug
+rust borrow checker wont let me mutably borrow self inside a loop callback plz help
+java spring boot startup fails with circular dependency between AuthService and UserService
+undefined reference to vtable in c++ even tho i declared the virtual destructor
+why does my rust tokio task deadlock when holding a std mutex across an await
+hibernate lazy initialization exception keeps blowing up when jackson serializes my entity
+valgrind says conditional jump depends on uninitialised value and i cant find which field
+mvn test passes in intellij but fails from terminal with classnotfoundexception
+go panic runtime error invalid memory address or nil pointer dereference on an interface check
+c++ template error spat out 400 lines of red text and i have no idea what it actually wants
+rust lifetime mismatch error in async trait method is driving me completely insane
+java OutOfMemoryError metaspace keeps happening after redeploying war file three times
+my c program reads garbage bytes after malloc unless i use calloc why
+jackson fails to deserialize LocalDateTime from iso string with some weird zone offset error
+cargo test compiles fine but then linker fails with cannot find -lpq on linux
+c# entity framework throws tracking error when updating an object detached from dbcontext
+my go channel deadlocks at runtime with all goroutines are asleep even though theres a receiver
+kotlin coroutine silently dies inside launch block without crashing or logging anything
+clang throws narrowing conversion error on brace initialization that gcc accepted fine
+rust serde fails with missing field even tho i marked the struct field as Option
+java jdbc connection pool leaks connections until the whole tomcat server locks up
+my c++ destructor gets called twice and crashes with double free or corruption
+swift compiler takes ten minutes to typecheck one huge chained array expression
+gradle build fails with unsupported class file major version 65 idk which jdk its using
+rust wasm-pack build fails with some weird table size mismatch in browser
+spring security blocks swagger ui with 403 even tho i permitted /swagger-ui/**
+my c++ header guard isnt working or something because i keep getting multiple definition errors
+docker compose keeps breaking locally wtf
+my react dashboard acts funky after login and literally freezes the whole browser tab whenever i switch between two filters fast
+git push keeps getting rejected even after i pulled and merged main twice wtf
+i somehow ended up in detached head state and now i cant find my last three commits
+git rebase blew up with 40 merge conflicts in package-lock.json plz help
+why is git showing every single file as modified when i literally didnt touch anything
+accidentally committed a 200mb zip file and now github wont let me push any branch
+git pull says unrelated histories even tho both repos came from the same starter template
+bro i ran git reset --hard by mistake can i still get my staged changes back
+why does git keep asking for my password on every push even after adding ssh keys
+pre-commit hook fails in terminal with husky command not found even tho npm test works
+git submodule is stuck on an old commit and git pull refuses to update it
+i cherry picked one commit and somehow half the files from another feature came along too
+git status says nothing to commit yet my branch is still 12 commits ahead of origin/main
+merge conflict markers somehow got committed into src/index.ts and broke production
+git lfs pulled down tiny pointer files instead of the actual model weights on ci
+why did git stash pop wipe out half my changes instead of warning me about conflicts
+cant delete a remote branch because git says unable to delete error remote ref does not exist
+git blame shows my own name on 500 lines i never wrote cuz of prettier formatting
+rebasing my feature branch made me resolve the exact same conflict ten times in a row
+git diff shows nothing changed except old mode 100644 new mode 100755 on every script
+github rejected my push saying secret scanning detected an old revoked api key in commit history
+git checkout says local changes would be overwritten even after i ran git restore
+why does git fetch take three minutes every time when the repo is barely 20mb
+my .gitignore has .env listed inside it so why is git still tracking changes to .env
+interactive rebase froze in vim and when i closed the terminal git locked the repo
+git merge --squash broke commit attribution and now our release notes script crashes
+why is git log missing commits that i definitely saw in vscode source control yesterday
+pull request shows 80 changed files from main even tho i only edited two lines
+git clean -fd deleted untracked config files i actually needed is there any recovery
+ssh-agent forgets my key every time i open a new git bash window on windows
+git worktree add failed saying branch is already checked out at another path i deleted
+why does git push --force-with-lease fail with stale info right after nobody pushed
+my git tag points to the wrong commit and pushing --tags wont overwrite it on github
+docker build fails at npm ci with network timeout even tho my wifi works totally fine
+container starts up and immediately exits with code 0 without printing any logs at all
+why can my app inside docker not reach postgres at localhost:5432 on the host machine
+docker-compose.yml mounts my local folder as an empty directory inside the container wtf
+my docker image ballooned to 4.5gb just for a tiny node express microservice
+getting permission denied writing to /app/uploads inside docker container after switching to non-root user
+docker compose up hangs forever waiting for healthcheck on the redis container
+my kubernetes pod keeps restarting with CrashLoopBackOff and kubectl logs shows nothing useful
+why did my pod get OOMKilled when kubectl top says memory usage is only 300mb
+docker build cache broke completely so every single build redownloads apt packages from scratch
+cant connect between two containers in docker-compose.yml even tho both are on the same bridge network
+my nginx container keeps serving the default welcome page instead of my built react dist folder
+docker volume kept old broken database schema even after i ran docker compose down
+why does docker desktop eat 14gb of ram on windows even when zero containers are running
+kubernetes ingress returns 404 for /api/v1/users even tho port-forward to the service works
+my entrypoint.sh throws exec format error no such file or directory inside alpine linux
+docker build works on my m2 macbook but crashes with exec format error on linux amd64
+helm upgrade failed saying another operation install upgrade rollback is in progress stuck forever
+docker logs fills up my entire server disk because json-file logging has no max-size limit
+why does my container lose dns resolution randomly after running for a couple hours
+kubelet keeps evicting pods on node 2 with diskpressure even though df shows 40gb free
+docker compose watch stopped syncing file edits in src/ without throwing any warning
+getting dial tcp 127.0.0.1:8080 connection refused inside kubernetes readiness probe
+my multi-stage dockerfile forgot to copy prisma generated client into the runner stage
+docker desktop fails to start wsl backend with unexpected wsl error 0xffffffff
+containers cant talk to external https urls because corporate proxy ssl cert isnt trusted inside alpine
+why is docker cp taking five minutes just to copy a 10mb sqlite database
+kubernetes secret mounted as env var didnt update when i edited the secret manifest
+docker buildx fails pushing multi-arch image with unauthorized authentication required
+my sidecar proxy container starts slower than the app container so startup requests fail with ECONNREFUSED
+docker network prune broke my local dev stack and now dns lookup for db fails
+kubernetes job keeps retrying failed pods forever instead of stopping after backoffLimit
+powershell script fails at C:\Users\gretz\scripts\deploy.ps1 with running scripts is disabled on this system
+wsl2 takes literally 45 seconds just to run npm test when the repo is in /mnt/c/Users
+why does windows defender spike to 100% cpu whenever cargo or tsc runs a build
+powershell keeps eating quotes in my curl json payload and sending malformed body to the api
+wsl2 networking completely broke after my laptop woke up from sleep no internet inside ubuntu
+getting CRLF vs LF errors on bash scripts when edited in vscode on windows
+powershell throws cannot find path C:\Users\dev\app.py even tho i am literally looking at it
+windows terminal opens to the wrong python version even after i moved it up in PATH
+wsl2 disk image ext4.vhdx grew to 90gb and never shrank back after i deleted docker images
+chmod +x does nothing on my windows mounted drive inside wsl so my script wont run
+powershell Invoke-WebRequest hangs forever unless i pass -UseBasicParsing on older server
+ssh into ubuntu server fails with WARNING REMOTE HOST IDENTIFICATION HAS CHANGED after vm rebuild
+windows keeps locking node_modules folder with EBUSY resource busy or locked when running rimraf
+why does wsl2 clock drift six hours behind windows time and break jwt validation
+symlink created on macos turns into a plain text file on windows and breaks imports
+powershell $env:PORT isnt visible inside child node process unless i set it weird
+port 3000 looks completely dead in netstat yet windows says address already in use
+scp fails with protocol error or permission denied when copying files to /var/www/html
+ubuntu apt update throws NO_PUBKEY error and blocks installing postgres client tools
+why does bash script fail with syntax error near unexpected token $'\r'
+windows path length limit broke pnpm install deep inside node_modules/.pnpm wtf
+sudo npm install messed up permissions across ~/.npm and now nothing builds without sudo
+powershell Out-File saved my json config as UTF-16LE and broke the linux parser completely
+wsl localhost forwarding stopped working so http://localhost:3000 only opens from windows edge not curl
+systemd service keeps failing with status=203/EXEC even tho running the binary manually works fine
+cron job runs fine when i test it in bash but fails silently at 2am cuz PATH is empty
+macos says zsh command not found nvm every single time i open a new terminal tab
+windows firewall silently dropped packets to port 5432 without any error message on client
+tar extraction failed midway with Cannot open File exists when overwriting symlinks on linux
+powershell Select-String output is truncated with dots so i cant see the actual error line
+postgres query went from 15ms to 12 seconds overnight and i didnt even change the table
+getting too many clients already from postgres right after deploying a serverless nextjs route
+prisma migrate deploy failed halfway through and left the database in a weird half-migrated state
+redis memory spiked to 100% and started throwing OOM command not allowed when used memory > maxmemory
+mysql deadlock found when trying to get lock try restarting transaction keeps happening on checkout
+why does SELECT * FROM orders ignore my index and do a full sequential scan
+mongodb throws E11000 duplicate key error on a field that isnt even marked unique anymore
+postgres connection pool hangs forever when a transaction throws before calling release()
+sqlite throws database is locked whenever two background workers write at the same time
+why is my elasticsearch query returning stale docs for 2 seconds right after updating them
+prisma client throws Invalid `prisma.user.findUnique()` invocation when passed undefined id
+postgres backup restore failed with role postgres_admin does not exist on local machine
+redis keys expire way too early or disappear randomly even without setting a ttl
+supabase row level security silently returns empty array instead of throwing a 403 error
+typeorm sync dropped an entire column of prod data because i renamed one property
+mysql crashes with Packet for query is too large when saving a big base64 blob
+why does postgres cpu hit 99% whenever 20 users open the analytics dashboard together
+mongoose silently drops new fields when saving a document because they arent in the schema
+clickhouse query ran out of memory trying to group by a high cardinality uuid column
+drizzle-kit push keeps trying to recreate an existing enum type and failing every time
+postgres vacuum is stuck behind an idle in transaction connection from three days ago
+dynamodb throws ProvisionedThroughputExceededException on batch writes even with tiny payload
+why does knex migration fail with relation users already exists on fresh ci database
+mongo aggregation pipeline hits the 100mb sort memory limit on a small collection
+redis pubsub misses messages whenever the subscriber reconnects after a brief outage
+postgres full text search cant find words with hyphens like e-commerce or real-time
+sqlalchemy pool_pre_ping didnt stop MySQL server has gone away errors overnight
+prisma studio shows all my tables empty even tho DATABASE_URL points to the right local db
+cassandra read timeout keeps spiking on one partition because of too many tombstones
+postgres jsonb query is super slow even after i added a normal btree index on the column
+sequelize migration ran out of order and now down() throws table does not exist
+mysql boolean column comes back as 0 and 1 in prod vs true and false locally idk why
+github actions workflow fails on ubuntu-latest with missing NODE_ENV=production env var
+my jest test passes when run alone but fails randomly whenever the whole suite runs
+playwright test keeps flaking on ci because the button isnt clickable before hydration finishes
+vercel deployment builds green yet every api route crashes with 500 FUNCTION_INVOCATION_FAILED
+why does my .env file work locally while staging completely ignores half the variables inside it
+cypress tests time out waiting for xhr response that already returned 200 in network tab
+github actions cache step never hits and rebuilds rust dependencies from zero every push
+my app has a slow memory leak that crashes the heroku dyno every 18 hours like clockwork
+vitest mocks bleed between test files unless i manually clear everything in beforeEach
+why is my auth api recieving 502 bad gateway from nginx right after deploy when the container logs say listening on port 3000
+why does process.env.NEXT_PUBLIC_API_URL turn into undefined after building the docker image
+flaky integration test fails only around midnight because of utc date rollover bugs
+netlify deploy preview broke because node version defaulted to 16 instead of 20
+jenkins pipeline hangs waiting for stdin confirmation on some interactive cli prompt
+my jest suite acts super weird and flaky only on ci idk why
+railway deployment keeps failing healthcheck because the app binds to 127.0.0.1 instead of 0.0.0.0
+sentry isnt capturing source maps for production crashes so stack traces are minified garbage
+github actions push step fails with resource not accessible by integration on PRs from forks
+why does my node worker cpu spike to 100% and freeze the event loop on regex matching
+dotenv loads stale values because my shell already exported an old DATABASE_URL weeks ago
+playwright screenshot comparison tests fail on linux ci because fonts render slightly thicker than macos
+datadog agent fills up logs with connection refused to statsd port 8125 on startup
+terraform apply failed halfway leaving state locked and now nobody on the team can deploy
+my react app crashes only for one user because localStorage has corrupted json from an old version
+pytest keeps passing locally and failing on github actions due to case sensitive linux filenames
+cloudflare workers threw exceeded cpu time limit on a loop that runs fine in node
+storybook chromatic ci fails with snapshot diff on an animation frame caught mid transition
+pm2 keeps restarting my api in a crash loop without writing anything to error.log
+why does terraform want to destroy and recreate my whole rds database over one tag change
+postgres query is super slow today idk why
+my load test runs fast for 2 minutes then latency explodes from 20ms to 9 seconds
+github actions step crashed with error no space left on device while building android apk
+new relic says 80% of request time is spent in middleware yet my middleware is five lines long
+my dev enviorment keeps breaking after updating node and now literally none of the C:\Users\dev\app.py helper scripts or local services start up

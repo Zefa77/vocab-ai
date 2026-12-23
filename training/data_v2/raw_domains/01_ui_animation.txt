@@ -1,0 +1,325 @@
+make this button feel way more snappy when u hover over it
+yo why does my navbar look so cramped on mobile screens
+can u make `HeroSection.jsx` look more modern without changing the text
+idk why the modal pops in so abrupt plz add a smooth fade
+make the dashboard cards pop a bit more they feel kinda flat rn
+why is the hover state on my sidebar links lagging like crazy
+need a clean empty state for when the user has zero notifications
+can we make the scroll animation less janky on safari
+make the loading spinner cooler
+yo my `styles.css` is a mess and the footer wont stick to the bottom
+make the navbar feel cleaner
+how do i make the drawer slide out smoother from the left
+this landing page feels super dated make it look clean and fresh
+why does the tooltip flicker whenever i move my mouse slightly
+plz help the typography on my blog post looks weird and hard to read
+make the CTA button say `"Get Started"` and give it a subtle glow
+can u tweak `Navbar.tsx` so the dropdown doesnt clip off the edge
+this chart animation starts too fast slow it down so u can actually see it
+why is there random horizontal scrolling on iphone when i open the menu
+make these bento grid cards line up better they look crooked
+idk how to make the skeleton loader match my actual card layout
+give the login form inputs a nicer focus ring instead of that ugly blue outline
+yo can u make the page transition feel more fluid between tabs
+idk why the hero image takes forever and makes the whole page layout jump down awkwardly whenever it finally finishes loading
+help me make this onboarding modal look way less intimidating and way more friendly so new users dont just click skip immediately
+why does my sticky header overlap the anchor links when u click them
+can u add a little bounce to the like icon when someone taps it
+make this table look modern plz
+idk why `globals.css` breaks dark mode every time i toggle the switch
+make the pricing cards highlight the middle plan better
+how do i stop the SVG wave in the background from stuttering
+the toast notification disappears too quick and looks kinda jarring
+make this mobile bottom sheet draggable or at least feel smoother
+why do my buttons look different sizes when the text says `"loading"`
+clean up the spacing on this settings page everything is squished together
+yo make the sidebar collapse smoothly instead of just snapping shut
+can u check why `Dashboard.tsx` feels so cluttered and hard to scan
+add a subtle parallax feel to the background shapes without making people dizzy
+why is my `z-index` on the modal losing to the sticky navbar
+make the progress bar animate nicely instead of jumping from 10 to 80
+this card hover effect zooms in way too much tone it down plz
+can u make the font hierarchy clearer between headings and body text
+idk what is wrong with this flexbox grid on tablet sizes
+make this button feel snappier
+yo why does the SVG logo morph look glitchy halfway through
+give the empty search results screen a nice illustration vibe and cleaner copy
+make the checkout button pulse subtly when all fields are valid
+yo this dark theme feels way too pitch black right now can u soften the background contrast so my eyes dont hurt
+can u make `Modal.svelte` close with a fade out instead of vanishing instantly
+why does the carousel swipe feel sticky and unresponsive on android
+help me make the KPI numbers count up smoothly when the dashboard loads
+the badge next to `"Beta"` looks misaligned with the title text
+make the hamburger menu icon morph into an X when clicked
+idk why my glassmorphism card just looks like muddy grey plastic
+can u fix the line height on mobile it feels super tight and cramped
+make the hover underline animate from left to right on nav links
+this onboarding step tracker looks boring make it feel more rewarding
+why does the canvas particle background lag my whole browser tab
+plz make the alert banner less aggressive looking while still noticeable
+can u space out the footer links better on ultrawide monitors
+make `PricingCard.tsx` pop on hover with a soft border glow
+the dropdown menu opens too slow and feels sluggish when clicking fast
+why is the avatar stack overlapping weirdly on smaller viewports
+give this form a cleaner error state instead of screaming red boxes everywhere
+make the image gallery lightbox feel smooth when switching between photos
+yo check `Sidebar.vue` the active tab highlight doesnt slide properly
+can u add a shimmer effect to the placeholder cards while data fetches
+why do my CSS gradients have ugly banding in dark mode
+make the hero headline grab attention without looking like spam
+fix this weird off center tooltip
+idk why the scroll reveal triggers way too late on short screens
+make the toggle switch feel tactile like an iOS switch
+can u fix the card shadows they look super harsh and dirty
+this donut chart looks lifeless animate the slices drawing in plz
+why does the button text jump a pixel when i hover over it
+can u make the mobile nav drawer blur the page behind it nicely while keeping the close animation super smooth on phones
+can u make `Button.tsx` have a clean press down effect on click
+this empty cart state feels depressing write warmer copy and fix the layout
+why is my `backdrop-filter` not working inside the sticky header
+make the notification bell wiggle slightly when a new alert comes in
+yo the spacing in `Footer.astro` collapses weirdly at 768px width
+can u smooth out the color transition when switching to dark mode
+make the multi step form progress smoothly between steps
+why does the hover card cut off inside my overflow hidden container
+make this SaaS dashboard look like https://linear.app clean and sharp
+idk why the font weights look way bolder on mac than windows
+can u make the floating action button expand cleanly into quick actions
+the loading bar at the top stalls at 90 percent and looks broken
+make the testimonial cards scroll endlessly without that awkward jump at the end
+why does my responsive grid leave one lonely card on the last row
+plz make `Drawer.tsx` feel heavier and smoother when swiping it away
+give the search bar a clean expand animation when u click the icon
+this modal takes up the whole screen on desktop shrink it and center it
+why do my SVG icons look blurry on retina screens
+make the tag pills look cleaner and wrap nicely on small phones
+can u help the onboarding checklist feel satisfying as u check things off
+the bar chart tooltips flicker when hovering near the top edge
+make the split screen hero stack nicely on mobile without hiding the CTA
+idk why `@keyframes` keeps restarting whenever React rerenders the component
+make the submit button morph into a checkmark when it finishes `"Saving"`
+yo the contrast on these muted gray labels fails accessibility badly
+can u make the tab indicator slide smoothly under the active tab
+why does my CSS grid blow out the page width when a long word appears
+make the file upload dropzone animate when u drag a file over it
+this landing page needs more breathing room everything feels stacked too tight
+can u check why `ChartWidget.tsx` clips the y axis labels on mobile
+make the back to top button fade in only after scrolling past the hero
+why does the custom cursor lag behind my actual mouse movement
+give the metric cards a clean sparkline that draws itself on load
+make the sign up modal look trustworthy and clean like https://stripe.com
+idk why my button gradient looks dull make it pop more
+can u animate the SVG checkmark stroke cleanly after form submission
+the table header should stay sticky while scrolling through long lists
+why does the card flip animation look glitchy on firefox
+make the empty dashboard prompt users to connect their first data source
+yo why does `HeroSection.jsx` jump down 20px after the webfont loads
+can u add subtle staggered fade ins to this grid of feature cards
+the mobile keyboard covers the submit button on my login screen
+make the popover menu feel snappy instead of floating in slowly
+why are my CSS transitions running on page load before any user action
+make this dark mode dashboard easier on the eyes at night
+can u fix the pagination buttons they wrap onto two lines on mobile
+the SVG path animation speeds up and slows down unevenly fix the easing
+make the cookie banner less annoying and cleaner at the bottom corner
+idk why `theme.css` overrides my button hover colors randomly
+give the profile header a clean cover banner that scales nicely on resize
+make the stepper wizard remember smooth slide directions forward and back
+why does the radial gradient background create horizontal scrollbars
+can u make the copy button show `"Copied!"` with a quick pop animation
+this delete confirmation dialog looks super generic and scary make the destructive button clearer while keeping the layout clean and calm
+yo my `Skeleton.tsx` pulses way too fast and looks anxious
+make the horizontal card carousel snap cleanly to each card on swipe
+why is the dropdown arrow rotating around the wrong pivot point
+can u make the landing page hero feel alive without slowing down mobile
+the input label floats up nicely but overlaps the border line weirdly
+make the sidebar tooltips appear instantly after the first one opens
+idk why my SVG spinner wobbles slightly when rotating
+give this pricing toggle a smooth sliding pill between monthly and yearly
+make the error toast shake gently so the user notices it
+why does `OnboardingFlow.jsx` look misaligned on narrow android phones
+can u clean up the typography scale so h1 through h4 feel cohesive
+make the glass navbar turn solid once u scroll past the hero image
+the kanban cards feel stiff when dragging give them a slight tilt
+why does the canvas wave stop animating when i resize the window
+make the `"No results found"` state look helpful with quick filter chips
+can u tweak `tailwind.config.js` so animations respect reduced motion settings
+this status dot needs a gentle ping animation so it looks live
+why do the masonry cards overlap each other for a second on load
+make the hero video background fade in smoothly instead of flashing black
+can u fix the modal backdrop so clicking outside closes it cleanly
+yo why does `EmptyState.tsx` sit way too high on tall monitors
+make the badge counters bounce lightly when the number increments
+this form looks intimidating split it or space it out better plz
+why does the accordion chevron snap instead of rotating smoothly
+make the line chart crosshair follow the cursor without jittering
+can u make the navbar links hide into a clean burger menu below 900px
+the card image zoom spills outside the rounded corners fix that plz
+make the onboarding welcome screen feel warm and human
+idk why my CSS box shadow gets clipped inside the scroll container
+can u make `globals.css` stop putting ugly scrollbars on every widget
+this dropdown feels dead add a subtle scale and fade when opening
+why does the sticky CTA bar jitter while scrolling fast on iOS
+make the dashboard filter bar wrap gracefully instead of overflowing
+can u check why `"Submitting..."` makes the button width jump around
+make the hero badge look sleek like the ones on https://vercel.com
+yo the hoverr effect on these product cards feels kinda sluggish on chrome
+can u make the dark mode switch animate like a little sun turning into a moon
+why does my `index.html` flash a white screen before dark mode kicks in
+plz fix the aligment on this two column pricing section it looks crooked
+make the drawer handle look obvious so moble users know they can swipe down
+this dashbaord sidebar takes up way too much room on laptops make it sleeker
+idk why the scroll progress bar at the top lags behind my trackpad scroll
+give the empty inbox screen a friendly vibe instead of just saying `"Nothing here"`
+make the SVG logo draw itself on page load without looking cheesy
+why does `framer-motion` stutter when animating height on my FAQ items
+can u make the card border glow follow my mouse cursor softly
+the typography on this landing page feels super generic how do i give it personality
+why do my nav links wrap weirdly onto two lines at medium browser widths
+make the loading dots bounce one after another smoothly like a chat indicator
+this modal animation feels floaty speed up the easing so it snaps into place
+yo check `styles.css` why is my sticky sidebar overlapping the footer at the bottom
+can u make the data table rows highlight smoothly when hovering across them
+the mobile tap targets on these filter pills are way too tiny to hit
+make the hero illustration float gently without burning up CPU on phones
+why does my dark mode card border disappear against the background color
+plz help the onboarding tooltip points at the wrong button on smaller screens
+make the toast stack slide up cleanly when u dismiss the middle notification
+idk why the radial progress ring resets to zero before updating to 75 percent
+give this error page a clean modern look instead of a giant 404 in times new roman
+can u make `Navbar.tsx` hide smoothly when scrolling down and reappear on scroll up
+why does the canvas confetti drop frames right after clicking `"Claim Reward"`
+make the feature comparison table readable on phones without endless horizontal scrolling
+this hover dropdown closes the second my cursor touches the gap below the button
+yo my `Card.vue` shadows look super muddy in light mode clean them up
+can u make the skeleton screen fade seamlessly into the real content once loaded
+why is the hero text unreadable over that bright part of the background photo
+make the segmented control slider glide cleanly between options
+this signup flow feels tedious make the transitions between questions feel effortless
+idk why `--bg-surface` turns everything pitch white when i inspect it on safari
+make the SVG sparkline curve smoother instead of jagged straight segments
+why does the page jump sideways when the scrollbar disappears behind a modal
+can u make the CTA section pop more so people actually notice where to sign up
+the breadcrumbs look messy and wrap badly when folder names get long
+make the drag handle on this split pane feel responsive with zero lag
+yo why does my responsve grid squish images into weird tall rectangles
+give the delete account modal a serious clean layout with a clear `"Cancel"` button
+can u fix the scroll snap container it keeps overshooting two cards at a time
+make the live activity feed slide new items in at the top without pushing clicks around
+why does `HeroSection.jsx` look empty above the fold on 13 inch laptops
+this button ripple effect feels outdated replace it with something cleaner
+idk how to make the chart legend fit nicely underneath without crowding the graph
+make the empty state for saved bookmarks feel inviting with a subtle button
+why is the mobile drawer still scrollable in the background behind the overlay
+can u make `tailwind.config.js` support a cleaner custom easing curve for popovers
+the heading kerning looks super loose on giant display text tighten it up plz
+make the onboarding progress bar celebrate a little when hitting 100 percent
+why does the hover tooltip stay stuck open after tapping on mobile safari
+yo this dashboard feels like a wall of numbers add better visual hierarchy
+can u animate the hamburger lines smoothly without using heavy JS libraries
+make the card badge stick cleanly to the top right corner without clipping
+why do my SVG icons shift downward by two pixels inside flex buttons
+this landing page footer looks bloated organize the columns cleaner plz
+can u make `"Save Changes"` pulse gently only when the form actually has unsaved edits
+idk why the backdrop blur flickers during the slide in drawer animation
+make the area chart gradient fade out softly toward the x axis baseline
+why does my responsive navbar show both desktop links and mobile burger at 1024px
+plz fix `Modal.svelte` the close X button sits too close to the title text
+make the pricing page toggle feel crisp when switching billing cycles
+this loading overlay blocks the whole UI make an inline shimmer instead
+yo why does the card tilt 3D effect feel jittery near the edges
+can u smooth out the font rendering on dark backgrounds it looks kinda thick
+make the hero callout banner look native instead of taped onto the top
+why does the sticky subnav lose its shadow once it sticks to the top
+make the SVG loader loop seamlessly without that awkward half second pause
+idk why `Dashboard.tsx` re-triggers the entrance animations every time i click a filter
+give the empty notifications drawer a calm minimal graphic and clear subtext
+can u make the dropdown search input auto focus cleanly without scrolling the page
+this tooltip fades in too fast and feels twitchy when moving across icons
+why does my mobile layout break whenever someone has a really long email address
+make the gallery thumbnails scroll smoothly into view as u click next
+yo check `globals.css` my smooth scroll breaks anchor offsets under the fixed header
+can u make the hover state on secondary buttons feel intentional not accidental
+the chart bars pop up instantly animate them growing from the bottom nicely
+why does the onboarding modal cut off the skip button on short landscape phones
+make the command palette open with a crisp zoom and fade like Spotlight
+idk why my CSS grid cards arent equal height when one title wraps twice
+can u make the scroll triggered counter animation run only once per visit
+this dark mode palette feels cold and sterile warm up the grays a little
+why does `"Sign up"` wrap onto two lines inside the pill button on mobile
+make the canvas background dots react subtly when my cursor passes nearby
+plz fix `Footer.astro` the social icons look uneven and misaligned vertically
+can u make the stepper icons transition cleanly from spinner to green check
+why does the horizontal tab list chop off the last tab with no scroll hint
+make the hero product screenshot tilt subtly as u scroll down the page
+this form wizard feels clunky add keyboard enter support and smooth slide transitions
+idk why my `@keyframes` fade in causes elements to flash visible before starting
+make the empty analytics chart explain why data is missing instead of showing zero
+can u tweak `Sidebar.vue` so submenus expand with a smooth height reveal
+why is the popover arrow clipped when the trigger sits near the window edge
+make the testimonial grid look balanced even when quotes are different lengths
+yo why does `ChartWidget.tsx` overlap axis ticks when the browser gets narrow
+can u make the primary button feel substantial with a subtle inner highlight
+this mobile checkout bar feels cramped give the price and button breathing room
+why does the SVG line drawing leave a tiny gap at the end of the path
+make the dark theme code blocks blend nicely with the rest of the article layout
+idk why my card hover lift makes adjacent cards flicker by one pixel
+can u add a clean crossfade when switching between grid view and list view
+this onboarding tour spotlight blurs the wrong part of the screen on resize
+why does `Button.tsx` lose its focus visible ring when i click and drag off
+make the notification badge slide in from the corner instead of popping abruptly
+can u clean up `https://example.com` style hero cards so they feel less boxy
+the scroll animation on this timeline feels backwards when scrolling back up
+why do my modal inputs zoom in on iphone whenever i tap to type
+make the pie chart segments separate slightly on hover so u know which one u picked
+yo this empty state looks broken center it vertically and soften the icon color
+can u make the navbar dropdown fade out gracefully instead of snapping away
+why does the sticky sidebar jitter inside my smooth scroll wrapper
+make the pricing table highlight the recommended tier without looking garish
+idk why `EmptyState.tsx` shifts right when the scrollbar appears on desktop
+can u make the loading skeleton match rounded avatars and two lines of text
+this hover card needs a tiny delay so passing the mouse over doesnt flash it
+why does my responsive hero image crop out the person's head on mobile
+make the tab content crossfade subtly instead of hard cutting between views
+can u fix `Drawer.tsx` so swiping horizontally on a carousel inside doesnt close it
+this dashboard KPI grid looks unbalanced with five cards make it feel intentional
+yo why does my dark mode toggle icon flash the wrong icon on reload
+can u animate the SVG stroke dash cleanly for a circular upload progress ring
+make the cookie preferences modal way easier to scan with cleaner toggle rows
+why does the floating label input stutter when browser autofill fills the field
+can u make `OnboardingFlow.jsx` feel lighter with smaller cards and calmer colors
+this landing page feels noisy strip back the extra shadows and tighten the spacing
+idk why my mobile menu stays open after clicking a link to the same page
+make the scatter plot points pop in sequentially without lagging older laptops
+can u fix the `z-index` fighting between the datepicker popover and the modal footer
+this button group looks disconnected merge the borders cleanly like a segmented bar
+yo why does `theme.css` make all placeholder text practically invisible in dark mode
+can u make the card footer stick neatly to the bottom even when descriptions vary
+this scroll parallax feels choppy on high refresh rate monitors smooth it out plz
+why does `"Something went wrong"` look like an ugly raw browser alert box
+make the drag and drop list reorder smoothly with other items sliding out of the way
+can u check `PricingCard.tsx` the annual savings pill looks squished on small screens
+this hover transition on the nav logo feels stiff add a slight spring curve
+idk why my canvas wave draws blurry lines on a 4k monitor
+make the empty search view suggest popular tags cleanly in a centered layout
+can u make the table sorting arrows rotate smoothly when toggling ascending descending
+why does the hero gradient look neon and harsh tone it down to something subtle
+this onboarding video card looks out of place round the corners and match the shadow
+yo why does `Skeleton.tsx` stretch wider than the real card on mobile viewports
+can u make the multi select chip input wrap cleanly without pushing the height weirdly
+this dark mode contrast on secondary buttons feels illegible brighten the border a bit
+why does the accordion jump the whole page scroll when a long section opens
+make the checkout summary drawer slide over smoothly on tablet and phone screens
+can u add a tactile bounce when toggling favorites on these gallery cards
+this SVG morph between play and pause icons twists awkwardly fix the path order
+idk why my sticky header loses its `backdrop-filter` blur inside chrome
+make the dashboard empty state show a clean ghost preview of what charts will look like
+can u fix the typography measure on desktop lines are way too wide to read comfortably
+why does the carousel dots indicator fail to update smoothly during fast swipes
+make the hover underline thickness match the font weight of the navbar links
+this loading state flashes for a split second before data loads add a small delay
+yo why does my responsive layout leave huge awkward white gaps between sections
+can u make the inline edit input transition seamlessly from static text on click
+this chart tooltip clips past the right side of the SVG container fix the flip logic
+make the overall UI feel cohesive and calm instead of ten competing accent colors
+can u polish the micro interactions across this whole card component so it feels premium

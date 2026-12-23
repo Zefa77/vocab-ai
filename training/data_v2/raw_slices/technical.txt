@@ -1,0 +1,313 @@
+whats an easy way to auto sort new downloads on mac into folders by file type
+rewrite my cold email to a local gym owner offering social media video help
+why does asyncio.run fail with event loop is already running inside my jupyter notebook
+why does windows defender spike to 100% cpu whenever cargo or tsc runs a build
+my thumnail face cutout looks pasted on how do i blend lighting and edges naturally
+why does json.dumps crash with Object of type Decimal is not JSON serializable from postgres
+rewrite this cold email asking a journalist to cover our startup without sounding entitled
+can u fix the line height on mobile it feels super tight and cramped
+help me triage this messy to do list
+make this table look modern plz
+how do i conditionally format an entire row red if the due date already passed
+make my product reveal reel feel more cinematic using just iPhone footage and lamps
+make the pricing page toggle feel crisp when switching billing cycles
+make "subscribe for more" sound clever or self aware for a dry humor channel
+mysql deadlock found when trying to get lock try restarting transaction keeps happening on checkout
+make this meeting recap email highlight who owns what by Friday clearly
+whats a simple way to check if a meal delivery box is actually cheaper than groceries for one person
+powershell Invoke-WebRequest hangs forever unless i pass -UseBasicParsing on older server
+compare tailwind css vs writing normal css modules on a big team
+why do my jump cuts on breaths feel choppy instead of smooth like ali abdaal
+idk why the font weights look way bolder on mac than windows
+why does excel say "We found a problem with some content" every time i open report_final.xlsx
+my pixel art explosion feels stiff how many frames and what colors make it pop
+idk why my nextjs route handler caches GET responses even when the underlying db changed
+wait how do neural networks learn if nobody programs the rules manually
+help me draft a polite text to a recruiter saying im withdrawing from the process
+need a python script to pull daily metrics from https://analytics.internal.net/export and store in duckdb
+need a realistic routine for managing a freelance design biz alongside part time grad school
+im terrible at estimating how long coding tasks take how do i plan my days better
+make the empty analytics chart explain why data is missing instead of showing zero
+can u make a post launch monitoring checklist so we catch broken signups within five minutes
+docker compose keeps breaking locally wtf
+whats the difference between inductive and deductive reasoning with examples
+can u rewrite this cold DM to a designer whose portfolio i genuinely admire
+make a cli tool in node that scaffolds new feature folders with index test and types files
+can u refactor src/lib/payments.ts behind an interface so adding paypal later is painless
+why does my AI generated comic character look 40 years old in panel three
+can u fix this messy INDEX MATCH formula it keeps pulling the row right below the one i want
+make this Slack message thanking the on call engineer for saving prod feel genuine
+idk how to balance two week sprints with unplanned urgent sales demos popping up constantly
+write 5 curiosity gap titles for a documentary about abandoned malls
+can u make our postgres full text search ignore accents and handle english stemming nicely
+can we add idempotency keys to POST /api/charges so double clicks dont charge twice
+help me turn this chaotic Slack debate into a neutral decision summary for the channel
+whats the difference between gross margin operating margin and net profit
+stripe webhook keeps retrying and hitting 500 internal server error on one weird customer payload
+whats a smart way to plan a surprise 30th birthday dinner without tipping off my partner
+im confused about mitochondria having its own dna where did that come from
+tbh im terrible at saving money whats a dead simple system that doesnt feel like a punishment
+tell me how http3 fixes head of line blocking over http2
+compare duckdb vs pandas for crunching a 10gb csv file on a laptop
+idk how to explain it but i want a sleek y2k chrome typography vibe for a rave flyer that doesnt look cheap
+need a python async worker using httpx to ping 200 urls concurrently without blowing file descriptors
+why does the onboarding modal cut off the skip button on short landscape phones
+yo write a quick node script to seed fake realistic users and orders into postgres
+how do i turn off all the annoying startup apps slowing down windows boot time
+tell me about the treaty of versailles and why it messed everything up later
+can u reword my resume summary for someone switching from teaching into UX design
+make the drawer handle look obvious so moble users know they can swipe down
+why did my pod get OOMKilled when kubectl top says memory usage is only 300mb
+need a google sheets formula to count how many days left until each deadline skipping weekends
+need a realistic 48 hour hackathon plan for a team of three building an ai chrome extension
+make the onboarding welcome screen feel warm and human
+whats a clean mental model for thinking about technical debt on a team
+explain venture capital term sheets liquidation preference in simple words
+need a quick query to get top 5 selling products per category in postgres
+can u summarize these 12 messy slack messages into a clear list of decisions we actually made
+how do i set up cors properly in fastapi so https://app.example.com works and random sites dont
+ac blows cool air in the morning then feels lukewarm around 4pm when its hot outside
+wait if someone asks me in a system design interview why teams keep picking postgres over mongo what should i say
+help me shorten this messy client status email into three clean traffic light bullets
+build a reusable pagination bar component that works nicely with server rendered nextjs pages
+i cherry picked one commit and somehow half the files from another feature came along too
+whats a good quick side dish for tacos besides plain rice and canned beans
+can u make a simple home workout plan with just dumbbells and a pullup bar
+prisma studio shows all my tables empty even tho DATABASE_URL points to the right local db
+why does my vlog audio clip whenever i laugh even with a compressor on
+can u summarize these messy meeting notes into 5 clear action items and who owns each one
+make the hero callout banner look native instead of taped onto the top
+make the segmented control slider glide cleanly between options
+what kind of grain or halation settings give digital video a real 16mm film look
+help me sound less defensive in this email responding to my clients feedback on the mockups
+make the card badge stick cleanly to the top right corner without clipping
+rewrite this cold DM to a YC founder asking for 10 minutes of product feedback
+why did the library of alexandria actually decline was it one fire or slow neglect
+yo give me a cool glitchy VHS cover art prompt for a synth pop single
+why is there random horizontal scrolling on iphone when i open the menu
+need a dramatic chiaroscuro lighting setup for a solo musician music video
+tbh i barely know postgres how do i see which tables are taking up all the disk space
+my VLOOKUP keeps returning the wrong match because the table isnt sorted and i forgot FALSE at the end right
+why does helmet block my inline scripts and break the whole admin panel login
+powershell throws cannot find path C:\Users\dev\app.py even tho i am literally looking at it
+can u help the onboarding checklist feel satisfying as u check things off
+rewrite my cold DM to this podcast host so it feels chill and not desperate
+my jwt cookie gets set in postman but the browser refuses to store or send it
+can u write snappy combat barks for a tired mercenary who hates magic
+graphql apollo client keeps serving old cached user data after i switch accounts
+make this landing page hero button copy feel less pushy and more inviting
+need a quick marinade for pork chops using normal pantry stuff nothing weird
+hey why does google sheets say "#N/A" "Did not find value" when i clearly see the id in column A
+whats the difference between tort law and criminal law if someone sues
+tell me how a jet engine compresses air and spits out thrust
+sqlalchemy throws detachedinstanceerror whenever i access a relationship outside the route
+can u make my LinkedIn bio sound senior and strategic instead of like a list of chores
+can u punch up this fictional radio DJ banter between apocalyptic news updates
+can u clean up src/workers/emailQueue.ts and separate config setup from job handler logic
+can u turn this angry rant i typed in notes into a polite landlord email
+whats a simple free tool to batch rename 300 vacation photos by the date taken
+browsers console shows uncaught syntaxerror unexpected token < in json at position 0
+why does multer fail with unexpected field when uploading multiple images from react
+kinda overwhelmed trying to map out a tiny fintech MVP while working my day job and raising kids idk where to start
+need a simple onboarding workflow for new engineering hires in their first two weeks
+explain natural selection vs genetic drift with an easy animal example
+make the `"No results found"` state look helpful with quick filter chips
+best way to get stubborn hard water stains off a glass shower door without scratching it
+why did the haitian revolution shock every slaveholding empire back then
+how do i make a quick sparkline chart inside one cell in google sheets to show weekly trends
+give me 7 visual hook ideas for a day in the life video that arent making coffee
+compare redis vs memcached when do u actually need redis features
+help me turn these scattered thoughts into a clean founder memo about remote culture
+make this cold outreach email for B2B lead gen sound like a human wrote it
+make this cold email to a SaaS founder sound like i actually used their product
+why does my home wifi feel super fast on speedtest but websites still take 4 seconds to start loading
+can u make this college essay opening hook way more intresting and less generic
+how do i set up connection pooling with pgbouncer or prisma so serverless functions dont exhaust postgres
+help me write a polite decline for a coffee chat i literally have zero time for rn
+idk whether to price my dev tool as usage based per API call or flat monthly seats since big teams hate unpredictable bills
+need a witty 1 sentence bio for a ceramicist who makes angry looking mugs
+add "editor" and "viewer" role checks
+give me foley ideas for sci fi laser doors using everyday kitchen stuff
+can u refactor our redux store its way too verbose and kinda painful to add new slices
+help me understand why complex numbers with `i` show up in electrical engineering
+make this Slack message asking for volunteers to cover support shifts more persuasive
+help me turn this boring product announcement into an email newsletter people open
+can u suggest weird camera movements that make a tiny apartment look huge and eerie
+make trailer_cut3.mov feel way more urgent in the final montage before the title slam
+plz clean up the messy nested ifs in src/services/checkout.ts and handle edge cases better
+whats a simple batch script or powershell command to delete empty folders inside C:\Users\me\Projects\scratch
+whats a good 3 day weekend road trip from seattle that isnt packed with tourists
+can u make `OnboardingFlow.jsx` feel lighter with smaller cards and calmer colors
+make this sql search query handle typos or partial matches better than basic LIKE stuff
+how do i calculate percent change month over month in google sheets without dividing by zero errors
+easy way to dedupe a mailing list of 8000 rows keeping the newest signup date
+yo how do i stream postgres query results to csv in node without loading everything into memory
+make brand_kit.pdf feel cohesive cuz right now the icons and photos clash hard
+my sci fi ship interior looks too clean like an apple store how do i dirty it up
+turn this rambling voice memo transcript into a polite quick email to my landlord about the leaky faucet
+help me clean up `team_sop.txt` its twenty pages long and nobody reads it
+can u make my Upwork cover letter stand out in the first two lines
+can u rewrite this email asking a professor for a letter of rec by Friday
+how do i make a horror game hallway feel scary before any monster even shows up
+the typography on this landing page feels super generic how do i give it personality
+can u give me 4 non cheesy ways to reveal a logo at the end of a motion reel
+how do i structure revenue share for a creator marketplace so supply stays motivated
+whats the best approach to test demand for a niche newsletter platform in two weeks
+need a dreamy analog film prompt for a woman standing on a windy ferry deck
+how do i implement api key rotation where old keys still work for like 24 hours
+wsl2 takes literally 45 seconds just to run npm test when the repo is in /mnt/c/Users
+help me split our huge tailwind and react component src/components/Dashboard.tsx into smaller pieces
+help me figure out how to bundle add on features without making pricing super confusing
+explain cognitive dissonance with a normal everyday excuse people make
+idk how to prioritize forty random tasks in `backlog.txt` when everything has a deadline
+make this email asking HR about parental leave policies clear and proffesional
+how do i film a car driving night scene safely while still getting dramatic dashboard glow
+car steering wheel shakes a bit only around 65 mph on the highway is that tire balance or alignment
+why did my chocolate chip cookies spread out flat like pancakes on the baking sheet
+react router just gives a 404 whenever i refresh any nested route on deployed site
+my stealth game guards are either blind or psychic how do i make detection feel fair
+im stuck on recursion vs dynamic programming when do u actually need memoization
+why does excel add a bunch of blank pages when i hit print preview on a tiny 1 page table
+boto3 ignores my aws profile env var and tries using default credentials instead
+need a prompt for Sora to generate a handheld found footage clip of a deep sea creature
+need a simple script to benchmark latency of https://api.example.com/v2/search under 50 concurrent users
+give me a dramatic lighting setup using just one softbox and a cheap rgb tube
+yo make a simple scraping script that grabs job postings and skips ones we already saw
+whats the diff between l1 and l2 regularization for shrinking model weights
+idk what actually belongs in an "MVP" vs version two for a dog walking marketplace
+how do recommender systems avoid showing u the exact same song forever
+can u make this "best regards" email sign off feel warmer without being unprofessional
+how do i use negative space in a movie poster so it feels ominous and huge
+scp fails with protocol error or permission denied when copying files to /var/www/html
+help me break down a billing upgrade flow into small shippable tickets for next sprint
+can u make me a 30 day cram plan for organic chemistry finals im kinda panicking
+give me an atmospheric prompt for an abandoned greenhouse overgrown with glowing mushrooms
+why is XLOOKUP giving me "#VALUE!" when i try to match two columns together
+help me test different pricing tiers in `pricing_tiers.xlsx` for small accounting firms
+can u help me coordinate volunteers and check in flow for a 200 person charity 5k
+systemd service keeps failing with status=203/EXEC even tho running the binary manually works fine
+pls give me a realistic timeline to train for a sprint triathlon starting from couch fitness
+build a drag and drop csv column mapper ui in react for messy customer uploads
+help me spot weak assumptions in my subscription meal prep business model
+why does the canvas particle background lag my whole browser tab
+lowkey confused on bond yields going up when bond prices go down explain it good
+why does excel turn my product codes like 00451 into 451 every time i open the csv
+idk how to structure `FEATURE_SPEC.md` for a new team permissions system
+can u help me scope a global search feature so it doesnt turn into a three month project
+idk how to structure the run of show for a half day product design workshop
+make this email asking for a raise confident and data backed without sounding greedy
+whats the point of index funds beating active hedge funds most years
+fix this weird off center tooltip
+how do i handle partial failures when processing a batch of 500 webhooks in a queue
+help me figure out how much tax to set aside from freelance gigs so i dont get wrecked in april
+explain `"CAP theorem"` with a real world restaurant or store analogy
+pip install fails with could not build wheels for this package on windows
+how do i cache api responses in nextjs cleanly so it updates when someone edits a post
+can u make this Discord announcement about server downtime clear and reassuring
+why does turbo cache keep serving stale build artifacts after i changed the source code
+composer install ran out of memory trying to update symfony packages on a tiny vps
+how do i set up row level audit columns created_by and updated_by automatically in sqlalchemy
+help me organize my spanish learning routine so i actually stick to it after week two
+easy way to highlight weekends gray in a daily schedule sheet automatically
+idk how to handle distributed cron locking using redis setnx or postgres advisory locks
+rewrite this "touch base" email to a dormant lead from six months ago plz
+need a fast prefix search trie or index in node for 50k city names in memory
+can u tweak this CTA button text and subcopy so more people click start free trial
+best budget mechanical keyboard under 80 bucks thats actually quiet enough for an office
+make our search bar support keyboard arrows enter and escape properly without losing focus
+why does vite hmr stop working randomly until i restart the whole terminal
+how do i grade bright harsh noon sunlight footage so it doesnt look like a cheap phone pic
+my windows pc keeps waking up at 3am by itself how do i check what device is triggering it
+this empty cart state feels depressing write warmer copy and fix the layout
+can u fix my spelling and phrasing in this cover letter before i submit tonight
+whats an easy way to track credit card rewards without making a whole spreadsheet hobby out of it
+yo what kind of music fits a fast paced cooking montage without sounding like elevator jazz
+my video essay intro is 2 minutes long before getting to the point should i cut half
+plz add a health check for C:\app\worker.py that writes a heartbeat file every 30 seconds
+how do i check if two columns in google sheets match ignoring extra spaces and capitalization
+i have chicken thighs spinach half a lemon and stale rice what can i make for dinner tonight
+i keep getting the same 5 customer questions by email how can i set up quick reusable replies in gmail
+how do i shoot a solo cooking video with one camera without boring wide angles
+make cover_v1.png look like a lost 1970s italian giallo movie poster
+whats a thoughtful under 40 dollar housewarming gift that isnt another scented candle
+tell me about options trading calls vs puts without sounding like a finance bro
+how do i build tension in a 30 second teaser without spoiling the main twist
+give me a mental model for sunk cost fallacy in career or dating choices
+my entrypoint.sh throws exec format error no such file or directory inside alpine linux
+alembic autogenerate keeps trying to drop tables that are supposed to stay there
+why do my jump scares feel cheap instead of earned in a short horror script
+tell me how the swiss banking system stayed neutral during world war 2
+why is git showing every single file as modified when i literally didnt touch anything
+make this cover letter paragraph explain why i left my last job after 4 months
+make my RPG quest journal text sound like actual handwritten rumors instead of wiki entries
+can u fix the tone of this Slack thread reply so i dont sound condescending
+yo explain `"gradient descent"` using a hiking analogy or something simple
+make this polite decline to speak at an unpaid panel sound gracious and busy
+can u sumarize keynes vs hayek in like three normal sentences
+why is my `backdrop-filter` not working inside the sticky header
+give the empty inbox screen a friendly vibe instead of just saying `"Nothing here"`
+need brand identity ideas for a ceramic studio that wants a raw earthy aesthetic
+make this python scraper handle pagination and rate limits nicely without getting blocked
+plz fix `Modal.svelte` the close X button sits too close to the title text
+why do my airpods keep switching back to my ipad when im trying to take a call on my phone
+whats the diff between precision and recall i mix them up every interview
+can we build a search bar in react that feels snappy and doesnt hit the backend on every keypress
+how do i position ten years of retail management for an operations manager role
+explain transformers like im 5
+rewrite this Discord announcement banning AI spam art without starting a massive flame war
+my iphone keeps autocorrecting normal words into weird all caps names how do i reset that
+can u make this bug report for mobile Safari layout glitches easier to understand
+sequelize migration ran out of order and now down() throws table does not exist
+need a quick way to figure out if refinancing my car loan actually saves money after fees
+kitchen faucet sprayer hose wont retract back up all the way anymore is the weight under the sink stuck
+whats a good cheap webcam that doesnt make me look washed out on zoom calls
+can u help me set up pihole or a simple ad blocker on my home network without breaking streaming apps
+plz make `Drawer.tsx` feel heavier and smoother when swiping it away
+refactor src/hooks/useAuth.ts cuz its doing way too much stuff in one giant effect
+why do neural nets need nonlinear activation functions like relu
+make this Discord bot help command description way simpler for non tech users
+whats a smart way to network for a career pivot when i hate cold messaging strangers
+help me reword this DMCA or takedown notice politely before i escalate it
+give me an intuitive explanation of central limit theorem without heavy stats
+can u help me map out a Sunday reset routine so monday mornings feel less chaotic
+my logo looks great big on desktop but turns into an unreadable smudge as a favicon
+give the login form inputs a nicer focus ring instead of that ugly blue outline
+help me cut bloat from my startup idea
+the mobile keyboard covers the submit button on my login screen
+make this email to my boss sound less passive aggressive tbh
+idk how to trace slow api calls end to end without adding giant observability bloat
+how do i keep fresh cilantro and parsley from turning into black slime in the fridge after 3 days
+need a realistic roadmap to leave agency work and go full time freelance within a year
+need a custom react hook for localstorage state that stays in sync across browser tabs
+make a clean factory pattern for generating mock database records in our vitest suite
+can u clean up C:\services\notifier.py its got hardcoded urls and zero error handling
+make a quick quiz on macroeconomic indicators cpi ppi and unemployment
+idk how to sequence learning TypeScript Nextjs and Postgres without tutorial hell
+noticed tiny black ants coming through the baseboard by my kitchen window whats the best way to wipe them out
+planning a cheap weekend road trip from austin where can we go within 3 hours that has good food
+idk how to structure error codes across backend and frontend so i18n messages work nicely
+why does reel_09.mp4 lose all sharpness when instagram compresses it
+whats the best approach to decide between hiring two juniors or one expensive senior engineer
+rewrite this cold pitch email to a newsletter creator about a cross promotion swap
+make this apology email for missing a client call because my calendar bugged out
+why do my fade transitions feel like a 2011 powerpoint presentation
+help me build a smooth feedback review workflow using `onboarding_flow.fig` and Loom videos
+can u turn these scattered bullet points from my notebook into a clean 1 page project brief
+make our express middleware log request duration and user id in a nice structured format
+why can my app inside docker not reach postgres at localhost:5432 on the host machine
+floating dropdown menu gets clipped behind the table header and z-index does nothing
+docker network prune broke my local dev stack and now dns lookup for db fails
+idk how quantum tunneling lets particles pass thru walls they shouldnt clear
+rewrite this sponsor read so it flows naturally out of a tech review video
+compare websockets vs server sent events for live chat updates
+whats the deal with gdpr vs ccpa if im building a tiny web app
+yo write a script to inspect slow query logs from C:\logs\pg_slow.log and rank worst offenders
+rewrite this Discord bot welcome DM so new users dont instantly mute the bot
+why is the dropdown arrow rotating around the wrong pivot point
+this modal animation feels floaty speed up the easing so it snaps into place
+need a step by step plan to host a neighborhood block party this summer
+help me plan a sabbatical year so i come back with a clear direction instead of just broke
+how do i run playwright tests in parallel using separate test user accounts so they dont collide
+help me polish this cover letter intro so it doesnt start with "I am writing to express"
+can u rewrite this awkward follow up after getting ghosted by a hiring manager
+im torn between two job offers help me build a weighted decision framework to compare them

@@ -1,0 +1,325 @@
+explain transformers like im 5
+whats the diff react vue
+can u break down how `"backpropagation"` works cuz every youtube video loses me halfway
+idk what eigenvalues even mean geometrically can someone make it click
+can u read `https://arxiv.org/abs/1706.03762` and break down the big idea in plain english so its not boring for my group
+wait if someone asks me in a system design interview why teams keep picking postgres over mongo what should i say
+tell me about the treaty of versailles and why it messed everything up later
+how does CRISPR actually edit dna without cutting the wrong stuff
+lowkey confused on bond yields going up when bond prices go down explain it good
+yo im studying for my algorithms interview and still lowkey dont get why `O(n log n)` is the bound for comparison sorting
+break down kubernetes vs docker for someone who barely gets containers yet
+make flashcards for macro policy
+explain quantum entanglement like were sitting at a bar and im half asleep
+how do mrna vaccines even tell my cells what protein to build
+whats a good mental model for understanding compound interest vs inflation
+yo explain `"gradient descent"` using a hiking analogy or something simple
+why is rust suddenly replacing go or c++ in backend tools idk
+tell me the real difference between copyright trademark and patent in simple words
+im prepping for a system design interview explain consistent hashing fast
+how does noise cancelling headphones actually block out airplane engine sounds
+wait what even is rag in ai apps and how is it diff from fine tuning
+explain bayes theorem without turning it into a giant algebra nightmare pls
+summarize how the 2008 financial crisis happened in like 5 easy steps
+whats the diff between tcp and udp and why do games use udp
+can u explain epigenetics like im in high school bio and kinda zoned out
+why did the roman empire split in two and did that make it weaker
+tell me about options trading calls vs puts without sounding like a finance bro
+explain `"CAP theorem"` with a real world restaurant or store analogy
+how do gps satellites know where my phone is down to a few feet
+whats the actual point of lora when training big language models
+break down the french revolution timeline bc all the phases blur together
+why do superconductors need to be freezing cold and whats the big deal if we fix that
+can u quiz me on dynamic programming patterns for coding interviews
+explain inflation super simple pls
+whats the difference between graphql and rest apis for mobile apps
+idk how `"Fourier transform"` turns messy sound waves into frequencies help
+how does photosynthesis actually turn sunlight into sugar step by step
+tell me about `https://arxiv.org/abs/2005.14165` what did gpt3 even change
+whats a fiduciary duty and why do financial advisors keep bringing it up
+explain why the sky is blue and sunsets are red without skipping the physics
+compare kafka vs rabbitmq for a small startup processing background jobs
+can u give me a mental model for thinking about opportunity cost in daily life
+wait how do neural networks learn if nobody programs the rules manually
+whats the diff between mitosis and meiosis i always mix them up on tests
+explain nuclear fusion vs fission and why fusion is so hard to keep going
+how does dns actually turn a website name into an ip address so fast
+idk why everybody keeps bringing up `"Nash equilibrium"` in econ class explain it without using the prisoner dilemma pls
+why did japan modernize so fast during the meiji restoration compared to neighbors
+tell me what `p < 0.05` really means in a study and why ppl misuse it
+explain fair use in copyright law so i know if my youtube clip is safe
+whats the difference between threads and coroutines in python or go
+can u explain how diffusion models turn random static noise into real pictures
+tell me about dark matter
+summarize the key idea behind `"Attention Is All You Need"` for a beginner
+how do credit default swaps work and why were they so toxic
+explain the gut microbiome and how it supposedly affects your mood or brain
+whats better to learn first for backend dev sql or nosql and why
+tell me how compilers and interpreters actually differ under the hood
+can u make a study sheet comparing keynesian vs austrian economics
+wait what is entropy really is it disorder or energy spreading out
+explain `useEffect` dependency arrays in react bc mine keeps infinite looping
+how did the silk road actually work was it one road or a whole network
+whats the difference between etfs and index mutual funds for normal investing
+break down how public key encryption keeps my bank login safe on public wifi
+tell me about rlhf and why chatbots suddenly got way nicer after it
+explain natural selection vs genetic drift with an easy animal example
+why do airplanes stay up is it bernoulli pressure or pushing air down
+compare sqlite vs postgres for a side project that might grow later
+can u give me 10 practice questions on constitutional law commerce clause
+how does a lithium ion battery hold a charge and why does it degrade
+whats the actual diff between `git rebase` and `git merge` explain clearly
+explain markov chains like im trying to explain it to my grandma
+what caused inflation to spike after 2020 supply chains or printing money
+tell me about black holes hawking radiation without heavy equations
+compare nextjs vs remix rn which one makes more sense for a dashboard
+how do search engines rank millions of pages in half a second
+explain `"overfitting"` in machine learning with a dumb everyday example
+whats the difference between tort law and criminal law if someone sues
+can u break down how the federal reserve actually sets interest rates
+why does `O(1)` hash map lookup sometimes slow down in real life
+tell me about the cold war proxy wars in asia in plain simple language
+how do touchscreens even know where my finger is without pressure
+explain neurotransmitters like dopamine and serotonin without pop science myths
+whats the diff between bert and gpt architecture wise
+why do metals conduct electricity so well while rubber doesnt
+can u summarize the antitrust case ideas behind breaking up big tech
+explain derivatives and integrals as speed vs distance so it finally sticks
+whats a good analogy for how garbage collection works in java or go
+how did the printing press change europe way faster than people expected
+tell me what embeddings actually look like inside a vector database
+compare redis vs memcached when do u actually need redis features
+explain wave particle duality without saying its both at the same time
+whats the difference between gdp and gnp and which one matters more
+how does bluetooth pair two devices without interfering with everyones phones
+can u make Anki style q&a cards for organic chemistry functional groups
+why did bretton woods collapse in the 70s and what replaced the gold standard
+explain `"B-trees"` and why databases love them instead of binary search trees
+tell me how vaccines create memory cells so i dont forget before my exam
+whats the difference between inductive and deductive reasoning with examples
+how does a refrigerator actually move heat out into a warm kitchen
+explain `https://arxiv.org/abs/2106.09685` why was lora such a big deal
+compare terraform vs ansible i keep confusing what each one does
+why do we have leap years and why are some century years skipped
+tell me about comparative advantage even if one country is better at everything
+how does a cpu know which instruction to run next inside the chip
+explain quantization in llms like shrinking a 4k photo or something
+whats the diff between habeas corpus and due process in real cases
+can u explain p vs np like im 12 and just like puzzles
+how do qr codes still scan even when part of the sticker is ripped off
+tell me why the bronze age collapse happened so suddenly everywhere
+explain inflation adjusted real returns vs nominal returns simply
+whats the deal with softmax why not just divide numbers by the sum
+compare tailwind css vs writing normal css modules on a big team
+how do tectonic plates actually move is it magma pushing or slabs sinking
+can u quiz me on linux networking commands for a junior sre interview
+explain marginal tax brackets bc my coworker thinks a raise loses him money
+whats the difference between synchronous and asynchronous io in servers
+tell me about crispr cas9 vs base editing in simple bio terms
+why do stars twinkle when planets in the night sky mostly dont
+explain monopolies vs oligopolies with real modern company examples
+how does an oled screen make true blacks compared to an lcd monitor
+can u break down the logic behind `SELECT *` being bad in prod tables
+tell me what caused the fall of the western roman empire vs the east
+explain covariance and correlation so i know why correlation has a limit
+whats the difference between docker images and running containers
+how do antibiotics kill bacteria without destroying human cells
+explain short selling stocks like im borrowing my friends video game
+why do neural nets need nonlinear activation functions like relu
+tell me about the industrial revolution why did it start in britain first
+compare websockets vs server sent events for live chat updates
+can u make a mental model for thinking in second order effects
+how does an mri machine see inside my knee without radiation
+explain `"deadlock"` in operating systems with the dining philosophers thing
+whats the difference between microeconomics and macroeconomics really
+tell me how http3 fixes head of line blocking over http2
+why does ice float on water when almost everything else sinks as a solid
+explain venture capital term sheets liquidation preference in simple words
+how did ancient polynesians navigate open ocean without compasses
+whats the difference between sgd and adam optimizer intuitively
+can u summarize the main argument of adam smith wealth of nations fast
+explain how a transistor acts like both a switch and an amplifier
+why do some countries have hyperinflation and cant just stop printing
+tell me about `"zero-knowledge proofs"` like proving i know a password without saying it
+compare typescript vs python type hints for catching real bugs
+how do circadian rhythms know when to make u sleepy without checking a clock
+explain the difference between correlation and causation with funny examples
+whats the deal with gdpr vs ccpa if im building a tiny web app
+tell me how a jet engine compresses air and spits out thrust
+why did the cuban missile crisis almost start ww3 and how did they deescalate
+explain matrix multiplication not as a grid rule but as a transformation
+how does `"page rank"` decide which web pages are important
+whats the diff between precision and recall i mix them up every interview
+can u walk me through how virtual memory and paging prevent crashes
+tell me about stoicism vs epicureanism without sounding like a podcast
+why do prices go up during tariffs who actually pays the extra cost
+explain how lithium is mined and why solid state batteries might replace it
+whats the difference between rest idempotency and safety in api design
+how do birds navigate thousands of miles using magnetic fields
+tell me the simple version of how https certificates get trusted by chrome
+explain the prisoner dilemma and why rational people end up worse off
+why did the library of alexandria actually decline was it one fire or slow neglect
+compare dynamo db vs postgres when scaling a high write app
+can u explain `"flash attention"` without drowning me in gpu sram math
+how does anesthesia knock u out do doctors even fully know yet
+tell me the difference between alpha and beta in investing simply
+eli5 why gold used to back money and why we ditched it
+im stuck on recursion vs dynamic programming when do u actually need memoization
+yo whats the diffrence between angular react and svelte in 2026 terms
+walk me thru how a microwave heats food without warming up the plate much
+is there a simple way to remember supply and demand shifts vs movements
+lowkey dont get why cnns work better on images than normal dense layers
+summarize what the magna carta actually did besides limiting the king a little
+trying to learn options greeks like delta and theta without falling asleep
+why do hurricanes spin one way up north and opposite down south
+give me a good analogy for how event loops work in javascript
+wait how can a tiny laser read billions of pits on an old bluray disc
+help me understand game theory zero sum vs positive sum games
+whats the point of normal forms in sql databases like 3nf
+make a quick cheat sheet for organic vs inorganic compounds for bio quiz
+idk why people say inflation is a hidden tax can u explian that
+how did ancient egyptians actually move those giant pyramid blocks around
+compare grpc vs rest when microservices talk to each other internally
+quiz me on common behavioral and system design questions for backend roles
+why does sound travel faster in water than air isnt water heavier
+break down what constitutional originalism vs living constitution actually means
+im confused about mitochondria having its own dna where did that come from
+tell me the real story behind the space race besides just landing first
+how do noise filters in pandas or signal processing smooth noisy sensor data
+whats a clean mental model for thinking about technical debt on a team
+wait why is `0! = 1` in math feels super arbitrary tbh
+compare pytorch vs jax if i wanna mess around with custom research models
+explain how a catalytic converter cleans car exhaust without getting used up
+why did the dutch tulip mania bubble pop so fast in the 1600s
+can u sumarize keynes vs hayek in like three normal sentences
+how do whales hold their breath for an hour without getting brain damage
+whats the difference between jwt tokens and server side sessions for auth
+trying to grasp general relativity like gravity bending spacetime fabric not a force
+give me flashcards for civil procedure jurisdiction vs venue in law school
+why do some stocks pay dividends while huge tech companies usually dont
+walk me thru how bgp routes traffic across the whole internet without melting
+idk how trees pull water 300 feet up without a mechanical pump inside
+compare kafka vs temporal for orchestrating long running payment workflows
+explain cognitive dissonance with a normal everyday excuse people make
+whats the deal with the printing of money causing currency devaluation abroad
+help me understand why complex numbers with `i` show up in electrical engineering
+why did the mongol empire spread so fast and then splinter right after
+make me a study guide on cellular respiration glycolysis krebs cycle stuff
+how does a ssd store data when the power is completely unplugged for years
+whats the diff between strict liability and negligence in personal injury law
+lowkey confused on why svms use the kernel trick to separate messy data
+tell me how the swiss banking system stayed neutral during world war 2
+give me an intuitive explanation of central limit theorem without heavy stats
+compare astro vs nextjs for a content heavy blog with light interactivity
+why do planes leave white condensation trails some days and nothing other days
+break down what yield curve inversion means and why traders panic over it
+im prepping for a ml interview explain bias variance tradeoff like im rusty
+how does your immune system tell your own cells apart from viruses
+whats the difference between a felony and a misdemeanor legally speaking
+wait why cant we divide by zero even with fancy calculus limits
+explain how raid 5 vs raid 10 protects hard drives from dying
+why did the renaissance happen in italy instead of france or england
+can u give me a mental model for survivorship bias with real examples
+how do solar panels actually knock electrons loose to make electricity
+whats the real difference between socialism communism and social democracy
+trying to understand `"amortized time"` for dynamic arrays resizing in c++
+tell me how fiber optic cables carry internet across oceans without losing signal
+quiz me on acid base chemistry ph buffers for an upcoming chem exam
+why do we get jet lag flying east way worse than flying west
+compare elastic search vs postgres full text search for a mid sized app
+explain how the electoral college works and why swing states get all the attention
+idk why `"latent space"` in generative ai sounds so sci fi explain it simply
+how do octopuses camouflage their color and texture in less than a second
+whats the diff between book value and market cap for evaluating a company
+walk me thru how tcp three way handshake sets up a reliable connection
+why did the eastern roman empire survive a thousand years longer than the west
+make flashcards for common design patterns like singleton factory observer
+how does a steam turbine actually turn heat into electricity at power plants
+explain the dunning kruger effect without being condescending about it
+whats the difference between mediation arbitration and going to court
+wait why does metal feel colder than wood in the exact same room
+compare vue vs svelte for someone coming straight from vanilla html and js
+help me understand Bayes updating like revising a hunch after new clues
+why did the gold rush change california law and water rights forever
+how does CRISPR gene drive spread a trait through a whole wild population
+whats the point of index funds beating active hedge funds most years
+break down attention masks in causal language models simply
+tell me how radar guns measure speeding cars using the doppler effect
+im stuck on pointers vs references in c++ when do u actually pick each
+why do monopolies hate competition if they supposedly drive innovation
+explain how cloud seeding tries to make rain and whether it actually works
+whats the difference between a subpoena and a search warrant in real life
+give me a mental model for sunk cost fallacy in career or dating choices
+how did medieval farmers use three field crop rotation before fertilizer
+compare kubernetes vs nomad for a small infra team that hates yaml sprawl
+explain monte carlo simulation like flipping weighted coins to guess odds
+why does boiling water at high altitude take longer to cook pasta
+can u summarize why the opium wars changed chinese history so drastically
+whats the diff between l1 and l2 regularization for shrinking model weights
+how do electric motors spin using magnets without touching anything inside
+tell me what insider trading actually counts as legally vs normal research
+wait why do neural networks suffer from catastrophic forgetting on new tasks
+explain plate tectonics subduction zones and why earthquakes happen near them
+whats the difference between gross margin operating margin and net profit
+walk me thru how a compiler turns source code into assembly instructions
+why did the marshall plan rebuild western europe so much faster than expected
+make a quick quiz on macroeconomic indicators cpi ppi and unemployment
+how does an electrocardiogram read heart electrical signals from skin stickers
+compare supabase vs firebase for a weekend hackathon app with auth
+explain occams razor and when the simplest explanation is actually wrong
+whats the difference between patent trolls and normal ip licensing companies
+idk how quantum tunneling lets particles pass thru walls they shouldnt clear
+tell me about the berlin airlift and why stalin backed down without war
+how do recommender systems avoid showing u the exact same song forever
+why does compounding debt spiral faster than people expect on credit cards
+break down `"double-entry bookkeeping"` so small business accounting makes sense
+whats the diff between prokaryotic and eukaryotic cells besides a nucleus
+compare duckdb vs pandas for crunching a 10gb csv file on a laptop
+explain how ultrasound machines turn sound echoes into baby pictures
+why did reconstruction after the us civil war fail to stick in the south
+give me flashcards for logical fallacies strawman ad hominem slippery slope
+how do deep sea fish survive crushing ocean pressure without popping
+whats the difference between sovereign debt and corporate junk bonds
+wait how does `git bisect` automatically hunt down the commit that broke stuff
+explain special relativity time dilation using two trains or twin clocks
+tell me why patents last 20 years while copyright lasts way longer
+compare tailwind vs bootstrap for shipping an internal admin tool quickly
+how do vaccines using weakened viruses differ from subunit vaccines
+whats the deal with `"vanishing gradients"` in deep recurrent networks
+why did the black death end up raising wages for surviving peasants
+im studying for an aws interview explain vpc subnets and nat gateways simple
+how does noise gate vs compressor work on vocals in audio engineering
+explain comparative negligence vs contributory negligence in car crash law
+whats the difference between a black dwarf white dwarf and neutron star
+walk me thru how `MapReduce` splits up giant datasets across cheap servers
+why do central banks aim for 2 percent inflation instead of zero percent
+can u summarize `"The Wealth of Nations"` invisible hand idea without politics
+how do honeybees communicate flower distance and direction by dancing
+whats the diff between static typing and dynamic typing in real large codebases
+explain how nuclear submarines stay underwater for months without refueling
+why did the haitian revolution shock every slaveholding empire back then
+make me 8 practice questions on probability conditional vs independent events
+how does a prism split white sunlight into a rainbow of colors
+compare rabbit mq vs redis streams for simple task queues in python
+tell me what `"arbitrage"` means in finance and why bots kill opportunities fast
+why do muscles get sore the day after lifting weights not right away
+explain the difference between parliamentary systems and presidential systems
+whats the point of acid transactions vs eventual consistency in databases
+how did the rosetta stone actually let scholars decode hieroglyphs finally
+give me a mental model for thinking about tail risk and black swan events
+why do wind turbines only have three blades instead of five or ten
+compare cloudflare workers vs aws lambda for low latency edge apis
+explain `"eigenvectors"` like stretching a rubber sheet in certain directions
+whats the difference between defamation libel and slander in court
+how do kidneys filter blood all day without dumping good proteins out
+tell me why the spanish flu of 1918 hit healthy young adults so hard
+wait how does `https://arxiv.org/abs/2203.15556` chinchilla scaling change model training
+explain price elasticity of demand with insulin vs movie tickets
+why did feudalism fade out in western europe earlier than eastern europe
+compare go channels vs async await in rust for concurrent network servers
+how do birds stay perched on high voltage power lines without getting shocked
+whats the difference between empirical research and theoretical papers
+can u break down how hedging works for airlines buying jet fuel ahead
+why does glass look clear when brick walls block light completely
+explain how vector databases use `HNSW` graphs for fast nearest neighbor search
+tell me the difference between fiscal deficit and total national debt simply

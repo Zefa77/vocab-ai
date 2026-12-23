@@ -1,0 +1,53 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "version": "v2",
+  "train_examples": 2250,
+  "val_examples": 250,
+  "train_metrics": {
+    "train_runtime": 320.0431,
+    "train_samples_per_second": 14.061,
+    "train_steps_per_second": 0.881,
+    "total_flos": 2360249736576000.0,
+    "train_loss": 2.061270013768622,
+    "epoch": 2.0
+  },
+  "eval_before": {
+    "label": "before_training",
+    "val_loss": 3.1016,
+    "perplexity": 22.233,
+    "filler_free_rate": 100.0,
+    "weak_word_free_rate": 100.0,
+    "protected_token_rate": 44.4,
+    "avg_output_words": 49.9
+  },
+  "eval_after": {
+    "label": "after_training",
+    "val_loss": 2.301,
+    "perplexity": 9.985,
+    "filler_free_rate": 100.0,
+    "weak_word_free_rate": 100.0,
+    "protected_token_rate": 100.0,
+    "avg_output_words": 27.8
+  },
+  "deltas": {
+    "val_loss_delta": -0.8006,
+    "perplexity_delta": -12.248,
+    "filler_free_delta_pct": 0.0,
+    "weak_word_free_delta_pct": 0.0,
+    "protected_token_delta_pct": 55.6
+  },
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj",
+    "in_proj_qkv",
+    "in_proj_z",
+    "in_proj_a",
+    "in_proj_b",
+    "out_proj"
+  ]
+}

@@ -1,0 +1,325 @@
+can u add a login thing with jwt in src/auth/token.ts that doesnt log ppl out every ten mins
+yo how do i make this postgres query faster its taking like 4 seconds on the dashboard
+need a quick python script to scrape product prices from https://shop.example.com/catalog and dump em in csv
+lowkey wanna refactor our giant api handler file into smaller cleaner modules without breaking any existing routes or changing response shapes for mobile
+can we build a search bar in react that feels snappy and doesnt hit the backend on every keypress
+idk how to handle stripe webhooks nicely in nextjs app router when they send duplicate events out of order during checkout spikes
+plz help me set up rate limiting on our public endpoints so bots cant spam https://api.example.com/v2
+add a file upload thing for user avatars that resizes them and puts em in s3 or whatever
+how do i wire up zustand so the cart state stays saved if someone refreshes the page
+write a node cli tool that reads C:\logs\app.log and spits out the weird 500 errors
+we need role checks so only "admin" users can hit the billing settings endpoint
+make a cron job for expired sessions
+this react table is laggy af whenever there r more than 2000 rows and sorting takes forever can u make it feel way smoother
+idk why my graphql resolver is doing like fifty sql queries for one list reqeust fix it plz
+can u build a retry queue with redis so failed emails dont just vanish into thin air
+help me add google oauth to our express app without a bunch of messy boilerplate
+need a script in C:\app\worker.py to watch a folder and process new pdfs automatically
+how do i cache api responses in nextjs cleanly so it updates when someone edits a post
+better json error handler for our api
+can we add optimistic updates when a user likes a comment so the ui feels instant
+yo write a bash or python thing to backup our sqlite db to a bucket before deploys
+i wanna split the auth logic out of server.ts into something cleaner and easier to test
+build a webhook sender with hmac signatures so our customers know payloads came from https://hooks.myapp.io/events
+can u make a pagination hook for react query that handles infinite scroll without weird jumps
+add "editor" and "viewer" role checks
+idk the cleanest way to run database migrations automatically when the docker container boots up
+add a csv export button on the orders page that streams big files instead of timing out
+help me write vitest unit tests for src/utils/pricing.ts cuz right now there r zero tests
+make this python scraper handle pagination and rate limits nicely without getting blocked
+can u refactor our redux store its way too verbose and kinda painful to add new slices
+need a cli flag --dry-run in scripts/cleanup.py so i dont accidentally nuke production rows
+how do i set up cors properly in fastapi so https://app.example.com works and random sites dont
+build a background job thing for generating big pdf reports and emailing a download link later
+plz clean up the messy nested ifs in src/services/checkout.ts and handle edge cases better
+can we add a global search modal like cmd+k that searches users projects and tasks
+yo my websocket chat keeps dropping connections how do i add automatic reconnect stuff
+write a sql view or materialized thing for monthly revenue so the analytics page loads fast
+i need to validate incoming webhook json with zod before it touches our postgres tables
+how do i implement api key rotation where old keys still work for like 24 hours
+make a simple queue in node without bringing in massive infra if thats even possible
+can u add dark mode persistence in nextjs app router without that annoying white flash on load
+help me build a bulk import endpoint that parses messy excel sheets and reports bad rows
+idk how to structure a monorepo with shared typescript types between api and web apps
+need a way to debounce and cancel stale fetch requests in our react autocomplete box
+yo can u make C:\tools\migrate_users.py faster its crawling thru 100k records one by one
+add soft deletes to our prisma schema so deleting a workspace doesnt wreck foreign keys
+how should i handle refresh tokens safely in cookies instead of shoving everything in localstorage
+build a health check endpoint at /api/health that actually pings redis and postgres
+can u write a playwright test that logs in as "admin" and checks the billing page loads
+make our express middleware log request duration and user id in a nice structured format
+need a python cli with click that syncs local json files up to https://api.example.com/v2/configs
+idk why react is re-rendering the whole sidebar whenever i type in the filter box
+can we add row level security or tenant filtering so orgs never see each others stuff
+help me turn this callback hell node script into clean async await with proper timeouts
+build a drag and drop multi file uploader that shows progress bars and lets u cancel
+how do i prevent race conditions when two users claim the same promo code at once
+plz make a nightly job that summarizes usage stats and posts a slack message
+refactor src/hooks/useAuth.ts cuz its doing way too much stuff in one giant effect
+can u set up bullmq with retries and dead letter logging for our video transcode jobs
+need a graphql subscription or polling thing for live order status updates on checkout
+yo write a quick node script to seed fake realistic users and orders into postgres
+how do i stream llm or server responses to the browser nicely using fetch and readable streams
+make a wrapper around axios or fetch that automatically refreshes expired auth tokens
+can we add idempotency keys to POST /api/charges so double clicks dont charge twice
+idk how to test cron jobs locally without waiting around for midnight to hit
+help me design a clean folder structure for a medium sized nextjs and trpc project
+build a tag input component in react where users can type create or pick existing tags
+need a python script to pull daily metrics from https://analytics.internal.net/export and store in duckdb
+make this sql search query handle typos or partial matches better than basic LIKE stuff
+can u add feature flags with a simple db table and react hook so we can toggle stuff live
+yo my node server eats memory when parsing huge json uploads how do i stream it instead
+write a github action or pre-push script that runs typecheck lint and tests automatically
+idk what good way to handle timezone conversion across our postgres timestamps and react ui
+can u add an audit log table that tracks who changed what in "admin" settings
+help me mock third party stripe calls in pytest so tests run fast offline
+build a short link service in node with redis caching and click counting
+need a cleaner way to manage environment variables and fail fast if one is missing on boot
+plz fix our nextjs middleware in src/middleware.ts its redirecting logged in users in a loop
+how do i batch database inserts in sqlalchemy so importing 50k rows doesnt hang
+can we add keyboard shortcuts and undo support to our react kanban state store
+yo make a simple scraping script that grabs job postings and skips ones we already saw
+need to restrict file uploads to real images and pdfs not just trusting the filename extension
+how do i set up connection pooling with pgbouncer or prisma so serverless functions dont exhaust postgres
+build a notification bell dropdown that marks items read optimistically and syncs in background
+can u refactor our messy form state into react hook form with zod validation
+idk how to gracefully shut down our node worker so active jobs finish before deploy kills it
+write a sql query to find duplicate customer emails and merge their order history safely
+make a cli progress bar in python for C:\data\import_leads.py so i know it isnt frozen
+can we add cursor pagination to GET /api/messages because offset pagination gets super slow
+help me split our monolith express app into separate auth billing and core services cleanly
+need a way to lock a row in postgres while a background worker processes payout math
+yo how do i cache expensive graphql fields per user without leaking private data
+build a react hook for polling an async job endpoint until status becomes "completed" or "failed"
+can u make our search bar highlight matching words in the dropdown results nicely
+idk how to verify github webhook payloads in python fastapi using the raw request body
+plz add structured validation errors so the frontend knows which exact form field broke
+need a lightweight state machine for order statuses so invalid transitions cant happen
+how do i run a python fastapi server with multiple workers cleanly behind nginx
+make a react error boundary around the chart widgets so one crash doesnt blank the whole page
+can u write a script to migrate images from local disk ./uploads over to cloudflare r2
+yo my typescript build is getting slow how can i clean up project references or imports
+need a custom react hook for localstorage state that stays in sync across browser tabs
+how do i implement magic link passwordless login that expires after 15 minutes
+build a rate limiter using redis sliding window instead of fixed buckets for smoother limits
+can u clean up src/db/queries.ts and use prepared statements or typed query builders
+idk why my nextjs server action isnt revalidating the cache after mutating a todo
+help me build a queue worker in python that reads from sqs and updates postgres
+make a reusable data table component in react with sorting filtering and url query params
+can u add a "read_only" role that blocks all POST PUT DELETE requests in middleware
+yo write a quick python tool to diff two huge csv files and output changed rows
+need to sanitize user html input before saving markdown previews so xss isnt a thing
+how do i handle file downloads from an authenticated api endpoint in react cleanly
+build a scheduled task that checks expiring subscriptions and triggers renewal reminders
+can u refactor our spaghetti state logic in src/store/checkoutSlice.ts into cleaner reducers
+idk how to trace slow api calls end to end without adding giant observability bloat
+make a cli tool in node that scaffolds new feature folders with index test and types files
+help me set up sqlite with wal mode in python so concurrent reads dont lock up
+can we add request deduplication on the client so duplicate simultaneous fetches share one promise
+yo how do i implement two factor totp codes in node with backup recovery codes
+need a way to index postgres jsonb columns so filtering by nested metadata is actually fast
+plz add a retry backoff wrapper for calling flaky external apis like https://api.vendor.org/v1
+how do i build a live log viewer in react that auto scrolls unless the user scrolls up
+can u make a webhook test endpoint that logs headers and body nicely for debugging
+idk the best way to store hierarchical categories in sql so fetching a tree isnt recursive hell
+help me write integration tests against a real test postgres container instead of mocking everything
+build an image upload flow using s3 presigned urls so files dont proxy through our node server
+can u clean up C:\services\notifier.py its got hardcoded urls and zero error handling
+need a react context or store for toast notifications that can also be triggered outside components
+yo how do i handle multi step wizard forms in nextjs without losing data on back button
+make a python script to fetch paginated json from https://api.github.com/orgs/acme/repos and save to sqlite
+can we add soft rate limits that warn in headers before hard blocking abusive ips
+idk why my express app leaks memory under load prolly something with event listeners or caching
+help me design a clean repository pattern around postgres so sql isnt mixed inside controllers
+build a command line scraper in node with playwright that waits for lazy loaded cards
+can u add automatic token refresh to our graphql urql or apollo client cleanly
+need a cron job that prunes old log files in /var/log/myapp older than 30 days
+yo make a simple feature flag middleware that checks a "beta_tester" flag on the user object
+how do i handle partial failures when processing a batch of 500 webhooks in a queue
+can u refactor src/pages/api/users.ts to use app router route handlers and zod schemas
+idk how to write a good search ranking query in postgres full text search with weights
+help me build a drag to reorder list in react that persists sort order cleanly to sql
+need a python async worker using httpx to ping 200 urls concurrently without blowing file descriptors
+make a cleaner dependency injection setup in typescript so swapping the email provider is trivial
+can we add optimistic locking with a version column so concurrent edits dont overwrite silently
+yo how do i build a permission matrix ui and backend check for granular resource permissions
+write a script that exports postgres schema and seed data into C:\backups\dev_seed.sql cleanly
+idk why my background jobs run twice when i scale up to two node replicas
+can u add gzip or brotli compression and proper etags to our custom static file server
+help me split our huge tailwind and react component src/components/Dashboard.tsx into smaller pieces
+need a simple in memory lru cache in typescript with ttl expiration for hot config lookups
+make a python script that converts messy nested json logs into flat ndjson for querying
+can u build a webhook delivery dashboard query showing success rate and recent failed attempts
+yo how do i securely store third party oauth tokens encrypted at rest in postgres
+need a react hook for infinite scrolling a feed using intersection observer cleanly
+plz add request id correlation headers across our api gateway and worker queue logs
+how do i test rate limiting middleware in vitest without actually sleeping for sixty seconds
+can u make a cli command `sync-db` that pulls staging data and anonymizes user emails
+idk how to structure error codes across backend and frontend so i18n messages work nicely
+help me build a pauseable resumable file uploader using tus or chunked uploads
+need a postgres trigger or app event that updates search vectors whenever a post changes
+make our node graphql server use dataloader so nested author queries dont hammer the db
+can u write a quick python tool to parse xml feeds from https://feeds.example.org/news.xml into postgres
+yo how do i protect internal admin routes in nextjs server components not just hiding buttons
+need a cleaner way to handle loading empty and error states across all our react data widgets
+add api response schema drift tests plz
+how do i build a fast command palette search modal in react that indexes nested menu items locally and remembers recent picks nicely
+can u add pkce flow to our oauth client in src/auth/oauth.ts so mobile apps work safely
+yo write a python script with typer that bulk renames messy s3 keys inside our media bucket
+fastapi background task dies silently help
+need a cleaner way to share auth state across nextjs client components and server layouts
+make a postgres migration that backfills 500k rows in small chunks without locking the whole table
+can we add webhook signature verification for shopify orders hitting https://api.example.com/webhooks/shopify
+help me refactor src/utils/helpers.ts its basically a junk drawer of 40 unrelated functions
+how do i implement a sliding session cookie that refreshes automatically when a user is active
+build a node script that scrapes dynamic pricing tables behind a login using playwright cleanly
+plz add a rate limit bypass header like "x-internal-bypass" for our own integration tests
+yo my react query cache keeps showing stale user profile stuff right after editing settings until i hard refresh the whole browser tab
+write a sql query using window functions to get each users latest subscription event cleanly
+make a cli to check env files
+can u make C:\jobs\daily_sync.py log to rotating files instead of spamming stdout forever
+idk how to handle multipart file uploads in fastify without buffering huge videos into ram
+help me set up msw mock handlers so frontend devs can build against https://api.example.com/v2 offline
+make a cron job that checks stuck "processing" jobs older than two hours and marks them failed
+can we add field level permissions so "support" agents cant see full credit card or ssn fields
+yo how do i prevent n+1 queries when serializing nested comments in django or sqlalchemy
+build a reusable confirm dialog hook in react so we stop duplicating modal state everywhere
+need a python script to poll an rss feed every 10 mins and push new links to discord
+how do i strip exif gps metadata from uploaded user photos before saving them to s3
+plz clean up our messy express router setup and add automatic openapi docs generation
+can u add server sent events to stream build logs from our python runner to react
+idk why typescript keeps complaining about circular imports between src/models/user.ts and order.ts
+write a queue consumer in node that batches 50 analytics events before inserting into clickhouse
+make our search bar support keyboard arrows enter and escape properly without losing focus
+need a way to revoke all active refresh tokens when someone hits "log out everywhere"
+yo can u optimize this sql join on events and users its doing a full sequential scan
+help me build a custom react hook for form dirty state and unsaved changes browser warning
+how do i run playwright tests in parallel using separate test user accounts so they dont collide
+build a lightweight webhook relay in node that forwards payloads to local dev ports nicely
+can u refactor our messy fetch wrappers in src/api/client.ts to handle timeouts and abort signals
+idk the best way to implement cursor based infinite scroll with bi-directional loading in react
+need a python script to convert C:\exports\legacy_users.xml into clean normalized postgres tables
+make our api return consistent camelCase json even though postgres columns are snake_case
+can we add a dead simple in-memory cache with stampede protection for expensive homepage queries
+yo write a node cli tool that checks broken links across https://docs.example.com recursively
+how do i implement soft rate limiting per api key tier like "free" vs "pro" plans
+plz fix my celery worker config its hoarding tasks on one worker while others sit idle
+build a drag and drop csv column mapper ui in react for messy customer uploads
+can u add structured audit trails whenever an "owner" invites or removes team members
+idk how to mock system time cleanly in vitest for testing trial expiration logic
+help me split our giant 900 line react checkout component into smaller hooks and subcomponents
+need a postgres partial index so querying active unread notifications stays under 5ms
+make a python async script that downloads 1000 thumbnails concurrently with proper retry backoff
+can we add csrf protection to our custom express session auth without breaking api clients
+yo how do i sync filter state between react zustand store and browser url search params
+write a quick migration script in node to hash legacy plaintext api keys with sha256
+idk why my nextjs route handler caches GET responses even when the underlying db changed
+need a cleaner way to register and validate scheduled cron tasks in C:\app\scheduler.py
+build a file tree explorer component in react with lazy loading folders on expand
+can u add a webhook replay button in the admin api so failed events can be retried manually
+help me turn this messy bash deployment script into a clean typed python cli tool
+how do i implement optimistic concurrency checks on PATCH /api/documents/:id using etags
+make a node script that watches local markdown files and rebuilds a json search index
+can we add per-route timeout middleware in hono or express so hung handlers return 504
+yo my graphql schema is getting huge how do i modularize resolvers and type defs cleanly
+plz write pytest fixtures that spin up an isolated sqlite or postgres schema per test file
+need a way to throttle outbound webhook deliveries per customer domain so we dont ddos them
+how do i build a custom useDebounce hook in typescript that doesnt recreate timers weirdly
+can u refactor src/lib/payments.ts behind an interface so adding paypal later is painless
+idk how to stream a dynamically generated zip archive of user files straight from node to browser
+help me add full text search to sqlite using fts5 for our local desktop electron app
+build a background worker in python that reads redis streams and handles consumer group acks
+can we add role inheritance so "admin" automatically gets all "moderator" and "member" rights
+yo write a script to inspect slow query logs from C:\logs\pg_slow.log and rank worst offenders
+need a react hook that tracks online offline status and flushes queued mutations on reconnect
+make our rest api support sparse fieldsets like ?fields=id,name,email cleanly
+can u clean up our messy auth guard logic in src/components/ProtectedRoute.tsx
+idk why my puppeteer scraper gets flagged right away how do i make requests look normal
+help me build an idempotent webhook ingestion pipeline using postgres unique constraints
+how do i schedule user specific reminder emails at their local 9am in bullmq
+build a reusable pagination bar component that works nicely with server rendered nextjs pages
+can u add automatic schema migration checks in ci so nobody forgets to commit migrations
+yo my python pandas script runs out of memory on 4gb csvs how do i process chunks instead
+need a simple pubsub wrapper over redis in node for broadcasting realtime dashboard updates
+plz add better logging around failed jwt verifications in src/auth/verify.ts without leaking secrets
+how do i build a multi select combobox in react with async search and keyboard tags
+can u refactor our callback based redis client calls to modern async promises cleanly
+idk how to test file upload endpoints in supertest or fastapi testclient with fake images
+make a cli command that tails production worker logs and colorizes errors nicely
+need a postgres cte query to recursively fetch all nested comments up to depth 5
+can we add api versioning at https://api.example.com/v3 without duplicating every controller
+yo how do i prevent duplicate cron executions when running multiple python worker pods
+build a clean state reducer for complex table filters sorting and column visibility
+help me write a node script to verify webhook ssl certs and alert before they expire
+can u make our react autocomplete cache previous query results in memory for instant backspaces
+idk why my prisma transaction keeps timing out when creating an org and seeding defaults
+need a python tool to scrape product specs from messy html tables and output typed json
+how do i add signed expiring download links for private files stored on local disk
+plz clean up our spaghetti state synchronization between localstorage and react context
+can u build a simple job status dashboard endpoint showing queued active and failed counts
+yo write a sql upsert query that only updates rows if the incoming timestamp is newer
+help me add circuit breaker logic around flaky calls to https://payments.vendor.io/charge
+make a reusable async button component in react that locks double clicks and shows spinner
+can u refactor C:\scripts\etl_pipeline.py so extract transform and load are testable functions
+idk how to handle webhook ordering when an "updated" event arrives before "created"
+need a fast prefix search trie or index in node for 50k city names in memory
+how do i set up row level audit columns created_by and updated_by automatically in sqlalchemy
+can we add graceful fallback when redis goes down so rate limiting doesnt crash the whole api
+yo how do i structure feature based folders in react instead of dumping everything in components
+build a node cli that diffs two openapi specs and flags breaking response changes
+plz add gzip compression to large json payloads sent from our python fastapi endpoints
+need a way to cancel running background export jobs when the user hits abort in the ui
+can u make our postgres full text search ignore accents and handle english stemming nicely
+idk why my websocket server drops messages under burst traffic prolly need backpressure handling
+help me write unit tests for src/services/billing.ts covering prorated upgrades and refunds
+make a clean factory pattern for generating mock database records in our vitest suite
+can u add a "read_only_admin" role that can view audit logs but never mutate billing
+yo write a python script to deduplicate and merge overlapping jsonl files in C:\data\events
+how do i implement magic byte checks in node to verify an uploaded file is really a png
+build a react hook for managing undo redo history stacks in our canvas editor state
+can u refactor our messy raw fetch calls into typed tanstack query hooks with shared keys
+idk how to handle distributed cron locking using redis setnx or postgres advisory locks
+need a simple script to benchmark latency of https://api.example.com/v2/search under 50 concurrent users
+make our graphql error formatter hide internal stack traces in production but keep codes
+can we add automatic retry on transient postgres deadlock errors in our worker helper
+yo how do i build a clean plugin architecture in typescript so third parties can register hooks
+plz fix our nextjs image proxy config so external avatars from https://cdn.example.net load nicely
+need a python cli with rich progress tables for migrating assets from azure blob to s3
+can u add optimistic cache updates when deleting an item from a paginated react query list
+idk why my node worker process hangs at exit prolly an open database pool or redis handle
+help me design a clean typed event bus in typescript so order placement triggers confirmation emails and analytics without coupling everything together
+make a sql query that computes 7 day rolling active users cleanly without blowing memory
+can u add request payload size limits per route in express so upload endpoints allow more
+yo write a quick script to validate every webhook url in our db is still reachable
+build a searchable dropdown in react that virtualizes 10000 options cleanly with zero lag
+need a way to batch 500 user notifications into single digest emails every morning at 8am
+how do i test nextjs server actions cleanly without spinning up the entire browser
+can u clean up src/workers/emailQueue.ts and separate config setup from job handler logic
+idk the best way to share validation rules between our python backend and typescript frontend
+help me add keyset pagination to our activity feed endpoint so page 500 stays fast
+make a python scraper using httpx and selectolax that respects robots.txt and custom delays
+can we add per-tenant encryption keys or separate schemas cleanly in our postgres setup
+yo how do i implement drag and drop file upload directly into a rich text comment box
+write a node script that exports a clean postman or insomnia collection from our express routes
+plz add a health check for C:\app\worker.py that writes a heartbeat file every 30 seconds
+need a react context selector pattern so updating one field doesnt re-render 50 sibling cards
+how do i prevent open redirect bugs in our login callback url ?next= parameter nicely
+can u refactor our huge switch statement in src/handlers/webhooks.ts into a typed handler map
+idk why sqlalchemy keeps raising detached instance errors when returning models from async routes
+cli tool to run changed jest tests
+make our file uploader retry failed chunks automatically up to three times before giving up
+can we add webhook event filtering so users only subscribe to "invoice.paid" or "user.created"
+yo how do i stream postgres query results to csv in node without loading everything into memory
+build a clean config loader in python pydantic that supports .env overrides and nested settings
+need a good way to cache computed user permissions in redis with short ttls and also invalidate em right away when roles change
+can u add rate limiting by authenticated user id instead of ip so office wifi doesnt get blocked
+idk how to structure integration tests for stripe subscription lifecycle webhooks cleanly
+help me optimize our react search results list by memoizing heavy row components properly
+make a simple script that cleans orphaned files in s3 not referenced by any postgres row
+can u add a "super_admin" impersonation feature with strict audit logging and clear ui banner
+yo write a python helper to parse messy date strings into utc iso timestamps reliably
+build a queue priority system in bullmq so password reset emails jump ahead of bulk newsletters
+need a clean abstraction over redis caching and an in-memory fallback map so new devs can run the backend locally without spinning up docker
+can u fix our typescript path aliases in tsconfig.json so vitest and node both resolve them
+react form resets on error plz help
+help me build an automated smoke test script that hits https://api.example.com/v2/health after deploy

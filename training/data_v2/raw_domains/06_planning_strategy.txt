@@ -1,0 +1,325 @@
+need a realistic 48 hour hackathon plan for a team of three building an ai chrome extension
+idk how to scope our hackathon project so we actually finish a working demo by sunday morning
+help me figure out what features to cut from `hackathon_pitch.md` before coding starts tonight
+whats a smart way to split up backend and frontend work for a 24hr hackathon
+can u make a rough timeline for our climate tech hackathon team so nobody is waiting around
+my hackathon team keeps arguing over postgres vs firebase and react vs svelte with 30 hours left pls give us a smart decision plan
+turn this messy hackathon idea into a demo
+need a backup plan in case our scraper breaks halfway through the hackathon on saturday
+help me organize tasks for four people at our first hackathon idk where to start
+give me a good strategy to win best design at a college hackathon without overbuilding
+we only have 36 hours left and zero UI done how do we triage this
+whats the fastest path to a clickable hackathon prototype that still looks legit to judges
+can u help me map out roles for a two person hackathon team doing voice ai
+scope a simple study buddy hackathon app pls
+how should we divide the last 6 hours of a hackathon between bug fixes and slides
+need a solid roadmap for a tiny SaaS MVP i can ship solo in four weeks
+idk what actually belongs in an "MVP" vs version two for a dog walking marketplace
+help me cut bloat from my startup idea
+whats a smart way to validate a B2B invoicing tool before writing real backend code
+can u look at my rough startup concept and help me plan a lean validation sprint
+kinda overwhelmed trying to map out a tiny fintech MVP while working my day job and raising kids idk where to start
+give me a realistic build order for a micro SaaS with auth billing and one core workflow
+how do i stop adding cool ideas to `MVP_SCOPE.md` and actually ship the thing
+whats the best approach to test demand for a niche newsletter platform in two weeks
+need help turning a bunch of customer interview notes into an actual MVP plan
+can u help me figure out if a concierge MVP makes sense before building automation
+how long should an initial MVP build take if im using no code plus custom scripts
+help me prioritize the first five screens for a habit tracking app for ADHD folks
+what should i do first when planning a two sided marketplace so i dont hit the cold start wall
+give me a low risk plan to launch a paid beta to twenty early users
+need to write a clean feature spec for dark mode and custom themes without missing edge cases
+i have four pages of rambling product notes from stakeholder calls can u help me turn them into a clean spec engineers wont hate
+idk how to structure `FEATURE_SPEC.md` for a new team permissions system
+whats missing when i write specs for notification preferences and email digests
+can u help me scope a global search feature so it doesnt turn into a three month project
+how do i write acceptance criteria for a drag and drop kanban board feature
+need a smart way to spec out an undo delete flow for a collaborative doc editor
+help me break down a billing upgrade flow into small shippable tickets for next sprint
+whats the best way to document API limits and error states in a product spec
+trying to spec an onboarding checklist for new signups pls tell me what i should include
+can u help me tighten up `search_v2_spec.docx` its way too vague right now
+how do i plan a phased rollout for a major dashboard redesign without breaking power users
+simple spec template for small internal admin tools
+what edge cases do people always forget when planning a file upload and preview feature
+help me scope out a basic referral program feature that we can ship in one sprint
+need a chill but realistic study schedule to pass AWS solutions architect in six weeks
+idk how to balance leetcode prep and system design reading with a full time job
+can u make me a 30 day cram plan for organic chemistry finals im kinda panicking
+help me organize my spanish learning routine so i actually stick to it after week two
+whats a smart way to schedule spaced repetition alongside heavy textbook reading
+need a study plan for the GRE where i mostly suck at quant and timing
+how should i structure two hours a night for learning rust from scratch
+weekend cram schedual for three missed lectures
+im taking four hard CS classes this semester help me map out a weekly study rhythm
+pls help me turn `exam_topics.txt` into a day by day review schedule before friday
+whats the best approach to prep for behavioral and coding interviews in three weeks
+need a realistic low burnout study schedual for the bar exam starting pretty much from scratch in may while im still working part time
+how do i plan deep focus study blocks when my mornings are totally unpredictable
+help me figure out a realistic schedule to finish this online ML course before my sub renews
+can u organize a group study plan for four med students reviewing anatomy together
+need a realistic 4 day gym split for someone who sits at a desk ten hours a day
+idk how to plan a half marathon training schedule around travel and weird work shifts
+can u make a simple home workout plan with just dumbbells and a pullup bar
+help me build a beginner friendly 12 week routine that doesnt wreck my knees
+whats a smart way to combine strength training and cycling without burning out
+need a 30 minute morning mobility and core plan i can actually do before coffee
+how do i plan a realistic return to lifting after taking four months off
+can u adjust my push pull legs gym split so my legs arent completely dead when i play pickup basketball on thursday nights
+low impact workout plan for bad ankle
+help me organize a travel workout plan for two weeks stuck in hotel rooms
+whats a good progression plan for getting my first five strict pullups
+need a realistic routine to build stamina for a big hiking trip in september
+can u help me map out a four week calisthenics starter plan no gym membership
+balanced gym split so i stop skipping legs
+how should i structure cardio and weights in the same week if my goal is fat loss
+chill 5 day tokyo trip iterinary pls
+help me plan a realistic week in italy without spending half the trip on trains
+can u organize a 4 day road trip down the pacific coast highway with good food stops
+idk how to structure a family trip to yellowstone with two kids under eight
+whats a smart way to group neighborhoods for a three day first visit to london
+help me tighten up `paris_itinerary.md` we definitely put too much stuff on day two
+need a budget friendly weekend trip plan to montreal from boston by car
+how do i plan a ten day japan trip around crazy cherry blossom crowds in april without spending half my vacation standing in lines
+can u build a loose itinerary for four friends going to austin for music and tacos
+need a realistic layover plan for 8 hours in amsterdam with carry on bags
+help me map out a national parks loop from las vegas in late october
+whats a good way to sequence island hopping in greece for nine days in june
+can u help me plan a solo hiking and hot springs weekend somewhere driving distance from denver
+need a rain friendly backup itinerary for a coastal trip to oregon next month
+how should i pace a two week backpacking trip across portugal and spain
+need a realistic timeline for planning a 60 person backyard wedding on a super tight budget when half the family lives out of state
+help me organise a two day company offsite for twenty remote folks idk where to start
+can u make a checklist for hosting a local tech meetup at a coworking space
+whats a smart way to plan a surprise 30th birthday dinner without tipping off my partner
+idk how to structure the run of show for a half day product design workshop
+help me put together `hackathon_event_ops.csv` so we dont forget AV and food timing
+need a step by step plan to host a neighborhood block party this summer
+how do i plan a smooth virtual conference with three tracks and live Q&A
+can u help me coordinate volunteers and check in flow for a 200 person charity 5k
+whats the best approach to schedule catering setup and cleanup for an office holiday party
+need a clean planning timeline for launching a small weekend pop up market
+low stress game night plan for ten people
+how far ahead should i book vendors and send invites for a fall baby shower
+can u build a production checklist for recording a live podcast panel in front of an audience
+need a realistic plan to organize a multi family thanksgiving dinner without three people making mashed potatoes
+everything feels urgent right now help me figure out what to actually do today
+idk how to prioritize forty random tasks in `backlog.txt` when everything has a deadline
+can u help me sort out my week using impact vs effort without overcomplicating it
+need a smart way to say no to low value requests while looking like a team player
+how do i prioritize bug fixes vs new features when customers are complaining about both
+im seriously drowning in unread slack messages half finished google docs and random action items pls help me organize my stuff before monday
+smart way to priortize my monday mornings
+help me triage this messy to do list
+how should i rank competing stakeholder requests when the CEO keeps changing his mind
+need a quick framework to decide which tech debt actually hurts us right now
+can u help me clean up my jira backlog its got 300 old tickets nobody reads
+whats the best approach to balance maintenance work with flashy roadmap goals
+help me figure out what to drop from my plate this month so i dont miss the big release
+idk how to separate "urgent" noise from real strategic work when managing a small team
+need a simple way to reprioritize mid week when an unexpected outage eats tuesday
+how do i decide between finishing three small tasks or starting one huge gnarly project
+pls help me sort through my side project ideas and pick just one to focus on
+whats a realistic way to prioritize study topics when i only have four days left
+help me figure out which client deliverables actually need polish vs just done
+need a sane method to prioritize home repair projects before winter hits
+im terrible at estimating how long coding tasks take how do i plan my days better
+help me build a realistic daily schedule for deep work when i have three hours of meetings
+can u help me time block my tuesdays and thursdays around school pickup
+idk why my mornings disappear before lunch need a smart way to protect focus time
+whats a good weekly review habit that takes fifteen minutes and actually works
+help me fix my calender its wall to wall 30 minute status calls all week and i literally get zero deep work done
+need a realistic routine for managing a freelance design biz alongside part time grad school
+how do i batch emails admin and slack checks without missing urgent stuff
+simple timeboxing schedual for ADHD brains pls
+whats the best approach to plan my week when client revisions show up randomly
+help me organize my digital life my desktop bookmarks and `notes.md` are total chaos
+need a realistic plan to stop working past 8pm every night without falling behind
+how should i schedule creative writing time before my brain gets fried by day job meetings
+can u help me map out a Sunday reset routine so monday mornings feel less chaotic
+pls give me a practical way to track where my hours actually go for one week
+im starting a new hybrid schedule help me plan which tasks go on office days vs home days
+whats a smart way to handle context switching between three unrelated projects
+need a low friction system to capture random ideas without derailng what im currently doing
+how do i plan a productive four day workweek without cramming ten hours into each day
+help me design a morning routine that doesnt require waking up at 5am
+thinking about switching from QA into product management at a mid size startup what is a realistic 6 month plan i can stick to
+idk how to pivot from teaching into UX research without going back for a masters
+help me map out a career transition from finance ops to data analytics this year
+can u help me plan how to build a portfolio while working full time in customer support
+whats a smart way to go from senior IC engineer to engineering manager at my current company
+need a realistic roadmap to leave agency work and go full time freelance within a year
+how do i strategize a move from hardware engineering into climate software roles
+pls help me figure out if i should take this startup offer or stay at big tech for vesting
+can u put together a 90 day plan for breaking into technical writing from software dev
+im burned out in nursing and want to move into health tech ops where do i even start
+help me organize a job search schedule so im not doomscrolling linkedin for four hours a day
+whats the best approach to prepare for a pivot from marketing into growth product
+need a realistic plan to test consulting on the side before quitting my salaried job
+how do i build credibility for a career switch into cybersecurity without fancy certs
+can u help me map out skills gaps in `career_notes.txt` for an AI product engineer role
+whats a smart way to network for a career pivot when i hate cold messaging strangers
+help me plan a sabbatical year so i come back with a clear direction instead of just broke
+realistic timeline for leaving academia for biotech
+how do i position ten years of retail management for an operations manager role
+can u help me weigh staying for a promotion vs jumping ship for a 20 percent raise
+need a realistic business model for a hyperlocal dog grooming directory without charging crazy fees
+idk whether to price my dev tool as usage based per API call or flat monthly seats since big teams hate unpredictable bills
+help me figure out unit economics for a cold brew subscription box before i buy inventory
+whats a smart way to monetize an open source CLI without pissing off early contributors
+can u compare freemium vs 14 day free trial for a B2B scheduling app
+trying to build a "freemium" model that actually converts teams instead of letting them live free forever
+need a good monetization plan for a niche community site that doesnt rely on ugly banner ads
+help me test different pricing tiers in `pricing_tiers.xlsx` for small accounting firms
+whats the best approach to transition from consulting retainer work to productized services
+how do i structure revenue share for a creator marketplace so supply stays motivated
+pls help me figure out if a one time lifetime deal will kill my long term MRR
+need a solid plan to launch a paid newsletter alongside my existing podcast
+whats a realistic "burn rate" and runway plan for two founders bootstrapping on savings
+can u help me map out customer acquisition channels for a local B2B cleaning service
+im stuck between going after enterprise contracts or self serve SMBs first
+help me figure out how to bundle add on features without making pricing super confusing
+whats a smart way to structure pricing for an AI writing tool when LLM token costs keep fluctuating and heavy users might burn margin
+need a lean business model canvas for a weekend pop up coffee cart at farmers markets
+how do i design an affiliate program that brings real buyers instead of coupon spam
+can u help me think through B2B2C distribution for a student mental health app
+whats a realistic revenue target for year one of a solo bookeeping practice
+help me spot weak assumptions in my subscription meal prep business model
+need a good strategy to raise prices on legacy users without triggering mass churn
+idk how to structure annual vs monthly discounts so cash flow looks decent early on
+can u sketch out a marketplace take rate strategy for vintage camera rentals
+need a solid launch checklist for pushing our web app to product hunt next tuesday
+help me organize `launch_checklist.csv` so engineering marketing and support arent stepping on each other
+idk what we are forgetting before doing a "soft launch" to our first fifty waitlist users
+can u make a pre launch QA and rollback plan for a Friday afternoon billing migration
+whats a smart way to sequence our public launch week across email twitter and reddit
+need a realistic go to market checklist for a Chrome extension targeting recruiters
+help me figure out what needs to be locked down 48 hours before our App Store release
+whats missing from `GTM_plan.docx` for launching our new analytics tier to existing customers
+can u build a practical day of luanch war room checklist for a tiny four person startup so nobody panics if stripe webhooks fail
+how do i plan a quiet beta rollout with feature flags so only 10 percent see teh redesign
+pls help me organize all the legal privacy and stripe stuff needed before taking real payments
+need a quick launch readiness checklist for spinning up a new Shopify store this weekend
+whats the best approach to coordinate blog posts changelog and demo videos for a v2 release
+help me plan a "dogfooding" week internally before letting real users touch the mobile app
+can u make a post launch monitoring checklist so we catch broken signups within five minutes
+idk how to pace a city by city launch for a courier service without stretching drivers thin
+need a realistic checklist for migrating twenty agency clients onto a new hosting stack
+how should we structure launch day support shifts when we only have two engineers
+help me map out a beta feedback loop so launch day bug reports dont get lost in slack
+whats a smart way to prep press outreach and founder story notes two weeks before launch
+can u reccomend what belongs in `release_notes.txt` vs our public launch announcement
+simple luanch checklist for my macOS app
+how do i plan a sunset and migration notice for an old API version without breaking integrations
+help me set up a clean checklist for onboarding our first ten enterprise pilot accounts
+whats a good go live checklist for switching DNS and SSL on a high traffic marketing site
+our daily standups take forty minutes and feel pointless how do we fix this workflow
+help me design an async team workflow for five engineers spread across four time zones
+idk how to stop PR reviews from sitting untouched for three days in our repo
+can u suggest a lightweight sprint planning process for a startup that hates heavy scrum
+better design to dev handoff workflow pls
+need a realistic workflow for triaging customer bug reports from intercom into linear
+help me clean up `team_sop.txt` its twenty pages long and nobody reads it
+how do i structure weekly syncs so they arent just status updates anyone could read in slack
+pls help me figure out a better QA signoff workflow before staging deploys go out
+whats the best approach to run a blameless postmorten in `postmortem.md` after yesterdays outage
+can u help me map out a content publishing workflow for two writers and one freelance editor
+our product designer keeps waiting on final copy and copy waits on eng specs every single sprint how do we untangle this messy workflow
+need a simple onboarding workflow for new engineering hires in their first two weeks
+how should a small team manage shared on call rotations without burning out the same two people
+help me build a smooth feedback review workflow using `onboarding_flow.fig` and Loom videos
+whats a good cadence for `sprint_retro.md` meetings when everyone is zoomed out
+idk how to balance two week sprints with unplanned urgent sales demos popping up constantly
+can u design a clean intake workflow for internal IT and data requests from marketing
+need a practical code freeze and release train schedule for a growing ten person dev team
+how do i get product and customer success sharing insights without adding another weekly meeting
+help me organize a better doc review process so RFCs actually get comments before friday
+whats a smart way to track cross team dependencies without building a giant gantt chart
+can u suggest a calm workflow for managing open source issues and community PRs
+simple escalation workflow for weekend sev 1 bugs
+how do i seperate pair programming and solo deep work in a remote product squad
+im torn between two job offers help me build a weighted decision framework to compare them
+can u give me a simple framework to decide whether to build billing in house or buy Stripe
+help me use a "rice score" approach without spending four hours arguing over arbitrary numbers
+idk how to decide if we should pivot our B2B startup right now or push harder on outbound sales for three more painful months
+whats a smart decision matrix for picking between React Native and Flutter for a small team
+need a clean framework in `decision_matrix.csv` to evlauate three warehouse software vendors
+how do i decide which features deserve custom AI vs boring deterministic rules
+can u help me make a build vs buy decision for our internal customer support dashboard
+whats a good way to run a pre mortem before committing to a six month platform rewrite
+help me weigh whether to raise a seed round now or stay profitable and slow
+idk what criteria to use when deciding whether to kill an underperforming product line
+need a simple two way door vs one way door check for our architecture choices this quarter
+how should a cofounder team resolve deadlocks when we split 50 50 on product direction
+can u help me structure a clear go no go decision for expanding into the european market
+whats the best approach to decide between hiring two juniors or one expensive senior engineer
+help me evaluate whether switching from postgres to a multi db setup is worth the pain
+quick framework to pick which conferences to sponsor
+help me pick a stack without overthinking
+can u build a decision checklist for taking on custom enterprise feature requests for cash
+whats a smart way to decide when an experiment has enough data to call it a failure
+help me compare keeping our monolith vs splitting out a payments microservice right now
+idk how to weigh short term revenue against "scope creep" from a big whale client
+simple rubric for grading take home tests
+how do i decide whether to invest next quarter in retention fixes or top of funnel growth
+can u help me frame a clear decision memo for sunsetting our legacy mobile app
+help me write a realistic `ROADMAP.md` for Q3 that doesnt promise everything to everyone
+idk where to start organizing `Q4_OKRs.md` for a team of six people
+can u help me turn a messy founder brainstorm into a three horizon product strategy
+need a solid plan to get my side project from half broken prototype to first paying user
+pls help me figure out a realistic schedule for moving apartments while starting a new job
+whats a smart way to structure `product_strategy.md` so execs read past page one
+kinda overwhelmed with three client deadlines landing thursday and zero buffer time pls help me map out a realistic rescue plan for next week
+how do i define a meaningful "north star" metric for a B2B workflow automation tool
+can u help me clean up `quarterly_goals.md` they sound like vague wishlists right now
+need a realistic 90 day plan as a newly hired founding PM at a seed startup
+help me untangle `risk_log.csv` and figure out which blockers we actually need to solve first
+whats a good way to map out a six month content and SEO strategy from zero
+idk how to set realistic milestones in `week1_plan.txt` when everything has unknown unknowns
+can u help me plan a smooth handoff before i go on two weeks of parental leave
+need a smart approach to run a product discovery sprint with five customer calls next week
+how do i build a quarterly roadmap that leaves twenty percent room for unexpected bugs
+help me organize my messy garage workshop renovation into logical weekend phases
+whats a realistic timeline to self publish a technical ebook while working full time
+can u help me map out a community growth strategy for a brand new developer discord
+im starting to lose track of why we are building half these features pls help me reset strategy
+need a practical 6 week plan to prepare our codebase and team for SOC2 audit readiness
+how do i turn super vague CEO feedback like "make onboarding feel snappier" into a concrete sprint plan the frontend team can actually estimate
+help me sketch a realistic contingency plan if our main cloud vendor raises prices 30 percent
+whats the smartest way to plan a cross country move with two cats and a tight budget
+lightweight OKR check in habit pls
+idk how to sequence learning TypeScript Nextjs and Postgres without tutorial hell
+need a good strategy to revive a stalled enterprise sales pipeline before quarter end
+help me organize a two week holiday break plan where i actually rest instead of doomworking
+whats a realistic approach to grow a YouTube coding channel alongside a 9 to 5 job
+can u help me put together a clean 30 60 90 day plan for my new engineering manager role
+im trying to launch a local running club need a simple plan for routes safety and promotion
+help me plan how to pay down credit card debt while still saving an emergency buffer
+whats a smart way to structure a customer advisory board so it doesnt become a feature wishlist
+need a realistic strategy to migrate 5000 active users off a legacy auth system silently
+how do i plan a productive team offsite agenda that mixes strategy talks and actual bonding
+can u help me figure out a fair way to structure equity and vesting milestones for a technical cofounder joining six months post launch
+idk how to plan my finances and timeline for taking six months off to build a startup
+help me turn a chaotic list of user interview quotes into three clear strategic bets
+whats a good way to plan a small indie game scope so i actually finish it in six months
+need a realistic six month roadmap for turning our hacky internal slack bot into a multi tenant SaaS product with proper auth and billing
+room by room home decluttering plan pls
+can u help me map out a defensive strategy against a well funded competitor copying our core UI
+pls give me a realistic timeline to train for a sprint triathlon starting from couch fitness
+help me figure out what five metrics actually belong on a weekly founder scorecard so we stop staring at vanity pageviews and fluff numbers
+whats a smart way to plan an annual budget and hiring roadmap when revenue is super lumpy
+need a clean strategy to get my first ten B2B design partners without warm intros
+how do i structure a weekend sprint to ship my personal portfolio site and three case studies
+can u help me plan a realistic recovery month after shipping a brutal six month crunch project
+idk how to organize all my scattered research bookmarks into a real thesis outline
+help me build a sensible backup and disaster recovery plan for our tiny startup infra
+whats a good way to plan a 12 week creative sabbatical focused on painting and writing
+need a realistic approach to roll out AI features to skeptical healthcare customers
+how do i plan a fair performance review cycle for a remote team of eight people
+can u help me map out a phased approach to localize our app into spanish and japanese
+im trying to organize a charity auction for my kids school pls give me a simple timeline
+help me figure out a realistic schedule to finish renovating my kitchen before november
+whats a smart way to align engineering roadmap themes with next quarters sales targets
+need a quick reality check and timeline for launching a podcast with ten pre recorded episodes
+how do i plan a smooth transition from founder led sales to our first dedicated AE
+can u help me wrap up Q2 cleanly and set up a focused plan for Q3 without carryover bloat

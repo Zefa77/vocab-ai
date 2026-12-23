@@ -1,0 +1,313 @@
+dolwoad the file and bring me to the page
+how do i undo git commit -m "wip" without losing my code
+yo check this regex i wrote i think it matches emails but idk tbh
+idk how to read this stack trace from java SpringBoot can u translate
+help i accidentally deleted a folder with rm -rf can i get it back pls say yes
+my wifi keeps dropping only on my windows pc not my phone whats up with that
+my react native build works on ios simulator but crashes instantly on android
+my github actions workflow keeps failing at checkout with exit code 128
+why is nginx returning 502 bad gateway after i restarted gunicorn
+pls check my grammar in this slack message to the vp of engineering
+my react hook form validation triggers too early before the user even types
+bro my iphone alarm didnt go off this morning or maybe i slept thru it idk
+pls help me plan a 3 day trip to chicago without spending a fortune on uber
+yo give me some high protein breakfast ideas that arent just scrambled eggs
+pls check if this sql injection safe i used parameterized queries in psycopg2
+bro how do i squash my last 4 messy commits into one clean commit before pr
+help i need to convert 4000 unix timestamps in excel to readable dates
+yo how do i remove all untracked files in git i got junk everywhere
+pls make this bug report clearer so the backend team actually reads it
+can u turn this messy voice memo transcript into clean meeting action items
+my android emulator is super slow on windows did i forget to turn on virtualization
+my ssd is showing only 500gb out of 1tb in windows disk management why
+can u make a quick packing checklist for a 4 day work trip with carry on only
+help i accidentally formatted my sd card with wedding photos can i recover them
+yo how do i batch resize 200 pngs to 800px wide on mac terminal
+wait why is my docker build copying node_modules even though its in .dockerignore
+bro how do i check which git commit introduced a bug without reading 200 commits
+explain this
+rewrite this paragraph
+make it sound natural
+debug this loop
+fix the build
+write a quick summary
+make it production ready
+list the main takeaways
+make the button pop
+clean up the formatting
+fix the z-index bug
+make the copy clearer
+add a progress bar
+fix the env config
+fix the webhook signature
+check the bundle size
+fix the import path
+fix the font loading
+make the footer stick
+clean up the css
+fix the port conflict
+fix the flicker
+summarize the proposal
+check the rate limit
+make the response faster
+add skeleton loaders
+add retry backoff
+getting "ECONNREFUSED" when calling http://localhost:5432 from my api container
+URGENT: stripe webhooks are returning 400 "No signatures found matching the expected signature for payload" in prod
+why is gunicorn spitting out "[CRITICAL] WORKER TIMEOUT" on a simple CSV export endpoint
+why is postgresql hanging on `ALTER TABLE orders ADD COLUMN status TEXT` in production??
+why is nextjs throwing "Error: NEXT_NOT_FOUND" inside a try/catch block when the user exists
+getting "413 Request Entity Too Large" when users upload a 4MB profile photo through nginx
+why is kafka consumer lagging by 200k messages and throwing "CommitFailedException"
+HELP my s3 presigned URL returns "SignatureDoesNotMatch" only when the filename has spaces
+getting "429 Too Many Requests" from https://api.openai.com/v1/chat/completions on a single user test
+my rust compiler error says "borrow of moved value" and i have been staring at `parser.rs:112` for an hour
+why is tailwind arbitrary value `bg-[#1a1b26]` not generating CSS in `Sidebar.tsx`
+getting "ERR_PNPM_OUTDATED_LOCKFILE" in github actions even though i ran pnpm install locally
+my crontab script works when i run `./backup.sh` manually but silently fails at midnight
+why is eslint crashing with "TypeError: context.getAncestors is not a function" after updating plugins
+HELP our staging redis hit 100% CPU and latency spiked to 800ms out of nowhere
+getting "ValidationError: Invalid value for 'amount'" from Stripe even though I passed 1999
+my mongodb aggregation fails with "Sort exceeded memory limit of 104857600 bytes"
+why is nginx returning 404 on page refresh for `/dashboard/settings` in a React SPA
+getting "TimeoutError: Navigation timeout of 30000 ms exceeded" in puppeteer on a single page
+my pandas `to_datetime` fails with "ValueError: time data doesn't match format" on mixed ISO strings
+why is pytorch DataLoader throwing "RuntimeError: DataLoader worker (pid 412) is killed by signal: Killed"
+getting "fatal: Not possible to fast-forward, aborting." when pulling main
+my snowflake stage copy command failed with "Numeric value '' is not recognized"
+why is stripe throwing "You cannot use a live Stripe API key with a test mode customer"
+HELP my AWS Lambda cold start is taking 9 seconds just to import boto3 and pandas
+getting "AssertionError: Torch not compiled with CUDA enabled" right after installing pytorch
+hey sorry to bother you but I was wondering if you could maybe help me figure out how to clean up some old log files on my server without breaking anything important
+I hope I'm explaining this right, basically when a user clicks save on the settings page it looks like it works, except when they refresh the page all their changes are gone again
+I know you're probably busy, or well I guess you're an AI haha, anyway could you walk me through what `git rebase -i` actually does before I run it and ruin my branch?
+if you don't mind taking a look, here is a SQL query I cobbled together from Stack Overflow, and while it technically runs, it takes almost forty seconds to finish
+hey sorry to ask for another revision on this email, I just realized the client is actually based in London so maybe we should soften the tone a tiny bit and switch to UK spelling
+so I tried writing a regular expression to validate postal codes, and I think it mostly works, except I have a sinking feeling it fails on spaces or lowercase letters
+I'm really hesitant to touch the production database myself, so could you double-check this `UPDATE` statement and tell me how to test it inside a transaction first?
+sorry to ask such an open-ended question, I'm thinking about switching from VS Code to Neovim and I'm honestly wondering if the learning curve is even worth it for web dev
+sorry to bother you with something kind of mundane, I have three half-used jars of tahini, chickpeas, and roasted red peppers in my fridge—what could I make with those?
+hi, I hope I'm not wasting your time on a tiny detail, should I capitalize "Internet" and "Web" in a formal whitepaper in 2026 or is lowercase standard now?
+hi there, I'm trying to put together a simple monthly budget spreadsheet for the first time in my life and honestly I don't even know what categories I should include
+sorry for bothering you with another writing edit, could you help me make these product release notes sound a little friendlier and less like a dry engineering changelog?
+hey, I don't want to take up too much of your time, could you give me a quick overview of how WebSockets differ from Server-Sent Events for live notifications?
+hey, I know I'm asking a lot of questions today, why does `async/await` inside a JavaScript `forEach` loop seem to finish before the promises actually resolve?
+hey, please tell me if I'm missing something simple here, my Python FastAPI route returns a 422 error even though the JSON I'm sending in Postman looks totally valid
+hey, I hope this makes sense, I'm trying to build a simple habit tracker in Notion and I keep over-engineering formulas until I stop using it altogether
+so I bought a pair of leather boots that feel just slightly tight across the pinky toe—is that something a cobbler can stretch or should I return them before wearing outside?
+if it's not a hassle, could you check whether my understanding of `git cherry-pick` is right? It copies just one commit onto my current branch without merging the whole branch, right?
+hey, I know this is super subjective, I'm picking paint colors for a north-facing living room that barely gets direct sunlight and I don't want it to feel like a cave
+so I've been trying to read more books before bed instead of scrolling on my phone, and every time I start a dense non-fiction book I fall asleep on page three—any engaging recommendations?
+so I'm making chili for a neighborhood cookoff this weekend and I'd love a tip or two on adding depth of flavor without making it too spicy for kids
+hey, I don't know if I'm missing something obvious about TypeScript `unknown` vs `any`, why do linters yell at me so hard when I use `any` for a quick prototype?
+hey, I know this is minor, I'm writing an out-of-office auto-responder for a one-week vacation and I'd love something clear that also sets expectations I won't be checking Slack
+would you mind giving me a quick reality check on my travel itinerary? Trying to visit Rome, Florence, and Venice in five total days feels like we'll just be sitting on trains
+I really appreciate your patience with my CSS questions, one last thing—why does `overflow: hidden` on the `body` tag break `position: sticky` inside child components?
+sorry if this sounds scattershot, I'm preparing for a system design interview next Monday and I want to make sure I understand consistent hashing without getting lost in math
+fix the hydration mismatch warning caused by `formatRelativeTime(post.createdAt)` in `PostCard.tsx`
+optimize `ProductGallery.tsx` so offscreen carousel images lazy-load without causing cumulative layout shift
+add `aria-live="polite"` status announcements to `ToastContainer.tsx` for screen reader users
+make `CodeBlock.tsx` copy the snippet to clipboard and temporarily announce "Copied" without shifting layout width
+optimize `DataGrid.tsx` to virtualize 10,000 rows using `@tanstack/react-virtual` without breaking row selection
+add a "Skip to main content" link in `RootLayout.tsx` that becomes visible only on `:focus-visible`
+implement a command palette in `CommandMenu.tsx` triggered by `Cmd+K` or `Ctrl+K` with fuzzy section filtering
+why does React DevTools highlight the entire `TableBody` every time a single row checkbox toggles
+build a clean empty state component in `src/components/EmptyState.tsx` with illustration, message, and primary CTA
+update `src/components/ErrorBoundary.tsx` to offer a "Try again" reset button that clears failed query caches
+fix the flash of unstyled content in `MarkdownRenderer.tsx` when dynamically importing syntax highlight themes
+create a subtle shimmer skeleton keyframe in `Skeleton.module.css` using GPU-composited `transform` instead of `background-position`
+why does `object-fit: cover` distort SVG logos inside `AvatarImage.tsx` when height isn't fixed
+create a clean drag handle UI for `UploadQueueList.tsx` without conflicting with native link dragging
+fix the double border thickness between adjacent cards in `PricingGrid.css` using negative margins or grid gaps
+create a compact mobile bottom navigation bar in `AppTabBar.tsx` with active pill indicators
+why does `CSS @layer` specificity order behave unexpectedly when mixing third-party widget styles into `globals.css`
+update `src/components/LocaleSwitcher.tsx` to preserve the current pathname and search params when switching languages
+make `EditableCell.tsx` inside `SpreadsheetGrid.tsx` commit on blur without colliding with row selection clicks
+why does `font-variant-numeric: tabular-nums` not change digit width in our custom display font inside `ClockWidget.tsx`
+refactor `src/components/MetricSparkline.tsx` to render an accessible hidden summary table for screen readers
+fix the invisible caret in dark mode inside `SearchOverlay.tsx`
+create an offline status indicator banner in `NetworkStatusPill.tsx` that auto-hides 3 seconds after reconnecting
+why does `input` zoom in automatically on iOS Safari when focusing `PromoCodeField.tsx` with `14px` font size
+update `src/components/TimeZoneSelect.tsx` to detect the user's `Intl.DateTimeFormat().resolvedOptions().timeZone` by default
+make `UploadProgressToast.tsx` display remaining seconds estimate and allow cancelling an in-flight upload
+debug why `stripe.webhooks.constructEvent` fails in `src/routes/billing.ts` when Express `json()` middleware runs first
+why does our Node.js worker pool exhaust `DB_POOL_MAX=20` whenever bulk CSV imports spike
+why does PostgreSQL `VACUUM ANALYZE` not shrink disk size on our `webhook_deliveries` table after deleting 5M rows
+why does `redis-cli --bigkeys` show a 90MB hash under `rate_limit:global` and how should we shard it
+write a SQL window function query to compute a 7-day rolling average of active daily users per workspace
+implement server-sent events at `GET /api/runs/:id/stream` with `Last-Event-ID` resume support and 15s keepalive pings
+add API key prefixing (`sk_live_...`) and SHA-256 hashed lookup in `src/auth/apiKeyMiddleware.ts`
+implement Magic Link passwordless sign-in with single-use hashed tokens expiring after 15 minutes in `src/auth/magicLink.ts`
+audit `GET /api/invoices/:id/pdf` for IDOR vulnerabilities where any authenticated user could guess sequential IDs
+why does `Express` error middleware never catch errors thrown inside `async` route handlers in Express 4
+write a SQL query to calculate 30-day user retention cohorts grouped by signup week
+add database statement timeouts (`statement_timeout = '5s'`) on web-facing API connections in `src/db/pool.ts`
+why does `PostgreSQL` `NOT IN (SELECT ...)` return zero rows if any row in the subquery is `NULL`
+write a script to benchmark p50, p95, and p99 latency of `POST /api/v1/checkout` under 200 concurrent virtual users
+add adaptive load shedding in `src/middleware/loadShedder.ts` when event-loop lag exceeds 150ms
+why does `MongoDB` `skip(100000)` degrade linearly and how do we rewrite it with range queries on `_id`
+write a SQL query to calculate median session duration per platform using `PERCENTILE_CONT(0.5)`
+add strict MIME magic-byte inspection in `src/validators/fileType.ts` rather than trusting client-supplied file extensions
+why is `SQLite` `INTEGER PRIMARY KEY` special compared to `TEXT PRIMARY KEY` for clustered row lookups
+write a SQL query using `FILTER (WHERE ...)` to pivot daily signup, activation, and churn counts into one summary row
+add structured audit logging whenever an admin impersonates a customer account in `src/admin/impersonate.ts`
+why is `OAuth2` state parameter validation mandatory against login CSRF attacks
+write a script to replay failed dead-letter SQS messages safely with rate throttling back to the main queue
+add strict schema validation on environment variables at startup in `src/config/env.ts` using `zod` so missing keys fail fast
+why is `connection draining` essential during ECS or Kubernetes rolling deployments to avoid 502 spikes
+write a benchmark comparing `msgpack` vs `JSON` serialization latency for internal Redis cache objects
+why does `kubectl rollout restart deployment/api` still leave one old pod stuck in `Terminating` for 5 minutes
+why is `git bisect` pointing at a merge commit and how do I run it cleanly with `--first-parent`
+why is `journalctl` consuming 6GB under `/var/log/journal` and how do we cap it safely via `journald.conf`
+configure AWS CloudWatch log retention to 30 days across all Lambda log groups using a quick CLI loop
+write a bash function to extract any `.tar.gz`, `.zip`, or `.zst` archive safely into its own target directory
+why does `Windows Defender` slow down `git status` and `npm install` by 5x unless project folders are excluded
+debug why `Kubernetes` `CronJob` missed three scheduled runs after the cluster clock drifted or pods hit `startingDeadlineSeconds`
+write a bash script using `lsof` and `ss` to audit every process listening on public interfaces (`0.0.0.0` or `::`)
+why does `git worktree add` save hours when reviewing a teammate's huge PR while mid-feature on my own branch
+debug why `docker network prune` refuses to remove an orphaned bridge network still referenced by a dead container
+set up `k9s` custom hotkeys and port-forwarding shortcuts for inspecting staging Postgres and Redis pods quickly
+configure `GitLab CI` artifacts with `expire_in: 7 days` so Playwright failure screenshots don't bloat runner storage
+write a Windows batch or PowerShell wrapper to launch an app with custom env vars without polluting User environment
+why is `systemd-resolved` conflicting with `dnsmasq` on port 53 on Ubuntu and how do we disable stub listener cleanly
+debug why `mount -a` fails silently on boot for an NFS share unless `_netdev` is added in `/etc/fstab`
+set up `BGP` or Cloudflare Argo Smart Routing checks—actually wait, compare standard DNS failover vs Anycast edge routing
+configure `zsh` startup profiling with `zprof` to find out which plugin is making new terminal tabs take 1.8 seconds to open
+write a `git` alias to delete all local branches whose remote tracking branch has already been `[gone]` after PR merge
+why does `sudo !!` or `sudo echo "foo" > /etc/file` still fail with Permission denied and why `tee` fixes it
+debug why `CoreOS` / `Bottlerocket` nodes require container-based debugging tools because there is no host package manager
+set up `Grafana` dashboard provisioning via JSON files in Git so dashboard edits are version-controlled and peer-reviewed
+configure `Nginx` rate limiting (`limit_req_zone`) with `burst=20 nodelay` for `/api/login` while exempting health probes
+write a bash script that verifies every URL in `sitemap.xml` returns HTTP 200 without redirect loops
+why does `grep -rn` hang forever if it hits a named pipe or huge `.git` directory and how `rg` avoids those traps
+debug why `Linux` `oom_score_adj` matters when running Redis and a web server on the same host
+set up `Kubernetes` `ResourceQuota` and `LimitRange` per namespace so dev experiments can't starve cluster CPU
+configure `Docker` multi-arch `binfmt` and caching properly for Rust `cargo build` using `cargo-chef`
+why is `scikit-learn` `StandardScaler` leaking validation statistics when fit before `train_test_split`
+debug why `xgboost` feature importance differs wildly between `gain` and `weight` on correlated tabular features
+build a lightweight anomaly detection script over daily server latency metrics using rolling z-scores and MAD thresholds
+why is `cosine_similarity` giving misleading matches when comparing short 3-word queries against 500-word embeddings
+write a Python helper `text_utils.py` to normalize Unicode quotes, strip zero-width spaces, and preserve URLs and inline code spans
+debug why `statsmodels` OLS regression reports multicollinearity warnings after one-hot encoding without `drop_first=True`
+debug why `dask` or `multiprocessing` fails on Windows with `RuntimeError: An attempt has been made to start a new process before...` without `if __name__ == '__main__':`
+add streaming SSE token forwarding from our Python FastAPI LLM proxy to the React frontend without buffering chunks
+why does `AdamW` weight decay behave differently from L2 regularization in standard SGD and why shouldn't bias/LayerNorm params be decayed
+why does `dropout` stay active during inference if you forget `model.eval()` and `with torch.no_grad():`
+why is `gradient clipping` (`clip_grad_norm_(1.0)`) necessary when training recurrent or deep transformer layers on noisy batches
+why does `bfloat16` avoid underflow issues common in `float16` without needing dynamic loss scaling on Ampere+ GPUs
+why is `stratified k-fold` essential over random k-fold on small imbalanced classification datasets
+why does `tokenization` split numbers inconsistently (`1000` vs `1,000` vs `10000`) and hurt arithmetic accuracy in small models
+why does `quantization` to 4-bit GGUF hurt reasoning and code syntax precision much more on 1B–3B models than on 70B models
+why is `Perplexity` alone a bad metric for instruction-tuned chat models compared to downstream task evals
+why does `early stopping` on noisy validation loss sometimes halt training prematurely unless smoothed with a patience of 3–5 epochs
+why is `weight tying` between input embeddings and output LM head used in compact language models to save millions of parameters
+why does `speculative decoding` speed up autoregressive token generation without changing the target model's output distribution
+why is `cosine annealing` with `warmup_ratio=0.05` effective for LoRA fine-tuning of small 1B–4B parameter models
+why does `LoRA` targeting all linear projections (`q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj`) outperform attention-only adaptation
+why does `gradient checkpointing` trade ~20% slower step time for massive VRAM savings on longer context windows
+why does `QLoRA` 4-bit NormalFloat (`nf4`) with double quantization allow fine-tuning on consumer GPUs with minimal quality drop
+why does `RMSprop` rarely beat `AdamW` on transformer fine-tuning, and when do memory-constrained setups consider `Adafactor` or `8-bit Adam`
+why is `packing` dangerous if cross-example attention isn't properly masked out with `position_ids` / `cu_seqlens`
+why does `cosine` similarity on unnormalized embeddings equal dot product only when vectors share unit L2 norm
+draft a concise executive summary for the Q3 board deck explaining why enterprise onboarding slipped by three weeks without sounding defensive
+write an outreach email to a design agency asking for a rough ballpark estimate and timeline to refresh our marketing site
+rework this product changelog entry so non-technical finance admins understand why automated invoice matching saves them hours
+turn these scattered customer interview quotes into three distinct user personas and top pain points for the design sprint
+write a product spec section defining edge cases for multi-currency tax rounding, refunds, and partial credit notes
+draft a clear FAQ answer for our pricing page explaining seat-based licensing vs read-only viewer accounts without fine-print confusion
+help me craft a calm response to a Glassdoor or G2 review mentioning slow onboarding, highlighting recent product fixes genuinely
+turn these messy customer support tags from last month into a ranked Top 5 UX Friction report for product leadership
+write a clear meeting recap email to an enterprise buyer listing agreed action items, owners, and target signature date
+draft a clear deprecation banner copy for our web dashboard notifying workspace admins to migrate legacy webhooks before October 1
+compose a crisp weekly leadership scorecard snippet summarizing ARR added, gross churn, NRR, and support CSAT
+help me refine this cold outbound email sequence (3 short touches) targeting FinTech compliance directors
+write a clear procurement justification memo explaining why renewing our annual security scanning license saves developer triage hours
+draft a short, persuasive pitch email asking our CEO to greenlight a two-week internal hackathon focused on customer-requested polish
+compose a concise board committee update on cybersecurity posture, penetration test findings, and MFA compliance across 100% of staff
+help me craft a clear Slack message asking all team leads to audit shared Google Drive permissions before the external audit starts
+turn these messy contract renewal notes into a clean 4-bullet summary of discount concessions, payment terms, and auto-renewal changes
+write a crisp 100-word LinkedIn company post announcing our Series B milestone, thanking customers, and pointing to open engineering roles
+draft a clean product brief for adding CSV bulk import with dry-run validation previews for enterprise onboarding managers
+compose a crisp Slack thread opener proposing we replace Tuesday's 1-hour status meeting with a 5-bullet async Loom and checklist
+help me condense this 800-word SaaS partner integration guide intro into a punchy 120-word overview for busy developers
+write a polite note to an external UX tester explaining how to join the Zoom session, enable screen share, and claim their incentive
+draft a polite email requesting an extension on a grant progress report deadline by five business days due to external lab delays
+compose a crisp Slack announcement reminding engineers to rotate staging test credentials and clean up temporary S3 buckets before Friday
+help me write a respectful email pushing back on an unrealistic Friday deadline while offering a phased delivery option by Tuesday
+turn these scattered product feedback Slack threads into a cohesive monthly Voice of the Customer digest for leadership
+proofread this 300-word scholarship essay for passive voice, wordiness, and awkward transitions while keeping my personal voice intact
+condense this 2,000-word history reading into five thematic takeaways, three primary source quotes, and two seminar discussion questions
+critique the character motivation in this 400-word fiction scene—does the protagonist's sudden anger feel earned or forced?
+proofread my grad school statement of purpose conclusion so it connects my past research naturally to Professor Lin's lab
+explain the significance of the Treaty of Westphalia in shaping modern notions of state sovereignty
+help me eliminate repetitive filler words ("actually," "really," "very," "in order to") across this opinion op-ed draft
+tighten this technical book chapter intro so readers understand who the book is for and what prerequisites are assumed
+polish my author bio for a literary journal submission—keep it humble, accurate, and under 60 words
+create a 30-day reading and writing routine to finish a rough 15,000-word novella draft before November
+compare deductive, inductive, and abductive reasoning with crisp detective-story examples
+suggest concrete sensory details to bring a rainy late-night diner scene alive without purple prose
+help me brainstorm five evocative opening lines for a dystopian short story set aboard a slowly failing orbital greenhouse
+condense this 1,500-word biography chapter on Ada Lovelace into an engaging 250-word classroom handout
+critique the flow of my video essay script on why 2000s web design felt weirdly joyful compared to today's templates
+explain the intuition behind Gödel's incompleteness theorems without misleading pop-math exaggerations
+explain how vaccines generate memory B-cells and T-cells using an accessible "security wanted-poster" analogy
+help me spot unintended redundancies in this 500-word newsletter reflection—what can I cut without losing emotional resonance?
+tighten this academic peer-review response letter so we address Reviewer 2's sharpest critique politely and thoroughly
+polish this neighborhood newsletter column about local urban trees so it reads warmly and encourages volunteer watering
+create a crisp study sheet of common Latin and Greek roots that unlock high-level GRE vocabulary words
+compare modernist poetic techniques in T.S. Eliot's *The Love Song of J. Alfred Prufrock* with Langston Hughes's *Montage of a Dream Deferred*
+suggest stronger sensory verbs for this storm-at-sea scene so the prose feels visceral without leaning on adjectives
+help me rewrite this dense clinical trial lay summary so patients deciding whether to enroll understand side effects clearly
+condense this 30-page municipal zoning report intro into a plain-language summary for a neighborhood association meeting
+critique the emotional arc of this short personal essay about teaching an aging parent how to use video calls
+explain the difference between phonological awareness and phonics for parents supporting early elementary readers
+explain how piezoelectric crystals keep quartz watches accurate to within a few seconds per month
+my dishwasher leaves cloudy white film on drinking glasses even after adding rinse aid—is that hard water or too much detergent
+how do I get my indoor pothos and monstera plants through dry winter apartment heating without brown crispy leaf tips
+give me a beginner-friendly 6-week plan to build up to jogging 5 kilometers continuously without shin splints
+suggest five engaging audiobooks for a 10-hour road trip that both a teenager and parents will genuinely enjoy
+plan a simple 4-course Italian dinner party menu where I'm not stuck standing over the stove while guests are eating
+plan a respectful, low-drama holiday schedule splitting Christmas Eve and Christmas Day fairly between two sets of parents
+what are smart questions to ask a roofing contractor before signing an estimate for replacing asphalt shingles
+what's the easiest way to teach a 9-year-old basic money habits around saving, spending, and comparing unit prices at the store
+what everyday stretching routine actually relieves tight hips and lower-back stiffness from sitting at a desk for 9 hours
+what are good conversation starters for a Thanksgiving table with relatives who hold very different political views
+what should I check before signing a lease on an older apartment with radiator heat and window AC units
+what warning signs tell you a used laptop battery is swollen or degrading before buying locally off Craigslist
+what are smart ways to babyproof an apartment living room with sharp coffee table corners and exposed power strips
+what essential questions should I ask a pediatric dentist or orthodontist during an initial consultation for braces
+what signs show a bicycle tire needs replacing vs just patching an inner tube puncture
+what should I inspect first when a central AC unit blows room-temperature air while the outdoor condenser fan isn't spinning
+what's the safest way to dispose of old swollen lithium laptop batteries, expired paint cans, and fluorescent bulbs locally
+what basic first-aid supplies should every kitchen drawer have ready for minor knife nicks and oven burns
+what signs distinguish normal new-home foundation hairline settling from serious structural cracks worth an engineer look
+what daily habits actually prevent runner's knee when ramping up weekly mileage on pavement
+what common mistakes ruin homemade guacamole, hummus, and salsa before serving at a party
+what quick checks should I do before storing a gas lawn mower or snowblower for the off-season so the carburetor doesn't gum up
+what warning signs indicate a water heater nearing the end of its 10-year lifespan before it leaks onto the basement floor
+what should I check when a car's AC blows cold on the highway yet turns warm while idling at red lights
+what steps prevent frozen outdoor hose bibs from bursting copper pipes inside exterior walls before the first hard freeze
+what tells you a pair of running shoes is worn out and causing knee soreness even when the outer tread looks fine
+bro `kubectl logs -f deploy/billing-worker -n prod` just printed "connection pool shut down" twice
+plz clean up `/var/www/static/uploads/tmp` without deleting files modified in the last 2 hours
+bruh my `git commit` triggered Husky and prettier reformatted 40 files I didn't even touch
+add retry on `429`
+pls help `sqlite3` says `"database table is locked"` when my FastAPI background task writes during a GET request
+can u write a quick SQL query to find users in `auth.users` missing a matching row in `public.profiles`
+fix `src/hooks/useKeyPress.ts` so pressing `Cmd+Enter` inside `CommentBox.tsx` submits once even on key hold
+can u help me simplify this nasty nested ternary inside `StatusBadge.tsx`
+write a quick Python one-liner to pretty-print `C:\Users\dev\payload.json` and sort keys alphabetically
+why is `PostgreSQL` `COALESCE(discount, 0)` still returning wrong totals when `unit_price` itself can be `NULL`
+can u draft a quick two-sentence Slack reply telling design we'll ship the tooltip polish in Monday's release
+check why `Safari` refuses to play `hero-loop.mp4` automatically unless both `muted` and `playsInline` attributes are set
+why does `Docker` bind mount `-v $(pwd):/app` work in bash yet fail in Windows PowerShell unless `${PWD}` is quoted
+pls add line-by-line comments explaining what `iptables -t nat -A PREROUTING ...` does before I run it on prod
+bro `pyright` says `"reportMissingImports"` for `boto3` inside VS Code even though `pytest` works fine in terminal
+write a quick `jq` command to filter `logs.json` for entries where `.level == "error"` and `.status >= 500`
+why is `MySQL` `ORDER BY RAND() LIMIT 5` taking 3 seconds on 200k rows and how do we pick random rows fast
+can u check why `Tailwind` `line-clamp-3` stopped working after upgrading Tailwind v3 to v4
+fix `src/components/DateTimeLabel.tsx` so SSR renders a stable UTC ISO attribute and hydrates local browser timezone cleanly
+my `Python` `csv.writer` writes blank extra rows between every line on Windows unless `newline=''` is passed to `open()`
+plz shorten this error alert: "We are unfortunately unable to process your payment at this moment due to an unexpected card decline."
+yo why does `curl` return `HTTP/2 200` on Mac yet fail with TLS alert in older Windows `Invoke-WebRequest`
+make the loading spinner stop spinning once fetch errors out

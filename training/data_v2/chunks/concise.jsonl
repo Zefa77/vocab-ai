@@ -1,0 +1,312 @@
+{"input": "need help turning a bunch of customer interview notes into an actual MVP plan", "mode": "concise", "output": "Synthesize customer interview notes into a prioritized MVP plan."}
+{"input": "yo the contrast on these muted gray labels fails accessibility badly", "mode": "concise", "output": "Increase muted gray label contrast to meet WCAG AA."}
+{"input": "compare elastic search vs postgres full text search for a mid sized app", "mode": "concise", "output": "Compare Elasticsearch and Postgres full-text search for a mid-sized app."}
+{"input": "can u tweak `Navbar.tsx` so the dropdown doesnt clip off the edge", "mode": "concise", "output": "Fix `Navbar.tsx` so dropdowns stay within viewport bounds."}
+{"input": "make the color palette for my cozy farming game feel warm like late afternoon sun", "mode": "concise", "output": "Design a warm, late-afternoon sun color palette for a cozy farming game."}
+{"input": "github rejected my push saying secret scanning detected an old revoked api key in commit history", "mode": "concise", "output": "Purge the revoked API key from Git history to pass GitHub secret scanning."}
+{"input": "yo why does the SVG logo morph look glitchy halfway through", "mode": "concise", "output": "Debug mid-transition glitches in the SVG logo morph."}
+{"input": "can u add request payload size limits per route in express so upload endpoints allow more", "mode": "concise", "output": "Configure per-route Express payload limits so upload endpoints accept larger requests."}
+{"input": "yo write a quick script to validate every webhook url in our db is still reachable", "mode": "concise", "output": "Write a script verifying every stored webhook URL responds."}
+{"input": "make this email asking a mentor to review my portfolio sound respectful of their time", "mode": "concise", "output": "Tighten this mentor portfolio-review email to respect their time."}
+{"input": "celery worker receives the task and just sits there never actually executing it", "mode": "concise", "output": "Diagnose why the Celery worker receives tasks without executing them."}
+{"input": "why do stars twinkle when planets in the night sky mostly dont", "mode": "concise", "output": "Explain why stars twinkle while planets mostly do not."}
+{"input": "rust serde fails with missing field even tho i marked the struct field as Option", "mode": "concise", "output": "Fix Rust Serde missing-field errors on Option struct fields."}
+{"input": "help me refactor src/utils/helpers.ts its basically a junk drawer of 40 unrelated functions", "mode": "concise", "output": "Refactor src/utils/helpers.ts from 40 unrelated helpers into cohesive domain modules."}
+{"input": "can u brainstorm a distinct silhouette for a heavy armored knight who uses stealth", "mode": "concise", "output": "Brainstorm distinct silhouettes for a stealthy, heavy-armored knight."}
+{"input": "can u make this internal post mortem memo blameless and way more constructive", "mode": "concise", "output": "Rewrite this internal postmortem memo to be blameless and constructive."}
+{"input": "quick high fiber desk drawer snacks", "mode": "concise", "output": "List shelf-stable, high-fiber desk-drawer snacks."}
+{"input": "whats the easiest way to block sketchy scam texts on android without blocking real delivery alerts", "mode": "concise", "output": "Block Android scam texts without filtering legitimate delivery alerts."}
+{"input": "how do i prevent open redirect bugs in our login callback url ?next= parameter nicely", "mode": "concise", "output": "Prevent open-redirect vulnerabilities in the login callback ?next= parameter."}
+{"input": "explain `\"B-trees\"` and why databases love them instead of binary search trees", "mode": "concise", "output": "Explain `\"B-trees\"` and why databases prefer them over binary search trees."}
+{"input": "explain how cloud seeding tries to make rain and whether it actually works", "mode": "concise", "output": "Explain how cloud seeding induces rain and evaluate its effectiveness."}
+{"input": "why does wsl2 clock drift six hours behind windows time and break jwt validation", "mode": "concise", "output": "Fix WSL2 clock drift breaking JWT validation against Windows time."}
+{"input": "make a python scraper using httpx and selectolax that respects robots.txt and custom delays", "mode": "concise", "output": "Build a Python scraper with httpx and selectolax honoring robots.txt and configurable delays."}
+{"input": "help me turn this long Slack thread about API rate limits into a doc summary", "mode": "concise", "output": "Summarize this API rate-limit Slack thread into a concise document."}
+{"input": "my webhook endpoint fails signature verification because express json middleware already parsed the body", "mode": "concise", "output": "Preserve raw request bodies before Express JSON parsing so webhook signatures verify."}
+{"input": "drizzle-kit push keeps trying to recreate an existing enum type and failing every time", "mode": "concise", "output": "Fix drizzle-kit push failing by trying to recreate an existing enum."}
+{"input": "trying to spec an onboarding checklist for new signups pls tell me what i should include", "mode": "concise", "output": "Spec essential steps for a new-signup onboarding checklist."}
+{"input": "we need role checks so only \"admin\" users can hit the billing settings endpoint", "mode": "concise", "output": "Enforce role checks restricting billing-settings access to \"admin\" users."}
+{"input": "shorten this rambling product launch post for Threads so it hits in one screen", "mode": "concise", "output": "Condense this product-launch Threads post to fit one screen with punch."}
+{"input": "quiz me on common behavioral and system design questions for backend roles", "mode": "concise", "output": "Quiz me on backend behavioral and system-design interview questions."}
+{"input": "can u fix the rhythm of this spoken word poem for a brand anthem video", "mode": "concise", "output": "Tighten this spoken-word poem's rhythm for a brand anthem video."}
+{"input": "make these bento grid cards line up better they look crooked", "mode": "concise", "output": "Align the bento-grid cards onto uniform tracks."}
+{"input": "why do my ambient synth pads clash muddy in the low mids", "mode": "concise", "output": "Diagnose low-mid muddiness in clashing ambient synth pads."}
+{"input": "my youtube banner looks dated can u suggest a modern typography layout", "mode": "concise", "output": "Propose a modern typography layout for this YouTube banner."}
+{"input": "can u add structured audit trails whenever an \"owner\" invites or removes team members", "mode": "concise", "output": "Log structured audit trails whenever an \"owner\" invites or removes members."}
+{"input": "can u soften this email where i tell the vendor their invoice is wrong", "mode": "concise", "output": "Soften this vendor email disputing an inaccurate invoice."}
+{"input": "yo how do i protect internal admin routes in nextjs server components not just hiding buttons", "mode": "concise", "output": "Enforce server-side authorization on Next.js Server Component admin routes."}
+{"input": "can u fix the `z-index` fighting between the datepicker popover and the modal footer", "mode": "concise", "output": "Resolve the `z-index` collision between the datepicker popover and modal footer."}
+{"input": "make this bug report steps to reproduce section super clear for QA to verify", "mode": "concise", "output": "Clarify these bug-report reproduction steps for fast QA verification."}
+{"input": "make this investor update email look honest about our slow month without causing panic", "mode": "concise", "output": "Frame this slow-month investor update candidly without sparking alarm."}
+{"input": "idk how to handle multipart file uploads in fastify without buffering huge videos into ram", "mode": "concise", "output": "Stream Fastify multipart video uploads directly without buffering into RAM."}
+{"input": "tell me the real difference between copyright trademark and patent in simple words", "mode": "concise", "output": "Distinguish copyright, trademark, and patent clearly."}
+{"input": "my c++ destructor gets called twice and crashes with double free or corruption", "mode": "concise", "output": "Fix double-free crash caused by a C++ destructor running twice."}
+{"input": "make my streetwear lookbook captions sound poetic and cool not like a zara catalog", "mode": "concise", "output": "Rewrite these streetwear lookbook captions to feel poetic, not catalog-generic."}
+{"input": "why does the sticky CTA bar jitter while scrolling fast on iOS", "mode": "concise", "output": "Fix sticky CTA bar scroll jitter on fast iOS scrolling."}
+{"input": "explain the dunning kruger effect without being condescending about it", "mode": "concise", "output": "Explain the Dunning-Kruger effect neutrally without condescension."}
+{"input": "yo my websocket chat keeps dropping connections how do i add automatic reconnect stuff", "mode": "concise", "output": "Implement automatic WebSocket reconnection with backoff for dropped chat connections."}
+{"input": "how do i prevent race conditions when two users claim the same promo code at once", "mode": "concise", "output": "Prevent race conditions during concurrent promo-code redemptions."}
+{"input": "how do i plan a sunset and migration notice for an old API version without breaking integrations", "mode": "concise", "output": "Plan a non-breaking API version sunset and migration notice."}
+{"input": "how does your immune system tell your own cells apart from viruses", "mode": "concise", "output": "Explain how the immune system distinguishes self-cells from viruses."}
+{"input": "im seriously drowning in unread slack messages half finished google docs and random action items pls help me organize my stuff before monday", "mode": "concise", "output": "Triage unread Slack threads, draft Google Docs, and action items before Monday."}
+{"input": "how do i strip exif gps metadata from uploaded user photos before saving them to s3", "mode": "concise", "output": "Strip EXIF GPS metadata from uploaded photos before S3 storage."}
+{"input": "why does `\"Something went wrong\"` look like an ugly raw browser alert box", "mode": "concise", "output": "Replace the raw `\"Something went wrong\"` browser alert with styled UI."}
+{"input": "windows firewall silently dropped packets to port 5432 without any error message on client", "mode": "concise", "output": "Diagnose Windows Firewall silently dropping port 5432 packets."}
+{"input": "hibernate lazy initialization exception keeps blowing up when jackson serializes my entity", "mode": "concise", "output": "Fix Hibernate LazyInitializationException during Jackson entity serialization."}
+{"input": "make menu_theme.ogg loop seamlessly and feel hopeful yet kinda lonely", "mode": "concise", "output": "Make menu_theme.ogg loop seamlessly with a hopeful, lonely mood."}
+{"input": "can u add optimistic cache updates when deleting an item from a paginated react query list", "mode": "concise", "output": "Implement optimistic React Query cache updates for paginated item deletions."}
+{"input": "make the empty dashboard prompt users to connect their first data source", "mode": "concise", "output": "Add an empty-dashboard prompt to connect a first data source."}
+{"input": "cors keeps blocking my frontend at http://localhost:3000 from hitting the backend api", "mode": "concise", "output": "Configure CORS so http://localhost:3000 can call the backend API."}
+{"input": "yo how do i make a 10 second product spinning shot look expensive with zero budget", "mode": "concise", "output": "Shoot a zero-budget 10-second spinning product clip that looks high-end."}
+{"input": "can u write a simple SUMIFS that only counts paid invoices from last month", "mode": "concise", "output": "Write a SUMIFS formula summing last month's paid invoices."}
+{"input": "can we add per-tenant encryption keys or separate schemas cleanly in our postgres setup", "mode": "concise", "output": "Implement clean tenant isolation in Postgres via per-tenant keys or schemas."}
+{"input": "help me write vitest unit tests for src/utils/pricing.ts cuz right now there r zero tests", "mode": "concise", "output": "Write Vitest unit tests covering src/utils/pricing.ts."}
+{"input": "mongo aggregation pipeline hits the 100mb sort memory limit on a small collection", "mode": "concise", "output": "Resolve MongoDB aggregation exceeding the 100MB sort memory limit."}
+{"input": "how long should an initial MVP build take if im using no code plus custom scripts", "mode": "concise", "output": "Estimate MVP build time using no-code tools and custom scripts."}
+{"input": "how does dns actually turn a website name into an ip address so fast", "mode": "concise", "output": "Explain how DNS rapidly resolves domain names to IP addresses."}
+{"input": "can u make the CTA section pop more so people actually notice where to sign up", "mode": "concise", "output": "Increase CTA section visual contrast to highlight signup actions."}
+{"input": "redis memory spiked to 100% and started throwing OOM command not allowed when used memory > maxmemory", "mode": "concise", "output": "Diagnose Redis hitting maxmemory and throwing OOM errors."}
+{"input": "plz help the onboarding tooltip points at the wrong button on smaller screens", "mode": "concise", "output": "Fix onboarding tooltip misalignment on small viewports."}
+{"input": "my podcast cover art disappears in a grid of 50 other shows how do i make it pop", "mode": "concise", "output": "Make this podcast cover art stand out in dense 50-show grids."}
+{"input": "can u add a \"read_only_admin\" role that can view audit logs but never mutate billing", "mode": "concise", "output": "Add a \"read_only_admin\" role permitting audit-log reads while blocking billing mutations."}
+{"input": "should i repair my 6 year old washing machine for 300 bucks or just buy a basic new one", "mode": "concise", "output": "Evaluate repairing a 6-year-old washer for $300 versus buying basic new."}
+{"input": "give me a clean geometric bird icon idea for logo_draft4.svg", "mode": "concise", "output": "Propose a minimal geometric bird icon concept for logo_draft4.svg."}
+{"input": "how do i define a meaningful \"north star\" metric for a B2B workflow automation tool", "mode": "concise", "output": "Define an actionable \"north star\" metric for B2B workflow automation."}
+{"input": "explain quantum entanglement like were sitting at a bar and im half asleep", "mode": "concise", "output": "Explain quantum entanglement simply in casual bar-talk terms."}
+{"input": "this donut chart looks lifeless animate the slices drawing in plz", "mode": "concise", "output": "Animate donut chart slices drawing smoothly into view."}
+{"input": "tighten up my resume objective for an entry level data analyst gig thx", "mode": "concise", "output": "Sharpen this resume objective for an entry-level data analyst role."}
+{"input": "what sound effects make a sword parry feel heavy and satisfying in a 2d game", "mode": "concise", "output": "Recommend 2D game sound layers that give sword parries heavy impact."}
+{"input": "my sci fi world feels like generic star wars ripoff how do i make the tech weird", "mode": "concise", "output": "Distinguish this sci-fi world's technology from generic Star Wars tropes."}
+{"input": "yarn berry unplugged something and now half my imports are broken red squiggles", "mode": "concise", "output": "Resolve broken imports caused by Yarn Berry Plug'n'Play."}
+{"input": "can u punch up this 15 second tiktok ad hook for noise cancelling earbuds", "mode": "concise", "output": "Sharpen this 15-second TikTok ad hook for noise-cancelling earbuds."}
+{"input": "my tiktok carousel slides have too much text how do i turn each slide into 6 words", "mode": "concise", "output": "Condense each TikTok carousel slide to six punchy words."}
+{"input": "why does fetch throw network error with no status code when the server is clearly running", "mode": "concise", "output": "Diagnose fetch throwing a statusless network error against a running server."}
+{"input": "can u summarize why the opium wars changed chinese history so drastically", "mode": "concise", "output": "Summarize how the Opium Wars reshaped Chinese history."}
+{"input": "can u break down how the federal reserve actually sets interest rates", "mode": "concise", "output": "Explain the Federal Reserve's mechanism for setting interest rates."}
+{"input": "need an easy way to pull just the numbers out of strings like \"Order #8492 - Paid\" in sheets", "mode": "concise", "output": "Extract numeric substrings from Google Sheets strings like \"Order #8492 - Paid\"."}
+{"input": "can u help me write a simple macro or script to export each excel sheet tab as its own csv", "mode": "concise", "output": "Write an Excel macro exporting each worksheet tab as a separate CSV."}
+{"input": "why does focus jump out of the text input on every single character typed", "mode": "concise", "output": "Diagnose text input losing focus on every keystroke."}
+{"input": "idk why my pivot table wont group dates by month it just leaves them as weird text", "mode": "concise", "output": "Fix pivot table dates stored as text so they group by month."}
+{"input": "how should i structure two hours a night for learning rust from scratch", "mode": "concise", "output": "Structure a two-hour nightly plan for learning Rust from scratch."}
+{"input": "how did the rosetta stone actually let scholars decode hieroglyphs finally", "mode": "concise", "output": "Explain how the Rosetta Stone enabled scholars to decipher hieroglyphs."}
+{"input": "lowkey wanna refactor our giant api handler file into smaller cleaner modules without breaking any existing routes or changing response shapes for mobile", "mode": "concise", "output": "Split this monolithic API handler into modular files without changing routes or mobile response shapes."}
+{"input": "how did the printing press change europe way faster than people expected", "mode": "concise", "output": "Explain why the printing press transformed Europe so rapidly."}
+{"input": "docker build works on my m2 macbook but crashes with exec format error on linux amd64", "mode": "concise", "output": "Fix M2 Mac Docker builds crashing with exec format error on linux amd64."}
+{"input": "yo why does `theme.css` make all placeholder text practically invisible in dark mode", "mode": "concise", "output": "Fix `theme.css` dark-mode contrast for nearly invisible placeholder text."}
+{"input": "the toast notification disappears too quick and looks kinda jarring", "mode": "concise", "output": "Extend toast notification duration and smooth its exit transition."}
+{"input": "how do i make a documentary interview subject feel comfortable so they stop giving PR answers", "mode": "concise", "output": "Help documentary interview subjects relax past rehearsed PR answers."}
+{"input": "rewrite this email to HR asking about my missing relocation reimbursement nicely", "mode": "concise", "output": "Politely follow up with HR on my missing relocation reimbursement."}
+{"input": "yo why does my responsve grid squish images into weird tall rectangles", "mode": "concise", "output": "Prevent the responsive grid from stretching images vertically."}
+{"input": "why does postgres cpu hit 99% whenever 20 users open the analytics dashboard together", "mode": "concise", "output": "Diagnose Postgres hitting 99% CPU when 20 users load the analytics dashboard."}
+{"input": "help me plan a realistic week in italy without spending half the trip on trains", "mode": "concise", "output": "Plan a realistic one-week Italy itinerary minimizing train transit."}
+{"input": "service worker cached the old index.html so users are stuck on last weeks broken build", "mode": "concise", "output": "Prevent the service worker from caching stale index.html builds."}
+{"input": "can u make this apology to my neighbor about loud renovation noise sound genuinely nice", "mode": "concise", "output": "Make this neighbor apology for loud renovation noise sound sincere."}
+{"input": "need a moody late 90s trip hop vibe description for background music search", "mode": "concise", "output": "Write a search prompt for moody late-90s trip-hop background music."}
+{"input": "my merch hoodie graphic looks huge and awkward on a real body mockup", "mode": "concise", "output": "Rescale this hoodie graphic to fit realistic body proportions."}
+{"input": "whats the best way to unpivot 12 monthly columns into one date column in excel", "mode": "concise", "output": "Unpivot 12 monthly Excel columns into a single date column."}
+{"input": "break down what yield curve inversion means and why traders panic over it", "mode": "concise", "output": "Explain yield-curve inversion and why traders treat it as a recession signal."}
+{"input": "make the checkout summary drawer slide over smoothly on tablet and phone screens", "mode": "concise", "output": "Smooth the checkout summary drawer slide transition on tablet and mobile."}
+{"input": "whats the diff between bert and gpt architecture wise", "mode": "concise", "output": "Contrast BERT and GPT transformer architectures."}
+{"input": "can u help me clean up my jira backlog its got 300 old tickets nobody reads", "mode": "concise", "output": "Triage and prune 300 stale tickets from this Jira backlog."}
+{"input": "my react dashboard acts funky after login and literally freezes the whole browser tab whenever i switch between two filters fast", "mode": "concise", "output": "Fix the React dashboard UI freeze triggered by rapid post-login filter switching."}
+{"input": "clang throws narrowing conversion error on brace initialization that gcc accepted fine", "mode": "concise", "output": "Resolve Clang brace-initialization narrowing conversion errors accepted by GCC."}
+{"input": "hey my windows 11 laptop fan goes crazy every time i open chrome with like 8 tabs", "mode": "concise", "output": "Diagnose high Windows 11 fan noise when running 8 Chrome tabs."}
+{"input": "my c++ cmake build cant find openssl headers even tho i just installed them", "mode": "concise", "output": "Point C++ CMake to installed OpenSSL headers."}
+{"input": "why does my responsive grid leave one lonely card on the last row", "mode": "concise", "output": "Eliminate orphan single-card trailing rows in this responsive grid."}
+{"input": "docker logs fills up my entire server disk because json-file logging has no max-size limit", "mode": "concise", "output": "Cap Docker json-file log growth with max-size limits to prevent disk exhaustion."}
+{"input": "why does my second monitor keep rearranging all my open windows every time it wakes from sleep", "mode": "concise", "output": "Stop the secondary monitor from rearranging windows on wake from sleep."}
+{"input": "why does my serif font pairing look weird on a minimalist skincare bottle", "mode": "concise", "output": "Fix awkward serif font pairing on minimalist skincare packaging."}
+{"input": "help me polish this med school secondary essay about diversity so it feels authentic", "mode": "concise", "output": "Polish this med-school diversity secondary essay to read authentically."}
+{"input": "can u give me 6 weird sound transitions instead of the same old whoosh effect", "mode": "concise", "output": "Suggest 6 unconventional transition sound effects to replace standard whooshes."}
+{"input": "whats a solid 27 inch monitor for coding and occasional gaming without paying oled prices", "mode": "concise", "output": "Recommend a non-OLED 27-inch monitor for coding and casual gaming."}
+{"input": "my go build fails with missing go.sum entry even after running go mod tidy", "mode": "concise", "output": "Resolve missing go.sum entries persisting after running go mod tidy."}
+{"input": "my indie game main menu is just a static jpg how do i add subtle life to it", "mode": "concise", "output": "Add subtle ambient motion to a static indie-game main menu."}
+{"input": "rust lifetime mismatch error in async trait method is driving me completely insane", "mode": "concise", "output": "Resolve Rust lifetime mismatch errors in async trait methods."}
+{"input": "rewrite this `USER_GUIDE.md` troubleshooting section so non technical users dont get lost", "mode": "concise", "output": "Rewrite `USER_GUIDE.md` troubleshooting steps clearly for non-technical users."}
+{"input": "need a realistic timeline for planning a 60 person backyard wedding on a super tight budget when half the family lives out of state", "mode": "concise", "output": "Build a budget timeline for a 60-guest backyard wedding with out-of-state family."}
+{"input": "scroll position jumps back to the top whenever a parent component updates state", "mode": "concise", "output": "Preserve scroll position across parent component state updates."}
+{"input": "EADDRINUSE port 8080 already in use even after i killed every node process i can find", "mode": "concise", "output": "Find and release whatever process holds port 8080 causing EADDRINUSE."}
+{"input": "need a catchy 4 word tagline for a vintage camera repair shop", "mode": "concise", "output": "Write a punchy four-word tagline for a vintage camera repair shop."}
+{"input": "help me trim down this long product changelog tweet so it sounds punchy and actually fits nicely with a big screenshot attached pls", "mode": "concise", "output": "Tighten this product-changelog tweet to pair cleanly with an attached screenshot."}
+{"input": "how long can dry spices in my pantry actually sit there before they basically taste like dust", "mode": "concise", "output": "Specify shelf life before pantry dried spices lose potency."}
+{"input": "can u make the table sorting arrows rotate smoothly when toggling ascending descending", "mode": "concise", "output": "Smoothly rotate table sort arrows between ascending and descending states."}
+{"input": "whats a solid anniversary gift idea when neither of us wants more clutter around the house", "mode": "concise", "output": "Suggest clutter-free anniversary gift ideas."}
+{"input": "how does a refrigerator actually move heat out into a warm kitchen", "mode": "concise", "output": "Explain how a refrigerator transfers interior heat into a warmer kitchen."}
+{"input": "help me rewrite this college application activity description to fit in 150 characters", "mode": "concise", "output": "Condense this college-application activity description under 150 characters."}
+{"input": "how does CRISPR gene drive spread a trait through a whole wild population", "mode": "concise", "output": "Explain how a CRISPR gene drive propagates traits across wild populations."}
+{"input": "how do i sync my b roll cuts to the beat without making it look like a cheesy AMV", "mode": "concise", "output": "Cut B-roll to music beats cleanly without cheesy AMV pacing."}
+{"input": "how do i make a retro ps1 horror game look authentic without hurting peoples eyes", "mode": "concise", "output": "Achieve authentic PS1 horror visuals without causing eye strain."}
+{"input": "explain the difference between parliamentary systems and presidential systems", "mode": "concise", "output": "Contrast parliamentary and presidential systems of government."}
+{"input": "make our rest api support sparse fieldsets like ?fields=id,name,email cleanly", "mode": "concise", "output": "Implement REST sparse fieldsets supporting ?fields=id,name,email queries."}
+{"input": "make this landing page testimonial quote tighter without changing what the user meant", "mode": "concise", "output": "Tighten this landing-page testimonial without altering the customer's meaning."}
+{"input": "getting \"ECONNREFUSED\" when my node api tries talking to postgres inside the same compose stack", "mode": "concise", "output": "Fix \"ECONNREFUSED\" between Node API and Postgres containers in Docker Compose."}
+{"input": "make podcast_ep12.mp3 sound less echoey in audacity without turning my voice into a robot", "mode": "concise", "output": "Reduce room echo in podcast_ep12.mp3 via Audacity without robotic artifacts."}
+{"input": "how do i plan a productive four day workweek without cramming ten hours into each day", "mode": "concise", "output": "Design a productive four-day workweek without 10-hour days."}
+{"input": "the kanban cards feel stiff when dragging give them a slight tilt", "mode": "concise", "output": "Add subtle drag tilt to make Kanban cards feel responsive."}
+{"input": "can u make the loading skeleton match rounded avatars and two lines of text", "mode": "concise", "output": "Match the loading skeleton to circular avatars and two text lines."}
+{"input": "help me fix this rambling paragraph in my `proposal_final_v2.docx` so the pricing makes sense", "mode": "concise", "output": "Clarify the pricing paragraph in `proposal_final_v2.docx`."}
+{"input": "help me fix this messy email asking an insurance adjuster why my claim stalled", "mode": "concise", "output": "Tighten this insurance-adjuster email requesting claim status."}
+{"input": "plz fix our nextjs middleware in src/middleware.ts its redirecting logged in users in a loop", "mode": "concise", "output": "Fix the infinite redirect loop for authenticated users in src/middleware.ts."}
+{"input": "can u turn this boring patch notes video into a hype community update reel", "mode": "concise", "output": "Reframe this dry patch-notes video as an energetic community update reel."}
+{"input": "can u make the card footer stick neatly to the bottom even when descriptions vary", "mode": "concise", "output": "Pin card footers to the bottom regardless of description length."}
+{"input": "summarize what the magna carta actually did besides limiting the king a little", "mode": "concise", "output": "Summarize the Magna Carta's concrete legal impacts beyond curbing royal power."}
+{"input": "why does my node worker cpu spike to 100% and freeze the event loop on regex matching", "mode": "concise", "output": "Diagnose regex matching spiking Node worker CPU to 100% and blocking the event loop."}
+{"input": "why does copying files to my usb stick crawl at 2 mb per second after the first gigabyte", "mode": "concise", "output": "Explain why USB drive writes drop to 2 MB/s after the first gigabyte."}
+{"input": "make our `CONTRIBUTING.md` sound welcoming to first time open source contributors", "mode": "concise", "output": "Make `CONTRIBUTING.md` welcoming for first-time open-source contributors."}
+{"input": "help me punch up this tagline for `https://fastnotes.app` so it sticks in peoples heads", "mode": "concise", "output": "Sharpen this tagline for `https://fastnotes.app` to make it memorable."}
+{"input": "kubernetes secret mounted as env var didnt update when i edited the secret manifest", "mode": "concise", "output": "Refresh Kubernetes environment-variable secrets after manifest edits."}
+{"input": "idk how to test file upload endpoints in supertest or fastapi testclient with fake images", "mode": "concise", "output": "Test file-upload endpoints in Supertest and FastAPI TestClient using synthetic images."}
+{"input": "rewrite my email asking a busy professor for an extension on Friday's paper pls", "mode": "concise", "output": "Tighten this email requesting a Friday paper extension from a busy professor."}
+{"input": "yo how do i build a clean plugin architecture in typescript so third parties can register hooks", "mode": "concise", "output": "Design a TypeScript plugin architecture allowing third-party hook registration."}
+{"input": "compare pytorch vs jax if i wanna mess around with custom research models", "mode": "concise", "output": "Compare PyTorch and JAX for prototyping custom research models."}
+{"input": "need a quick python script to scrape product prices from https://shop.example.com/catalog and dump em in csv", "mode": "concise", "output": "Write a Python script scraping product prices from https://shop.example.com/catalog to CSV."}
+{"input": "can u suggest a punchy podcast name for two burnt out animators talking industry drama", "mode": "concise", "output": "Suggest punchy podcast names for two burned-out animators discussing industry drama."}
+{"input": "can u help me build a simple savings tracker for an emergency fund with a target date", "mode": "concise", "output": "Build an emergency-fund savings tracker keyed to a target date."}
+{"input": "can u help me figure out a fair way to structure equity and vesting milestones for a technical cofounder joining six months post launch", "mode": "concise", "output": "Structure fair equity and vesting milestones for a technical cofounder joining six months post-launch."}
+{"input": "easy way to pull exchange rates automatically into google sheets for eur and gbp", "mode": "concise", "output": "Auto-import live EUR and GBP exchange rates into Google Sheets."}
+{"input": "how do deep sea fish survive crushing ocean pressure without popping", "mode": "concise", "output": "Explain how deep-sea fish withstand extreme ocean pressure."}
+{"input": "need a prompt for Flux to generate gritty editorial sneaker photography on wet asphalt", "mode": "concise", "output": "Write a Flux prompt for gritty editorial sneaker photography on wet asphalt."}
+{"input": "docker volume kept old broken database schema even after i ran docker compose down", "mode": "concise", "output": "Purge stale Docker volumes retaining broken database schemas after docker compose down."}
+{"input": "make this `MIGRATION.md` guide clearer so people dont break their prod database", "mode": "concise", "output": "Clarify `MIGRATION.md` steps to prevent production database breakage."}
+{"input": "whats a smart way to go from senior IC engineer to engineering manager at my current company", "mode": "concise", "output": "Outline an internal transition path from senior IC engineer to engineering manager."}
+{"input": "make this bug ticket escalation note to tier 2 support super concise and factual", "mode": "concise", "output": "Condense this Tier 2 bug-escalation note to essential facts."}
+{"input": "can u write 3 cold opens for a mystery podcast set in an arctic weather station", "mode": "concise", "output": "Write three cold opens for an Arctic weather-station mystery podcast."}
+{"input": "make a cron job for expired sessions", "mode": "concise", "output": "Schedule a cron job purging expired sessions."}
+{"input": "write a sql query using window functions to get each users latest subscription event cleanly", "mode": "concise", "output": "Write a SQL window-function query returning each user's latest subscription event."}
+{"input": "make this resume bullet about leading a 3 person club feel legit for leadership roles", "mode": "concise", "output": "Reframe this three-person club resume bullet to highlight leadership impact."}
+{"input": "whats a fiduciary duty and why do financial advisors keep bringing it up", "mode": "concise", "output": "Define fiduciary duty and why it governs financial advisors."}
+{"input": "fix the pacing in this 60 second short cuz the middle drags hard tbh", "mode": "concise", "output": "Tighten the dragging middle pacing of this 60-second short."}
+{"input": "give me a punchy visual hook for the first 2 seconds of an art timelapse tiktok", "mode": "concise", "output": "Suggest a high-impact 2-second opening hook for an art timelapse TikTok."}
+{"input": "rewrite this youtube hook \"today im gonna show you how i built a desk\" to be way more clickable", "mode": "concise", "output": "Sharpen the YouTube hook \"today im gonna show you how i built a desk\" for higher CTR."}
+{"input": "make a quick cheat sheet for organic vs inorganic compounds for bio quiz", "mode": "concise", "output": "Create a concise organic-versus-inorganic compounds cheat sheet for a biology quiz."}
+{"input": "redis keys expire way too early or disappear randomly even without setting a ttl", "mode": "concise", "output": "Diagnose Redis keys expiring prematurely or vanishing without an explicit TTL."}
+{"input": "yo write a python script to deduplicate and merge overlapping jsonl files in C:\\data\\events", "mode": "concise", "output": "Write a Python script deduplicating and merging JSONL files in C:\\data\\events."}
+{"input": "why does `Button.tsx` lose its focus visible ring when i click and drag off", "mode": "concise", "output": "Fix `Button.tsx` dropping its focus-visible ring after click-and-drag."}
+{"input": "make this cold DM to an indie hacker about collaborating sound chill and genuine", "mode": "concise", "output": "Make this indie-hacker collaboration cold DM sound natural and genuine."}
+{"input": "need a react hook that tracks online offline status and flushes queued mutations on reconnect", "mode": "concise", "output": "Build a React hook tracking online/offline state and flushing queued mutations upon reconnect."}
+{"input": "build a rate limiter using redis sliding window instead of fixed buckets for smoother limits", "mode": "concise", "output": "Implement a Redis sliding-window rate limiter to smooth burst limits."}
+{"input": "idk how to balance leetcode prep and system design reading with a full time job", "mode": "concise", "output": "Balance LeetCode practice and system-design study alongside a full-time job."}
+{"input": "walk me thru how tcp three way handshake sets up a reliable connection", "mode": "concise", "output": "Explain how the TCP three-way handshake establishes a reliable connection."}
+{"input": "yo this thumbnail concept has too many words trim it down to 2 punchy words max", "mode": "concise", "output": "Cut this thumbnail copy down to two punchy words maximum."}
+{"input": "help me reword this rejection email to an agency so they stop emailing me every week", "mode": "concise", "output": "Write a firm agency rejection email that stops recurring follow-ups."}
+{"input": "whats the diff between tcp and udp and why do games use udp", "mode": "concise", "output": "Contrast TCP and UDP, explaining why real-time games prefer UDP."}
+{"input": "uvicorn reload mode misses half my edits or crashes with permission denied on windows", "mode": "concise", "output": "Fix Uvicorn reload missing file edits and throwing PermissionError on Windows."}
+{"input": "rewrite this incident report summary for enterprise clients so they still trust us", "mode": "concise", "output": "Reframe this incident report summary to preserve enterprise client trust."}
+{"input": "write a github action or pre-push script that runs typecheck lint and tests automatically", "mode": "concise", "output": "Create a GitHub Action or pre-push hook running typecheck, lint, and tests."}
+{"input": "help me build a beginner friendly 12 week routine that doesnt wreck my knees", "mode": "concise", "output": "Design a knee-friendly 12-week beginner workout routine."}
+{"input": "my multi-stage dockerfile forgot to copy prisma generated client into the runner stage", "mode": "concise", "output": "Copy the generated Prisma client into the multi-stage Dockerfile runner stage."}
+{"input": "write a quick discord announcement for our beta testers that sounds hype but not cringe", "mode": "concise", "output": "Draft an energetic, grounded Discord announcement for beta testers."}
+{"input": "need dialogue tags and beats so my two characters arent just talking heads in a void", "mode": "concise", "output": "Add action beats and dialogue tags to ground these two characters in their scene."}
+{"input": "can u make Anki style q&a cards for organic chemistry functional groups", "mode": "concise", "output": "Generate Anki Q&A flashcards for organic chemistry functional groups."}
+{"input": "whats an easy free way to watch a folder and auto move downloaded zip files into C:\\Users\\me\\Archives", "mode": "concise", "output": "Auto-move downloaded ZIP files from a watched folder into C:\\Users\\me\\Archives using free tools."}
+{"input": "rewrite my nursing school personal statement intro so it doesnt sound cliche", "mode": "concise", "output": "Rewrite this nursing-school personal statement opener without clichés."}
+{"input": "my docker image ballooned to 4.5gb just for a tiny node express microservice", "mode": "concise", "output": "Shrink a bloated 4.5GB Node Express Docker image."}
+{"input": "why is my home internet slow on just my desktop while my phone gets 300 mbps right next to it", "mode": "concise", "output": "Diagnose slow desktop Wi-Fi when nearby phones achieve 300 Mbps."}
+{"input": "why is my react state always one step behind when i click the submit button", "mode": "concise", "output": "Fix stale React state lagging one update behind on form submission."}
+{"input": "can u help me map out a community growth strategy for a brand new developer discord", "mode": "concise", "output": "Outline a community growth strategy for launching a developer Discord."}
+{"input": "why does power query keep failing on step 3 when the column header changed slightly", "mode": "concise", "output": "Make Power Query step 3 resilient to minor column-header changes."}
+{"input": "my open world city feels fake because every NPC walks the exact same speed", "mode": "concise", "output": "Vary NPC walking speeds to make this open-world city feel alive."}
+{"input": "how do i structure a weekend sprint to ship my personal portfolio site and three case studies", "mode": "concise", "output": "Plan a weekend sprint to ship a portfolio site with three case studies."}
+{"input": "can u make the mobile nav drawer blur the page behind it nicely while keeping the close animation super smooth on phones", "mode": "concise", "output": "Add backdrop blur to the mobile nav drawer without degrading close-animation smoothness."}
+{"input": "how do i check if an old external ssd is actually dying or if the usb cable is just garbage", "mode": "concise", "output": "Test whether an external SSD is failing or bottlenecked by a bad USB cable."}
+{"input": "how do i plan a phased rollout for a major dashboard redesign without breaking power users", "mode": "concise", "output": "Plan a phased dashboard redesign rollout protecting power-user workflows."}
+{"input": "give me sound design cues for when time slows down right before a dodge parry", "mode": "concise", "output": "Suggest sound-design cues for a slow-motion pre-parry dodge window."}
+{"input": "how do honeybees communicate flower distance and direction by dancing", "mode": "concise", "output": "Explain how honeybee dances encode flower distance and direction."}
+{"input": "make this \"quick question\" Slack ping actually give enough context so they can answer", "mode": "concise", "output": "Add actionable context to this \"quick question\" Slack ping."}
+{"input": "walk me thru how a microwave heats food without warming up the plate much", "mode": "concise", "output": "Explain how microwaves heat food directly while leaving most plates cool."}
+{"input": "kubelet keeps evicting pods on node 2 with diskpressure even though df shows 40gb free", "mode": "concise", "output": "Diagnose kubelet DiskPressure pod evictions on node 2 despite 40GB free in df."}
+{"input": "iframe refuses to load my auth callback saying x-frame-options deny even on same domain", "mode": "concise", "output": "Resolve same-origin auth-callback iframe blocking from X-Frame-Options DENY."}
+{"input": "need a script in C:\\app\\worker.py to watch a folder and process new pdfs automatically", "mode": "concise", "output": "Write C:\\app\\worker.py to watch a folder and process incoming PDFs."}
+{"input": "the heading kerning looks super loose on giant display text tighten it up plz", "mode": "concise", "output": "Tighten display-heading tracking on oversized text."}
+{"input": "how do i save a soup that i accidentally made way too spicy with cayenne pepper", "mode": "concise", "output": "Balance an overly cayenne-spicy soup."}
+{"input": "why does postcss complain about unknown word when im importing normal tailwind utilities", "mode": "concise", "output": "Fix PostCSS unknown-word errors when importing standard Tailwind utilities."}
+{"input": "why does Safari ignore overflow hidden on rounded corners when there is a video inside", "mode": "concise", "output": "Fix Safari clipping failure on rounded-corner overflow-hidden video containers."}
+{"input": "help me tighten up `paris_itinerary.md` we definitely put too much stuff on day two", "mode": "concise", "output": "Trim overcrowded day-two activities in `paris_itinerary.md`."}
+{"input": "how do i make a top down shooter gun feel way beefier using just muzzle flash and recoil", "mode": "concise", "output": "Make top-down shooter gunplay punchier using muzzle flash and recoil."}
+{"input": "how do i batch emails admin and slack checks without missing urgent stuff", "mode": "concise", "output": "Batch email, admin, and Slack checks without missing urgent messages."}
+{"input": "make the toast stack slide up cleanly when u dismiss the middle notification", "mode": "concise", "output": "Animate remaining toasts sliding up smoothly when dismissing a middle notification."}
+{"input": "can u help me tighten up `search_v2_spec.docx` its way too vague right now", "mode": "concise", "output": "Make `search_v2_spec.docx` concrete and unambiguous."}
+{"input": "tell me what `p < 0.05` really means in a study and why ppl misuse it", "mode": "concise", "output": "Explain what `p < 0.05` actually measures and common statistical misinterpretations."}
+{"input": "how do i plan a quiet beta rollout with feature flags so only 10 percent see teh redesign", "mode": "concise", "output": "Stage a silent feature-flag rollout exposing the redesign to 10% of users."}
+{"input": "make this landing page comparison table copy sound fair and not overly petty", "mode": "concise", "output": "Make this comparison-table copy objective rather than petty."}
+{"input": "can u set up bullmq with retries and dead letter logging for our video transcode jobs", "mode": "concise", "output": "Configure BullMQ video-transcode queues with retries and dead-letter logging."}
+{"input": "help me sketch a realistic contingency plan if our main cloud vendor raises prices 30 percent", "mode": "concise", "output": "Draft a contingency plan for a 30% primary cloud price hike."}
+{"input": "postgres vacuum is stuck behind an idle in transaction connection from three days ago", "mode": "concise", "output": "Clear a three-day idle-in-transaction session blocking Postgres vacuum."}
+{"input": "whats a smart way to structure `product_strategy.md` so execs read past page one", "mode": "concise", "output": "Structure `product_strategy.md` so executives read past page one."}
+{"input": "make this landing page subheadline explain our AI tool without using buzzwords", "mode": "concise", "output": "Rewrite this AI landing-page subheadline plainly without buzzwords."}
+{"input": "how do i build a quarterly roadmap that leaves twenty percent room for unexpected bugs", "mode": "concise", "output": "Structure a quarterly roadmap reserving 20% capacity for unplanned bugs."}
+{"input": "add soft deletes to our prisma schema so deleting a workspace doesnt wreck foreign keys", "mode": "concise", "output": "Add Prisma soft deletes so workspace deletion preserves foreign-key integrity."}
+{"input": "pls help me figure out a realistic schedule for moving apartments while starting a new job", "mode": "concise", "output": "Plan a realistic apartment-move schedule alongside a new job start."}
+{"input": "can u make this landing page social proof section sound less like fake hype", "mode": "concise", "output": "Rewrite this social-proof section to feel credible rather than hyped."}
+{"input": "how do i schedule user specific reminder emails at their local 9am in bullmq", "mode": "concise", "output": "Schedule BullMQ reminder emails for each user's local 9 AM."}
+{"input": "whats the difference between docker images and running containers", "mode": "concise", "output": "Distinguish Docker images from running containers."}
+{"input": "idk what is wrong with this flexbox grid on tablet sizes", "mode": "concise", "output": "Debug this Flexbox grid layout on tablet viewports."}
+{"input": "can u show me how to make a clean two axis chart in sheets for revenue vs order count", "mode": "concise", "output": "Build a dual-axis Google Sheets chart comparing revenue and order count."}
+{"input": "need a surreal dream sequence concept for a low budget student film", "mode": "concise", "output": "Pitch a surreal dream-sequence concept for a low-budget student film."}
+{"input": "tell me about the industrial revolution why did it start in britain first", "mode": "concise", "output": "Explain why the Industrial Revolution began in Britain."}
+{"input": "how do i test rate limiting middleware in vitest without actually sleeping for sixty seconds", "mode": "concise", "output": "Test rate-limiting middleware in Vitest using fake timers instead of 60-second sleeps."}
+{"input": "can u compare renting a 1br vs buying a small condo if i might move cities in 3 years", "mode": "concise", "output": "Compare renting a 1BR versus buying a condo over a three-year horizon."}
+{"input": "whats a smart way to track cross team dependencies without building a giant gantt chart", "mode": "concise", "output": "Track cross-team dependencies lightly without a sprawling Gantt chart."}
+{"input": "idk the best way to implement cursor based infinite scroll with bi-directional loading in react", "mode": "concise", "output": "Implement bidirectional cursor-based infinite scroll in React."}
+{"input": "can u rewrite my Upwork profile bio so clients trust me with bigger retainers", "mode": "concise", "output": "Rewrite this Upwork bio to win larger client retainers."}
+{"input": "why does my handheld footage look jittery instead of organic and cinematic", "mode": "concise", "output": "Eliminate micro-jitter in handheld footage to keep motion organic and cinematic."}
+{"input": "why do my youtube shorts die at 400 views is my hook too slow", "mode": "concise", "output": "Diagnose why YouTube Shorts stall at 400 views, focusing on hook pacing."}
+{"input": "powershell Select-String output is truncated with dots so i cant see the actual error line", "mode": "concise", "output": "Prevent PowerShell Select-String from truncating long error lines with ellipses."}
+{"input": "can u smooth out the color transition when switching to dark mode", "mode": "concise", "output": "Smooth color transitions when toggling dark mode."}
+{"input": "can u make this resume bullet about automating Excel reports sound way more technical", "mode": "concise", "output": "Elevate this Excel-automation resume bullet with stronger technical precision."}
+{"input": "make the hero badge look sleek like the ones on https://vercel.com", "mode": "concise", "output": "Refine the hero badge aesthetic to match https://vercel.com."}
+{"input": "postgres backup restore failed with role postgres_admin does not exist on local machine", "mode": "concise", "output": "Fix Postgres restore failing on missing local role postgres_admin."}
+{"input": "rewrite this support macro for refund requests so customers dont get mad reading it", "mode": "concise", "output": "Soften this refund-request support macro to defuse customer frustration."}
+{"input": "how do i stop my wooden front door from sticking every summer when humidity spikes", "mode": "concise", "output": "Stop a wooden front door from sticking during humid summers."}
+{"input": "help me write a chill Slack message saying im logging off early for a dentist appointment", "mode": "concise", "output": "Write a brief, casual Slack note about logging off early for a dentist appointment."}
+{"input": "how do i build a multi select combobox in react with async search and keyboard tags", "mode": "concise", "output": "Build a React multi-select combobox supporting async search and keyboard-navigable tags."}
+{"input": "container starts up and immediately exits with code 0 without printing any logs at all", "mode": "concise", "output": "Diagnose a container exiting silently with code 0 and zero logs."}
+{"input": "compare grpc vs rest when microservices talk to each other internally", "mode": "concise", "output": "Compare gRPC and REST for internal microservice communication."}
+{"input": "i have four pages of rambling product notes from stakeholder calls can u help me turn them into a clean spec engineers wont hate", "mode": "concise", "output": "Distill four pages of stakeholder call notes into an actionable engineering spec."}
+{"input": "tell me the simple version of how https certificates get trusted by chrome", "mode": "concise", "output": "Explain concisely how Chrome verifies and trusts HTTPS certificates."}
+{"input": "clean up this messy bug report so engineering doesnt yell at me for missing repro steps", "mode": "concise", "output": "Structure this bug report with complete reproduction steps for engineering."}
+{"input": "this form wizard feels clunky add keyboard enter support and smooth slide transitions", "mode": "concise", "output": "Add Enter-key progression and smooth slide transitions to this form wizard."}
+{"input": "my dishwasher leaves white chalky film on all the glasses lately is it hard water or too much soap", "mode": "concise", "output": "Diagnose whether chalky dishwasher glass film stems from hard water or excess detergent."}
+{"input": "build a react hook for managing undo redo history stacks in our canvas editor state", "mode": "concise", "output": "Build a React hook managing undo/redo history stacks for canvas state."}
+{"input": "make this resume bullet about customer support tickets highlight my speed and empathy", "mode": "concise", "output": "Sharpen this support-ticket resume bullet to emphasize speed and empathy."}
+{"input": "make this cold email to a restaurant owner about our POS app dead simple", "mode": "concise", "output": "Simplify this POS cold email for busy restaurant owners."}
+{"input": "tsc is yelling about missing types in tsconfig.json even tho the package is right there", "mode": "concise", "output": "Resolve tsc missing-type errors in tsconfig.json for installed packages."}
+{"input": "add a csv export button on the orders page that streams big files instead of timing out", "mode": "concise", "output": "Add a streaming CSV export button on the orders page to avoid timeouts."}
+{"input": "hey my VLOOKUP is matching partial text or failing on numbers stored as text in report_2026.xlsx how do i fix both", "mode": "concise", "output": "Fix VLOOKUP partial matches and text-formatted numbers in report_2026.xlsx."}
+{"input": "this status dot needs a gentle ping animation so it looks live", "mode": "concise", "output": "Add a subtle ping animation to indicate a live status dot."}
+{"input": "idk why my mobile menu stays open after clicking a link to the same page", "mode": "concise", "output": "Close the mobile menu automatically when clicking same-page links."}
+{"input": "can we add role inheritance so \"admin\" automatically gets all \"moderator\" and \"member\" rights", "mode": "concise", "output": "Implement role inheritance granting \"admin\" all \"moderator\" and \"member\" permissions."}
+{"input": "whats missing when i write specs for notification preferences and email digests", "mode": "concise", "output": "Identify missing edge cases in notification-preference and email-digest specs."}
+{"input": "can u brainstorm 6 cursed artifacts with funny downsides for my dnd campaign", "mode": "concise", "output": "Brainstorm six D&D cursed artifacts with comedic downsides."}
+{"input": "bro my youtube retention graph has a cliff at 0:18 what usually causes that", "mode": "concise", "output": "Diagnose common causes of a YouTube retention drop at 0:18."}
+{"input": "why do my game UI notifications pop up and distract players mid combat", "mode": "concise", "output": "Prevent game UI notifications from interrupting players mid-combat."}
+{"input": "give the empty notifications drawer a calm minimal graphic and clear subtext", "mode": "concise", "output": "Style the empty notifications drawer with a calm, minimal graphic and subtext."}
+{"input": "make this game jam pitch sound way cooler \"you play as a delivery guy in space\"", "mode": "concise", "output": "Sharpen this game-jam pitch: \"you play as a delivery guy in space\"."}
+{"input": "build a react hook for polling an async job endpoint until status becomes \"completed\" or \"failed\"", "mode": "concise", "output": "Build a React hook polling an async job until status reaches \"completed\" or \"failed\"."}
+{"input": "need a realistic checklist for migrating twenty agency clients onto a new hosting stack", "mode": "concise", "output": "Draft a checklist for migrating 20 agency clients to new hosting."}
+{"input": "need a budget friendly weekend trip plan to montreal from boston by car", "mode": "concise", "output": "Plan a budget weekend road trip from Boston to Montreal."}
+{"input": "how do gps satellites know where my phone is down to a few feet", "mode": "concise", "output": "Explain how GPS satellites triangulate phone locations within a few feet."}
+{"input": "make sfx_hit.wav sound crunchier when a heavy hammer lands on armor", "mode": "concise", "output": "Add metallic crunch to sfx_hit.wav for heavy hammer-on-armor impacts."}
+{"input": "how do i build a fast command palette search modal in react that indexes nested menu items locally and remembers recent picks nicely", "mode": "concise", "output": "Build a React command palette locally indexing nested items and persisting recent selections."}
+{"input": "explain how lithium is mined and why solid state batteries might replace it", "mode": "concise", "output": "Explain lithium mining and why solid-state batteries could replace it."}
+{"input": "can u tweak `tailwind.config.js` so animations respect reduced motion settings", "mode": "concise", "output": "Update `tailwind.config.js` so animations honor reduced-motion preferences."}
+{"input": "how far ahead should i book vendors and send invites for a fall baby shower", "mode": "concise", "output": "Establish vendor-booking and invitation lead times for a fall baby shower."}
+{"input": "help me pick between an induction range and a normal glass top electric stove for a small kitchen", "mode": "concise", "output": "Compare induction ranges and radiant electric cooktops for a small kitchen."}
+{"input": "my podcast intro music is 45 seconds long is that way too slow for spotify listeners", "mode": "concise", "output": "Evaluate whether a 45-second podcast intro hurts Spotify listener retention."}
+{"input": "whats the difference between jwt tokens and server side sessions for auth", "mode": "concise", "output": "Compare JWTs and server-side sessions for authentication."}
+{"input": "how do i implement magic byte checks in node to verify an uploaded file is really a png", "mode": "concise", "output": "Validate PNG uploads in Node using magic-byte inspection."}
+{"input": "can u write a quick python tool to parse xml feeds from https://feeds.example.org/news.xml into postgres", "mode": "concise", "output": "Write a Python tool parsing https://feeds.example.org/news.xml XML feeds into Postgres."}
+{"input": "can u add a shimmer effect to the placeholder cards while data fetches", "mode": "concise", "output": "Add a loading shimmer to placeholder cards during data fetches."}
+{"input": "can we add automatic retry on transient postgres deadlock errors in our worker helper", "mode": "concise", "output": "Add automatic retries for transient Postgres deadlock errors in the worker helper."}
+{"input": "how do i make footsteps and cloth rustle sound intimate in a quiet dialogue scene", "mode": "concise", "output": "Mix subtle footsteps and cloth rustle to feel intimate in quiet dialogue."}
+{"input": "can u make this \"no worries if not\" email asking for an intro less wishy washy", "mode": "concise", "output": "Remove wishy-washy \"no worries if not\" phrasing from this intro-request email."}
+{"input": "explain the prisoner dilemma and why rational people end up worse off", "mode": "concise", "output": "Explain the Prisoner's Dilemma and why rational self-interest yields suboptimal outcomes."}
+{"input": "need a realistic workflow for triaging customer bug reports from intercom into linear", "mode": "concise", "output": "Design a triage workflow routing Intercom bug reports into Linear."}
+{"input": "whats the easiest way to strip dollar signs and commas out of a price column before importing", "mode": "concise", "output": "Strip dollar signs and commas from a price column prior to import."}
+{"input": "why is the hover state on my sidebar links lagging like crazy", "mode": "concise", "output": "Diagnose sluggish hover transitions on sidebar links."}
+{"input": "add a file upload thing for user avatars that resizes them and puts em in s3 or whatever", "mode": "concise", "output": "Implement user-avatar uploads that resize images and store them in S3."}
+{"input": "why does the accordion chevron snap instead of rotating smoothly", "mode": "concise", "output": "Fix accordion chevrons snapping instead of rotating smoothly."}
+{"input": "can u fix my grammar in this email to a potential angel investor before i send", "mode": "concise", "output": "Proofread and polish this angel-investor outreach email."}
+{"input": "idk how to structure a monorepo with shared typescript types between api and web apps", "mode": "concise", "output": "Structure a monorepo sharing TypeScript types between API and web apps."}
+{"input": "my vlookup works on half the sheet and gives \"#NAME?\" on the rest what did i typo", "mode": "concise", "output": "Diagnose why VLOOKUP succeeds partially yet returns \"#NAME?\" elsewhere on the sheet."}
+{"input": "how do i wire up zustand so the cart state stays saved if someone refreshes the page", "mode": "concise", "output": "Persist Zustand cart state across page refreshes."}

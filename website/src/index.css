@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #05030a;
+    color: #ffffff;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-seq {
+  animation: slideInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-seq {
+    animation: none;
+  }
+}
+
+.geist-heading {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+
+.geist-h1 {
+  font-size: 44px;
+  line-height: 1.06;
+}
+
+@media (min-width: 768px) {
+  .geist-h1 {
+    font-size: 64px;
+  }
+}
+
+.geist-h2 {
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+@media (min-width: 768px) {
+  .geist-h2 {
+    font-size: 20px;
+  }
+}
+
+.outline-style,
+.outline-btn,
+.outline-card {
+  border: 1.5px solid rgba(255, 255, 255, 0.12);
+  background: rgba(8, 6, 16, 0.28);
+  box-shadow: none;
+}
+
+.outline-btn {
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.outline-btn:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.outline-btn:active {
+  transform: translateY(1px);
+}
