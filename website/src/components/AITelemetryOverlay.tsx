@@ -38,15 +38,12 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
     }
   }, [])
 
-  // Hide hotspots cleanly in Stage C (Examples) and Stage D (Benchmarks & Local Setup)
+  // Hide trackers cleanly in Stage C (Examples) and Stage D (Benchmarks & Local Setup)
   if (activeStage >= 2) {
     return null
   }
 
-  // Filter nodes that have an exact strand anchor in the current stage
   const stageNodes = AI_INSPECTION_NODES.filter((n) => n.anchors[activeStage] !== undefined)
-
-  // Only keep active id if it belongs to the current stage
   const stageIds = new Set(stageNodes.map((n) => n.id))
   const effectivePinnedId =
     pinned && pinned.stage === activeStage && stageIds.has(pinned.id) ? pinned.id : null
@@ -56,14 +53,12 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
     ? stageNodes.find((n) => n.id === activeId) ?? null
     : null
 
-  // Exact canvas S-unit projection so every dot sits directly ON the yellow 3D optical strands
   const S = Math.min(viewport.w, viewport.h) * (viewport.w < 768 ? 0.88 : 0.96)
   const projectPoint = (dxS: number, dyS: number) => ({
     x: viewport.w * 0.5 + dxS * S,
     y: viewport.h * 0.5 + dyS * S,
   })
 
-  // Compute clamped desktop callout card geometry
   const cardW = Math.min(316, Math.max(272, viewport.w * 0.24))
   const cardH = activeNode?.chips ? 196 : 148
   let anchorPx = { x: 0, y: 0 }
@@ -77,35 +72,34 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
       anchorPx = projectPoint(anchor.dxS, anchor.dyS)
       const dir = anchor.cardSide === 'left' ? -1 : 1
       elbowPx = {
-        x: anchorPx.x + dir * 34,
+        x: anchorPx.x + dir * 32,
         y: anchorPx.y - 22,
       }
       const rawX = dir === 1 ? elbowPx.x + 22 : elbowPx.x - cardW - 22
       const rawY = elbowPx.y - 34
 
       let clampedX = Math.max(32, Math.min(viewport.w - cardW - 32, rawX))
-      let clampedY = Math.max(100, Math.min(viewport.h - cardH - 86, rawY))
+      let clampedY = Math.max(96, Math.min(viewport.h - cardH - 86, rawY))
 
       // Stage-aware exclusion zones so cards never cover headlines or CTAs
       if (activeStage === 0) {
         if (clampedX < 520 && clampedY + cardH > viewport.h * 0.24 && clampedY < viewport.h * 0.72) {
           clampedY = Math.min(viewport.h - cardH - 86, viewport.h * 0.74)
         }
-        if (clampedX + cardW > viewport.w - 450 && clampedY < viewport.h * 0.56) {
-          clampedY = Math.min(viewport.h - cardH - 86, viewport.h * 0.6)
+        if (clampedX + cardW > viewport.w - 450 && clampedY < viewport.h * 0.64) {
+          clampedY = Math.min(viewport.h - cardH - 86, viewport.h * 0.66)
         }
       } else if (activeStage === 1) {
-        if (clampedX < 460 && clampedY + cardH > viewport.h * 0.5 - 175 && clampedY < viewport.h * 0.5 + 175) {
+        if (
+          clampedX < 460 &&
+          clampedY + cardH > viewport.h * 0.5 - 175 &&
+          clampedY < viewport.h * 0.5 + 175
+        ) {
           clampedY =
             anchorPx.y < viewport.h * 0.5
-              ? Math.max(100, viewport.h * 0.5 - 190 - cardH)
+              ? Math.max(96, viewport.h * 0.5 - 190 - cardH)
               : Math.min(viewport.h - cardH - 86, viewport.h * 0.5 + 185)
         }
-      } else if (activeStage === 3 && viewport.w >= 1340) {
-        clampedX =
-          dir === -1
-            ? Math.max(24, (viewport.w - 860) * 0.5 - cardW - 18)
-            : Math.min(viewport.w - cardW - 24, (viewport.w + 860) * 0.5 + 18)
       }
 
       cardPos = { x: clampedX, y: clampedY }
@@ -118,7 +112,7 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
 
   return (
     <div className="fixed inset-0 z-[35] pointer-events-none select-none">
-      {/* Sleek amber-glass optical markers directly on the golden 3D strands */}
+      {/* Holographic [ ] corner-bracket tracking reticles anchored on the Faceted Crystal */}
       {stageNodes.map((node) => {
         const anchor = node.anchors[activeStage]
         if (!anchor) return null
@@ -149,30 +143,27 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
               top: `${pt.y}px`,
             }}
             data-interactive-surface="true"
-            className={`group pressable absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center bg-transparent border-0 p-0 cursor-pointer pointer-events-auto ${
+            className={`group pressable absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-transparent border-0 p-0 cursor-pointer pointer-events-auto ${
               isActive ? 'scale-115' : 'hover:scale-115'
             }`}
           >
-            {/* Soft warm-amber atmospheric pulse */}
+            {/* Subtle cyan halo */}
             <span
               aria-hidden="true"
-              className="absolute w-7 h-7 rounded-full bg-[#F5A623]/28 shadow-[0_0_14px_2px_rgba(229,154,43,0.45)] hotspot-halo"
+              className="absolute w-7 h-7 rounded-sm bg-[#22D3EE]/16 shadow-[0_0_16px_2px_rgba(34,211,238,0.38)] reticle-halo"
             />
-            {/* Translucent amber-glass optical ring */}
+            {/* Minimal square tracking reticle matching the dust hologram aesthetic */}
             <span
               aria-hidden="true"
-              className={`relative flex items-center justify-center w-[18px] h-[18px] rounded-full border transition-all duration-200 ${
+              className={`relative flex items-center justify-center w-[18px] h-[18px] rounded-[3px] border transition-colors duration-150 ${
                 isActive
-                  ? 'border-[#8C4D06] bg-[#FFF8E6] shadow-[0_2px_10px_rgba(140,77,6,0.4)]'
-                  : 'border-[#B4690E]/75 bg-[#FFF8E6]/85 shadow-[0_2px_8px_rgba(140,77,6,0.28)] group-hover:border-[#8C4D06] group-hover:bg-[#FFF8E6]'
+                  ? 'border-[#E6FDFF] bg-[#22D3EE]/30 shadow-[0_0_12px_rgba(103,232,249,0.7)]'
+                  : 'border-[#67E8F9]/75 bg-[#071B24]/75 group-hover:border-[#E6FDFF] group-hover:bg-[#22D3EE]/25'
               }`}
             >
-              {/* Crisp glowing amber core */}
               <span
-                className={`block rounded-full transition-all duration-200 ${
-                  isActive
-                    ? 'w-2 h-2 bg-[#8C4D06]'
-                    : 'w-1.5 h-1.5 bg-[#C97A14] group-hover:w-2 group-hover:h-2'
+                className={`block w-1.5 h-1.5 rounded-[1px] ${
+                  isActive ? 'bg-[#E6FDFF]' : 'bg-[#22D3EE] group-hover:bg-[#E6FDFF]'
                 }`}
               />
             </span>
@@ -180,27 +171,25 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
         )
       })}
 
-      {/* Desktop SVG hairline leader line + redesigned warm-white info card */}
+      {/* Desktop SVG hairline leader line + origin-aware dark-cyan telemetry card */}
       {activeNode && viewport.w >= 768 && (
         <>
-          <svg
-            aria-hidden="true"
-            className="fixed inset-0 w-full h-full pointer-events-none"
-          >
+          <svg aria-hidden="true" className="fixed inset-0 w-full h-full pointer-events-none">
             <polyline
               points={`${anchorPx.x},${anchorPx.y} ${elbowPx.x},${elbowPx.y} ${connectPx.x},${connectPx.y}`}
               fill="none"
-              stroke="rgba(140, 77, 6, 0.7)"
-              strokeWidth="1.5"
+              stroke="rgba(103, 232, 249, 0.58)"
+              strokeWidth="1.25"
               strokeLinecap="round"
             />
-            <circle
-              cx={connectPx.x}
-              cy={connectPx.y}
-              r="3.5"
-              fill="#F5A623"
-              stroke="#2A1A08"
-              strokeWidth="1.5"
+            <rect
+              x={connectPx.x - 3}
+              y={connectPx.y - 3}
+              width="6"
+              height="6"
+              fill="#22D3EE"
+              stroke="#ECFEFF"
+              strokeWidth="1"
             />
           </svg>
 
@@ -217,10 +206,10 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
                   : 'left center',
             }}
             data-interactive-surface="true"
-            className="fixed telemetry-popover iris-glass rounded-2xl px-5 py-4 text-left pointer-events-auto"
+            className="fixed telemetry-popover holo-glass rounded-2xl px-5 py-4 text-left pointer-events-auto"
           >
             <div className="flex items-center justify-between gap-2 mb-2">
-              <span className="inline-flex items-center rounded-full bg-[#FFF3D6] border border-[#E59A2B]/60 px-2.5 py-0.5 font-mono-hud text-[11px] font-semibold tracking-[0.05em] text-[#8C4D06]">
+              <span className="inline-flex items-center rounded-full bg-[#22D3EE]/16 border border-[#22D3EE]/45 px-2.5 py-0.5 font-mono-hud text-[11px] font-semibold tracking-[0.05em] text-[#67E8F9]">
                 {activeNode.metric}
               </span>
               {effectivePinnedId === activeNode.id && (
@@ -231,17 +220,17 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
                     setHoveredId(null)
                   }}
                   aria-label="Close details"
-                  className="p-1 rounded-full text-[#534940] hover:text-[#221D19] hover:bg-[#241B14]/8 bg-transparent border-0 cursor-pointer"
+                  className="p-1 rounded-full text-[#9AC8D6] hover:text-[#ECFEFF] hover:bg-[#22D3EE]/15 bg-transparent border-0 cursor-pointer"
                 >
                   <X className="w-3.5 h-3.5" />
                 </button>
               )}
             </div>
 
-            <div className="font-display text-[16.5px] font-bold tracking-[-0.015em] text-[#221D19] leading-snug mb-1.5">
+            <div className="font-display text-[16.5px] font-bold tracking-[-0.015em] text-[#ECFEFF] leading-snug mb-1.5">
               {activeNode.title}
             </div>
-            <p className="text-[13.5px] leading-[1.55] text-[#3B332C] m-0">
+            <p className="text-[13.5px] leading-[1.55] text-[#9AC8D6] m-0">
               {activeNode.explanation}
             </p>
 
@@ -250,7 +239,7 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
                 {activeNode.chips.map((chip) => (
                   <span
                     key={chip}
-                    className="text-[11px] font-semibold bg-[#F3EFE6] text-[#352E24] border border-[#8C4D06]/20 rounded-md px-2 py-0.5"
+                    className="text-[11px] font-semibold bg-[#04131A]/90 text-[#A5F3FC] border border-[#22D3EE]/28 rounded-md px-2 py-0.5"
                   >
                     {chip}
                   </span>
@@ -261,14 +250,14 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
         </>
       )}
 
-      {/* Mobile bottom sheet when a hotspot is tapped */}
+      {/* Mobile bottom sheet when a reticle is tapped */}
       {activeNode && viewport.w < 768 && (
         <div
-          className="fixed bottom-4 left-4 right-4 iris-glass rounded-2xl p-4 pointer-events-auto"
+          className="fixed bottom-4 left-4 right-4 holo-glass rounded-2xl p-4 pointer-events-auto"
           data-interactive-surface="true"
         >
           <div className="flex items-center justify-between gap-2 mb-1.5">
-            <span className="inline-flex items-center rounded-full bg-[#FFF3D6] border border-[#E59A2B]/60 px-2.5 py-0.5 font-mono-hud text-[10.5px] font-semibold text-[#8C4D06]">
+            <span className="inline-flex items-center rounded-full bg-[#22D3EE]/16 border border-[#22D3EE]/45 px-2.5 py-0.5 font-mono-hud text-[10.5px] font-semibold text-[#67E8F9]">
               {activeNode.metric}
             </span>
             <button
@@ -278,15 +267,15 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
                 setHoveredId(null)
               }}
               aria-label="Close details"
-              className="p-1 rounded-full text-[#534940] bg-transparent border-0 cursor-pointer"
+              className="p-1 rounded-full text-[#9AC8D6] bg-transparent border-0 cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
           </div>
-          <div className="font-display text-[15.5px] font-bold text-[#221D19] mb-1">
+          <div className="font-display text-[15.5px] font-bold text-[#ECFEFF] mb-1">
             {activeNode.title}
           </div>
-          <p className="text-[13px] leading-snug text-[#3B332C] m-0">{activeNode.explanation}</p>
+          <p className="text-[13px] leading-snug text-[#9AC8D6] m-0">{activeNode.explanation}</p>
         </div>
       )}
     </div>

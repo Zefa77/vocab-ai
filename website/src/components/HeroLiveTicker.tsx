@@ -32,19 +32,13 @@ const TICKER_PAIRS: readonly TickerPair[] = [
   },
 ] as const
 
-function highlightToken(text: string, token: string, dark: boolean) {
+function highlightToken(text: string, token: string) {
   const parts = text.split(token)
   if (parts.length === 1) return text
   return (
     <>
       {parts[0]}
-      <span
-        className={
-          dark
-            ? 'font-mono-hud text-[0.9em] font-semibold px-1.5 py-0.5 rounded bg-[#E59A2B]/25 text-[#FFE6A3] border border-[#E59A2B]/60'
-            : 'font-mono-hud text-[0.9em] font-semibold px-1.5 py-0.5 rounded bg-[#FFF3D6] text-[#8C4D06] border border-[#E59A2B]/60'
-        }
-      >
+      <span className="font-mono-hud text-[0.9em] font-semibold px-1.5 py-0.5 rounded bg-[#22D3EE]/20 text-[#A5F3FC] border border-[#22D3EE]/55">
         {token}
       </span>
       {parts.slice(1).join(token)}
@@ -97,34 +91,36 @@ export function HeroLiveTicker({ onTryLive }: HeroLiveTickerProps) {
 
   return (
     <div
-      className="mt-5 rounded-xl bg-[#F3F0EA]/95 border border-[#241B14]/12 p-3.5 text-left"
+      className="mt-5 rounded-xl holo-recessed p-3.5 text-left"
       data-interactive-surface="true"
     >
       <div className="flex items-center justify-between gap-2 mb-2">
         <div className="flex items-center gap-1.5">
           <span
             className={`h-2 w-2 rounded-full transition-colors duration-200 ${
-              phase === 'sharpened' ? 'bg-[#E59A2B]' : 'bg-[#8C4D06]/45'
+              phase === 'sharpened'
+                ? 'bg-[#22D3EE] shadow-[0_0_8px_#22D3EE]'
+                : 'bg-[#22D3EE]/40'
             }`}
           />
-          <span className="font-mono-hud text-[10px] font-semibold tracking-[0.1em] uppercase text-[#8C4D06]">
+          <span className="font-mono-hud text-[10px] font-semibold tracking-[0.1em] uppercase text-[#67E8F9]">
             {phase === 'sharpened' ? `Sharpened · ${current.mode}` : 'Live Local Draft'}
           </span>
         </div>
         <button
           type="button"
           onClick={onTryLive}
-          className="pressable font-mono-hud text-[10px] font-semibold text-[#534940] hover:text-[#8C4D06] bg-transparent border-0 p-0 cursor-pointer"
+          className="pressable font-mono-hud text-[10px] font-semibold text-[#9AC8D6] hover:text-[#67E8F9] bg-transparent border-0 p-0 cursor-pointer"
         >
           {phase === 'sharpened' ? `${current.ms}ms · Try live →` : 'Try live →'}
         </button>
       </div>
 
       {/* Raw typing line */}
-      <div className="text-[12.5px] leading-[1.45] text-[#534940] min-h-[36px] mb-2">
+      <div className="text-[12.5px] leading-[1.45] text-[#9AC8D6] min-h-[36px] mb-2">
         <span>{typedSlice}</span>
         {phase === 'typing' && (
-          <span className="inline-block w-[2px] h-[13px] align-middle ml-0.5 bg-[#8C4D06] live-caret" />
+          <span className="inline-block w-[2px] h-[13px] align-middle ml-0.5 bg-[#22D3EE] live-caret" />
         )}
       </div>
 
@@ -132,12 +128,12 @@ export function HeroLiveTicker({ onTryLive }: HeroLiveTickerProps) {
       <div
         className={`rounded-lg px-3 py-2.5 text-[12.5px] leading-[1.45] transition-opacity duration-200 ${
           phase === 'sharpened'
-            ? 'iris-espresso text-[#FAF6F0] opacity-100'
-            : 'bg-[#241B14]/8 text-[#7A6F65] opacity-75'
+            ? 'holo-output text-[#ECFEFF] opacity-100'
+            : 'bg-[#22D3EE]/8 text-[#5F8E9E] opacity-75'
         }`}
       >
         {phase === 'sharpened' ? (
-          highlightToken(current.sharp, current.token, true)
+          highlightToken(current.sharp, current.token)
         ) : (
           <span className="font-mono-hud text-[11px]">Locking protected tokens…</span>
         )}

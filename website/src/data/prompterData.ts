@@ -10,7 +10,7 @@ export interface StageMeta {
 
 export const STAGES: readonly StageMeta[] = [
   { index: 0, letter: '( A )', counter: '[ 001.004 ]', navLabel: 'Overview', id: 'overview' },
-  { index: 1, letter: '( B )', counter: '[ 002.004 ]', navLabel: 'Iris Core', id: 'core' },
+  { index: 1, letter: '( B )', counter: '[ 002.004 ]', navLabel: 'Crystal Core', id: 'core' },
   { index: 2, letter: '( C )', counter: '[ 003.004 ]', navLabel: 'Examples', id: 'examples' },
   { index: 3, letter: '( D )', counter: '[ 004.004 ]', navLabel: 'Local Setup', id: 'setup' },
 ] as const
@@ -190,8 +190,8 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
       'Switch rewriting styles on the fly without reloading weights—one compact local file adapts to every task.',
     chips: ['Normal', 'Technical', 'Concise', 'Diagnostic', 'Formal', 'Spec', 'Polish', 'Advanced'],
     anchors: {
-      0: { dxS: 0.075, dyS: -0.145, cardSide: 'right' },
-      1: { dxS: 0.0, dyS: -0.271, cardSide: 'right' },
+      0: { dxS: 0.0, dyS: -0.29, cardSide: 'right' },
+      1: { dxS: 0.0, dyS: -0.32, cardSide: 'right' },
     },
   },
   {
@@ -201,8 +201,8 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
     explanation:
       'Shields inline code, file paths, URLs, and quoted error strings before inference—raising preservation from 44.4% to 100.0%.',
     anchors: {
-      0: { dxS: 0.032, dyS: -0.255, cardSide: 'left' },
-      1: { dxS: -0.142, dyS: -0.245, cardSide: 'left' },
+      0: { dxS: -0.22, dyS: -0.02, cardSide: 'left' },
+      1: { dxS: -0.14, dyS: -0.27, cardSide: 'left' },
     },
   },
   {
@@ -212,8 +212,8 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
     explanation:
       'Fine-tuned across 12 attention, MLP, and gated projection layers on 2,250 curated prompt-upgrade pairs plus 250 validation checks.',
     anchors: {
-      0: { dxS: 0.135, dyS: 0.01, cardSide: 'left' },
-      1: { dxS: 0.214, dyS: -0.167, cardSide: 'right' },
+      0: { dxS: 0.16, dyS: -0.02, cardSide: 'right' },
+      1: { dxS: 0.27, dyS: -0.12, cardSide: 'right' },
     },
   },
   {
@@ -223,8 +223,8 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
     explanation:
       'Two epochs of specialist training cut validation perplexity by 55.1% and dropped validation loss from 3.1016 to 2.3010.',
     anchors: {
-      0: { dxS: 0.205, dyS: 0.145, cardSide: 'right' },
-      3: { dxS: 0.215, dyS: -0.185, cardSide: 'right' },
+      0: { dxS: 0.0, dyS: 0.28, cardSide: 'right' },
+      1: { dxS: 0.24, dyS: 0.16, cardSide: 'right' },
     },
   },
   {
@@ -234,19 +234,7 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
     explanation:
       'Quantized into a single 509.9 MB file engineered to run completely offline on standard 8 GB RAM CPU-only laptops.',
     anchors: {
-      0: { dxS: 0.175, dyS: 0.245, cardSide: 'left' },
-      1: { dxS: 0.265, dyS: 0.056, cardSide: 'right' },
-      3: { dxS: -0.215, dyS: 0.195, cardSide: 'left' },
-    },
-  },
-  {
-    id: 'signal-density',
-    title: 'Zero-Filler Signal Density',
-    metric: '-44.3% WORDS',
-    explanation:
-      'Strips bloated preambles and conversational refusals down to crisp, directional prompts with 100% filler-free output.',
-    anchors: {
-      1: { dxS: -0.136, dyS: 0.235, cardSide: 'left' },
+      1: { dxS: -0.18, dyS: 0.24, cardSide: 'left' },
     },
   },
   {
@@ -256,8 +244,7 @@ export const AI_INSPECTION_NODES: readonly InspectionNode[] = [
     explanation:
       'Low-temperature decoding with a 1.15 repeat penalty and ChatML stop tokens keeps every rewrite sharp and repeatable.',
     anchors: {
-      1: { dxS: 0.136, dyS: 0.235, cardSide: 'right' },
-      3: { dxS: 0.215, dyS: 0.195, cardSide: 'right' },
+      1: { dxS: 0.0, dyS: 0.31, cardSide: 'right' },
     },
   },
 ] as const
