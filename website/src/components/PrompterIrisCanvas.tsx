@@ -184,12 +184,66 @@ function createUnderGlowSprite(): HTMLCanvasElement {
   if (ctx) {
     const g = ctx.createRadialGradient(64, 64, 0, 64, 64, 64)
     g.addColorStop(0.0, 'rgba(232, 168, 72, 1)')
-    g.addColorStop(0.5, 'rgba(232, 168, 72, 0.28)')
+    g.addColorStop(0.45, 'rgba(224, 152, 58, 0.34)')
     g.addColorStop(1.0, 'rgba(232, 168, 72, 0)')
     ctx.fillStyle = g
     ctx.fillRect(0, 0, 128, 128)
   }
   return c
+}
+
+function createWarmMistSprite(): HTMLCanvasElement {
+  const c = document.createElement('canvas')
+  c.width = 128
+  c.height = 128
+  const ctx = c.getContext('2d')
+  if (ctx) {
+    const g = ctx.createRadialGradient(64, 64, 0, 64, 64, 64)
+    g.addColorStop(0.0, 'rgba(255, 244, 222, 0.92)')
+    g.addColorStop(0.45, 'rgba(240, 212, 168, 0.38)')
+    g.addColorStop(1.0, 'rgba(240, 212, 168, 0)')
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, 128, 128)
+  }
+  return c
+}
+
+function createBronzeWashSprite(): HTMLCanvasElement {
+  const c = document.createElement('canvas')
+  c.width = 128
+  c.height = 128
+  const ctx = c.getContext('2d')
+  if (ctx) {
+    const g = ctx.createRadialGradient(64, 64, 0, 64, 64, 64)
+    g.addColorStop(0.0, 'rgba(176, 122, 66, 0.55)')
+    g.addColorStop(0.5, 'rgba(164, 134, 104, 0.2)')
+    g.addColorStop(1.0, 'rgba(164, 134, 104, 0)')
+    ctx.fillStyle = g
+    ctx.fillRect(0, 0, 128, 128)
+  }
+  return c
+}
+
+function createGrainPattern(ctx: CanvasRenderingContext2D): CanvasPattern | null {
+  const size = 160
+  const tile = document.createElement('canvas')
+  tile.width = size
+  tile.height = size
+  const tctx = tile.getContext('2d')
+  if (!tctx) return null
+
+  const img = tctx.createImageData(size, size)
+  const data = img.data
+  const rand = mulberry32(0x74657874)
+  for (let i = 0; i < data.length; i += 4) {
+    const v = rand() > 0.5 ? 255 : 24
+    data[i] = v
+    data[i + 1] = v === 255 ? 250 : 18
+    data[i + 2] = v === 255 ? 242 : 12
+    data[i + 3] = Math.floor(rand() * 14) // subtle tactile paper-stone grain
+  }
+  tctx.putImageData(img, 0, 0)
+  return ctx.createPattern(tile, 'repeat')
 }
 
 function setStateA(s: StrandSeed, time: number, S: number, p0: Vec3, p1: Vec3, p2: Vec3, p3: Vec3) {
@@ -333,6 +387,9 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
     const tipGlowSprite = createTipGlowSprite()
     const dustSprite = createDustSprite()
     const underGlowSprite = createUnderGlowSprite()
+    const warmMistSprite = createWarmMistSprite()
+    const bronzeWashSprite = createBronzeWashSprite()
+    const grainPattern = createGrainPattern(ctx)
 
     const shadowCanvas = document.createElement('canvas')
     const sctx = shadowCanvas.getContext('2d')
@@ -398,11 +455,13 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       shadowCanvas.width = Math.max(1, Math.ceil(vw * 0.125))
       shadowCanvas.height = Math.max(1, Math.ceil(vh * 0.125))
 
-      const maxR = Math.hypot(vw, vh) * 0.6
-      backdropGrad = ctx.createRadialGradient(vw * 0.5, vh * 0.48, 0, vw * 0.5, vh * 0.5, maxR)
-      backdropGrad.addColorStop(0, '#E3E4E2')
-      backdropGrad.addColorStop(0.65, '#DDDFDD')
-      backdropGrad.addColorStop(1, '#D0D2D0')
+      const maxR = Math.hypot(vw, vh) * 0.65
+      backdropGrad = ctx.createLinearGradient(0, 0, vw, vh)
+      backdropGrad.addColorStop(0, '#E4E2DC')
+      backdropGrad.addColorStop(0.42, '#D9D8D3')
+      backdropGrad.addColorStop(0.76, '#D4CFC6')
+      backdropGrad.addColorStop(1, '#C7C1B7')
+      void maxR
     }
 
     rebuildSize()
@@ -463,17 +522,69 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       const cosX = Math.cos(rotX)
       const sinX = Math.sin(rotX)
 
-      // 1. Matte warm-stone studio backdrop
+      // 1. Rich warm-stone base gradient + flowing multi-orb atmospheric gradient field
       if (backdropGrad) {
         ctx.fillStyle = backdropGrad
         ctx.fillRect(0, 0, vw, vh)
       }
 
-      // Pre-rendered amber underglow sprite (zero per-frame radialGradient alloc)
-      const glowAlpha = 0.22 + 0.12 * Math.sin(t * Math.PI)
+      // Slowly flowing atmospheric gradient blobs across all 4 stages (zero per-frame gradient alloc)
+      const flowA = elapsed * 0.22 + t * 2.4
+      const flowB = elapsed * 0.17 - t * 1.9
+      const rBig = Math.max(vw, vh) * 0.56
+
+      const orb1X = vw * (0.24 + 0.14 * Math.sin(flowA))
+      const orb1Y = vh * (0.26 + 0.12 * Math.cos(flowA * 0.85))
+      ctx.globalAlpha = 0.52
+      ctx.drawImage(warmMistSprite, orb1X - rBig, orb1Y - rBig, rBig * 2, rBig * 2)
+
+      const orb2X = vw * (0.76 + 0.12 * Math.cos(flowB))
+      const orb2Y = vh * (0.68 + 0.14 * Math.sin(flowB * 0.9))
+      ctx.globalAlpha = 0.34
+      ctx.drawImage(underGlowSprite, orb2X - rBig * 0.85, orb2Y - rBig * 0.85, rBig * 1.7, rBig * 1.7)
+
+      const orb3X = vw * (0.78 + 0.1 * Math.sin(flowB * 0.7 + 1.2))
+      const orb3Y = vh * (0.22 + 0.11 * Math.cos(flowA * 0.7))
+      ctx.globalAlpha = 0.32
+      ctx.drawImage(bronzeWashSprite, orb3X - rBig * 0.78, orb3Y - rBig * 0.78, rBig * 1.56, rBig * 1.56)
+
+      const orb4X = vw * (0.22 + 0.11 * Math.cos(flowA * 0.6 + 2.1))
+      const orb4Y = vh * (0.78 + 0.09 * Math.sin(flowB * 0.8))
+      ctx.globalAlpha = 0.28
+      ctx.drawImage(underGlowSprite, orb4X - rBig * 0.72, orb4Y - rBig * 0.72, rBig * 1.44, rBig * 1.44)
+
+      // Subtle flowing architectural topographic curves in the background (adds depth on every stage)
+      ctx.globalAlpha = 0.11
+      ctx.strokeStyle = '#6E5032'
+      ctx.lineWidth = 1
+      ctx.beginPath()
+      for (let wIdx = 0; wIdx < 4; wIdx++) {
+        const yBase = vh * (0.2 + wIdx * 0.21)
+        const phase = elapsed * (0.24 + wIdx * 0.04) + wIdx * 1.4 + t * 2.2
+        ctx.moveTo(-40, yBase + Math.sin(phase) * 24)
+        ctx.bezierCurveTo(
+          vw * 0.32,
+          yBase + Math.cos(phase * 0.9) * 44,
+          vw * 0.68,
+          yBase - Math.sin(phase * 0.85) * 44,
+          vw + 40,
+          yBase + Math.cos(phase) * 26,
+        )
+      }
+      ctx.stroke()
+
+      // Tactile fine architectural grain texture across the whole background
+      if (grainPattern) {
+        ctx.globalAlpha = 0.9
+        ctx.fillStyle = grainPattern
+        ctx.fillRect(0, 0, vw, vh)
+      }
+
+      // Soft central amber underglow beneath the 3D optical sculpture
+      const glowAlpha = 0.24 + 0.1 * Math.sin(t * Math.PI)
       const glowR = S * 0.62
       ctx.globalAlpha = glowAlpha
-      ctx.drawImage(underGlowSprite, cx - glowR, cy + S * 0.36 - glowR, glowR * 2, glowR * 2)
+      ctx.drawImage(underGlowSprite, cx - glowR, cy + S * 0.34 - glowR, glowR * 2, glowR * 2)
       ctx.globalAlpha = 1
 
       // 2. Evaluate all strands in 3D & project to 2D

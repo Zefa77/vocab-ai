@@ -88,11 +88,11 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
 
       // Stage-aware exclusion zones so cards never cover headlines or CTAs
       if (activeStage === 0) {
-        if (clampedX < 520 && clampedY + cardH > viewport.h - 330) {
-          clampedY = Math.max(100, viewport.h - 345 - cardH)
+        if (clampedX < 520 && clampedY + cardH > viewport.h * 0.24 && clampedY < viewport.h * 0.72) {
+          clampedY = Math.min(viewport.h - cardH - 86, viewport.h * 0.74)
         }
-        if (clampedX + cardW > viewport.w - 430 && clampedY + cardH > viewport.h - 290) {
-          clampedY = Math.max(100, viewport.h - 305 - cardH)
+        if (clampedX + cardW > viewport.w - 450 && clampedY < viewport.h * 0.56) {
+          clampedY = Math.min(viewport.h - cardH - 86, viewport.h * 0.6)
         }
       } else if (activeStage === 1) {
         if (clampedX < 460 && clampedY + cardH > viewport.h * 0.5 - 175 && clampedY < viewport.h * 0.5 + 175) {
@@ -118,7 +118,7 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
 
   return (
     <div className="fixed inset-0 z-[35] pointer-events-none select-none">
-      {/* Large, unmistakable glowing amber-gold hotspots directly ON the yellow 3D strands */}
+      {/* Sleek amber-glass optical markers directly on the golden 3D strands */}
       {stageNodes.map((node) => {
         const anchor = node.anchors[activeStage]
         if (!anchor) return null
@@ -150,27 +150,30 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
             }}
             data-interactive-surface="true"
             className={`group absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center bg-transparent border-0 p-0 cursor-pointer pointer-events-auto transition-transform duration-200 ${
-              isActive ? 'scale-125' : 'hover:scale-120'
+              isActive ? 'scale-115' : 'hover:scale-115'
             }`}
           >
-            {/* Warm glowing amber halo */}
+            {/* Soft warm-amber atmospheric pulse */}
             <span
               aria-hidden="true"
-              className="absolute w-8 h-8 rounded-full bg-[#F5A623]/32 shadow-[0_0_16px_4px_rgba(245,166,35,0.62)] hotspot-halo"
+              className="absolute w-7 h-7 rounded-full bg-[#F5A623]/28 shadow-[0_0_14px_2px_rgba(229,154,43,0.45)] hotspot-halo"
             />
-            {/* Crisp dark espresso contrast ring so the orb pops on bright yellow strands */}
+            {/* Translucent amber-glass optical ring */}
             <span
               aria-hidden="true"
-              className="relative flex items-center justify-center w-[20px] h-[20px] rounded-full border-2 border-[#2A1A08] bg-[#FFF3D6] shadow-[0_2px_8px_rgba(26,18,10,0.5)]"
+              className={`relative flex items-center justify-center w-[18px] h-[18px] rounded-full border transition-all duration-200 ${
+                isActive
+                  ? 'border-[#8C4D06] bg-[#FFF8E6] shadow-[0_2px_10px_rgba(140,77,6,0.4)]'
+                  : 'border-[#B4690E]/75 bg-[#FFF8E6]/85 shadow-[0_2px_8px_rgba(140,77,6,0.28)] group-hover:border-[#8C4D06] group-hover:bg-[#FFF8E6]'
+              }`}
             >
-              {/* Luminous ivory-gold center orb */}
+              {/* Crisp glowing amber core */}
               <span
-                className="block w-2.5 h-2.5 rounded-full"
-                style={{
-                  background: isActive
-                    ? '#FFFFFF'
-                    : 'radial-gradient(circle at 35% 35%, #FFFDF5 0%, #FFE07D 55%, #E59A2B 100%)',
-                }}
+                className={`block rounded-full transition-all duration-200 ${
+                  isActive
+                    ? 'w-2 h-2 bg-[#8C4D06]'
+                    : 'w-1.5 h-1.5 bg-[#C97A14] group-hover:w-2 group-hover:h-2'
+                }`}
               />
             </span>
           </button>

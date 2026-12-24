@@ -9,7 +9,7 @@ interface PersistentHudProps {
 export function PersistentHud({ activeStage, onSelectStage }: PersistentHudProps) {
   return (
     <div className="fixed inset-0 z-40 pointer-events-none select-none">
-      {/* Top-Left: Sleek Modern Prompter v1 Wordmark */}
+      {/* Top-Left: Clean Minimal Typographic Wordmark */}
       <div
         className="absolute flex items-center pointer-events-auto"
         style={{ top: 'var(--hud-pad-y)', left: 'var(--hud-pad-x)' }}
@@ -18,17 +18,13 @@ export function PersistentHud({ activeStage, onSelectStage }: PersistentHudProps
         <button
           type="button"
           onClick={() => onSelectStage(0)}
-          className="group inline-flex items-center gap-2.5 bg-transparent border-0 p-0 cursor-pointer"
+          className="group inline-flex items-baseline gap-1.5 bg-transparent border-0 p-0 cursor-pointer"
           aria-label="Prompter v1 — Back to Overview"
         >
-          <span
-            aria-hidden="true"
-            className="h-3 w-3 rounded-full bg-gradient-to-br from-[#F5B041] to-[#8C4D06] shadow-[0_0_0_3px_rgba(229,154,43,0.24)] transition-transform duration-200 group-hover:scale-110"
-          />
-          <span className="font-display text-[21px] sm:text-[23px] font-bold tracking-[-0.03em] text-[#221D19] leading-none">
+          <span className="font-display text-[20px] sm:text-[22px] font-bold tracking-[-0.035em] text-[#221D19] group-hover:text-[#8C4D06] transition-colors leading-none">
             Prompter
           </span>
-          <span className="inline-flex items-center rounded-full bg-[#FFF3D6] border border-[#E59A2B]/55 px-2.5 py-0.5 text-[11.5px] font-bold tracking-[0.02em] text-[#8C4D06] leading-none shadow-[0_2px_8px_-3px_rgba(180,105,14,0.35)]">
+          <span className="font-mono-hud text-[11px] font-semibold tracking-[0.04em] text-[#8C4D06] leading-none">
             v1
           </span>
         </button>
@@ -39,7 +35,7 @@ export function PersistentHud({ activeStage, onSelectStage }: PersistentHudProps
         aria-label="Primary section navigation"
         className="
           absolute left-1/2 -translate-x-1/2 pointer-events-auto
-          top-[calc(var(--hud-pad-y)+44px)] md:top-[calc(var(--hud-pad-y)-4px)]
+          top-[calc(var(--hud-pad-y)+42px)] md:top-[calc(var(--hud-pad-y)-6px)]
           flex items-center gap-0.5 sm:gap-1 p-1.5 rounded-full
           bg-[#FAF9F6]/94 border border-[#241B14]/14
           shadow-[0_12px_30px_-12px_rgba(36,27,20,0.2),inset_0_1px_0_rgba(255,255,255,0.9)]

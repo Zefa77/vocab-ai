@@ -243,23 +243,29 @@ export function App() {
           }`}
         >
           <div className="relative w-full h-full px-5 sm:px-11 pt-28 pb-12 flex flex-col justify-between md:block">
-            {/* Bottom-Left Flowing Gradient Headline */}
-            <div className="mt-auto md:mt-0 md:absolute md:left-11 md:bottom-12 max-w-xl">
-              <h1 className="iris-display prompter-gradient-text text-[clamp(2.5rem,5.4vw,4.65rem)] m-0">
+            {/* Mid-Left Flowing Gradient Headline (moved up to anchor the open left space) */}
+            <div className="mt-4 md:mt-0 md:absolute md:left-11 md:top-[30%] max-w-xl">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#FAF9F6]/85 border border-[#E59A2B]/45 px-3.5 py-1 mb-4 shadow-[0_4px_14px_-6px_rgba(180,105,14,0.22)]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#E59A2B]" />
+                <span className="font-mono-hud text-[11px] font-semibold tracking-[0.1em] uppercase text-[#8C4D06]">
+                  100% Local Prompt Sharpener
+                </span>
+              </div>
+              <h1 className="iris-display prompter-gradient-text text-[clamp(2.6rem,5.4vw,4.75rem)] m-0">
                 <span className="block">Sharpen Every</span>
                 <span className="block">Prompt with</span>
                 <span className="block">Local Precision.</span>
               </h1>
             </div>
 
-            {/* Bottom-Right Popping Value-Prop Card + Flowing Gradient CTAs */}
+            {/* Upper-Right Value-Prop Card + Flowing Gradient CTAs (uses the open upper-right space) */}
             <div
-              className={`mt-5 md:mt-0 md:absolute md:right-11 md:bottom-12 max-w-[390px] iris-glass rounded-2xl p-5 text-left ${
+              className={`mt-5 md:mt-0 md:absolute md:right-11 md:top-[24%] max-w-[390px] iris-glass rounded-2xl p-5 sm:p-6 text-left ${
                 activeStage === 0 ? 'pointer-events-auto' : 'pointer-events-none'
               }`}
               data-interactive-surface="true"
             >
-              <p className="text-[16px] sm:text-[17.5px] font-medium leading-[1.52] text-[#221D19] mb-5 m-0">
+              <p className="text-[16px] sm:text-[17.5px] font-medium leading-[1.54] text-[#221D19] mb-5 m-0">
                 <strong className="font-bold text-[#241B14] underline decoration-[#E59A2B] decoration-2 underline-offset-4">
                   Prompter v1
                 </strong>{' '}
@@ -429,10 +435,10 @@ export function App() {
               })}
             </div>
 
-            {/* Before / After Diff Grid */}
+            {/* Before / After Diff Grid — fixed height on desktop so switching tabs never resizes the card */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {/* Raw Draft */}
-              <div className="rounded-xl bg-[#F3F0EA] border border-[#241B14]/12 p-4 sm:p-5 flex flex-col justify-between">
+              <div className="rounded-xl bg-[#F3F0EA] border border-[#241B14]/12 p-4 sm:p-5 flex flex-col justify-between min-h-[240px] md:h-[310px] overflow-y-auto">
                 <div>
                   <div className="font-mono-hud text-[10.5px] font-semibold tracking-[0.12em] uppercase text-[#7A6F65] mb-2.5">
                     Raw Draft
@@ -451,7 +457,7 @@ export function App() {
                     <div className="font-mono-hud text-[10.5px] font-semibold tracking-[0.1em] uppercase text-[#B4690E] mb-1">
                       Untuned Base (Before Training)
                     </div>
-                    <p className="text-[13px] leading-[1.5] text-[#534940] m-0 line-clamp-3">
+                    <p className="text-[13px] leading-[1.5] text-[#534940] m-0 line-clamp-4">
                       {selectedExample.beforeBase}
                     </p>
                   </div>
@@ -459,7 +465,7 @@ export function App() {
               </div>
 
               {/* Prompter v1 Upgraded Output (Warm Espresso-Bronze) */}
-              <div className="rounded-xl iris-espresso text-[#FAF6F0] p-4 sm:p-5 flex flex-col justify-between">
+              <div className="rounded-xl iris-espresso text-[#FAF6F0] p-4 sm:p-5 flex flex-col justify-between min-h-[240px] md:h-[310px] overflow-y-auto">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2.5">
                     <span className="font-mono-hud text-[10.5px] font-semibold tracking-[0.12em] uppercase text-[#F4B854]">
