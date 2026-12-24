@@ -149,7 +149,7 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
               top: `${pt.y}px`,
             }}
             data-interactive-surface="true"
-            className={`group absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center bg-transparent border-0 p-0 cursor-pointer pointer-events-auto transition-transform duration-200 ${
+            className={`group pressable absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center bg-transparent border-0 p-0 cursor-pointer pointer-events-auto ${
               isActive ? 'scale-115' : 'hover:scale-115'
             }`}
           >
@@ -205,14 +205,19 @@ export function AITelemetryOverlay({ activeStage }: AITelemetryOverlayProps) {
           </svg>
 
           <div
+            key={activeNode.id}
             role="status"
             style={{
               left: `${cardPos.x}px`,
               top: `${cardPos.y}px`,
               width: `${cardW}px`,
+              transformOrigin:
+                activeNode.anchors[activeStage]?.cardSide === 'left'
+                  ? 'right center'
+                  : 'left center',
             }}
             data-interactive-surface="true"
-            className="fixed iris-glass rounded-2xl px-5 py-4 text-left pointer-events-auto"
+            className="fixed telemetry-popover iris-glass rounded-2xl px-5 py-4 text-left pointer-events-auto"
           >
             <div className="flex items-center justify-between gap-2 mb-2">
               <span className="inline-flex items-center rounded-full bg-[#FFF3D6] border border-[#E59A2B]/60 px-2.5 py-0.5 font-mono-hud text-[11px] font-semibold tracking-[0.05em] text-[#8C4D06]">

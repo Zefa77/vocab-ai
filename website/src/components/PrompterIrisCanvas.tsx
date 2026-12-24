@@ -442,6 +442,7 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       screenX: vw * 0.5,
       screenY: vh * 0.5,
       active: false,
+      pulse: 0, // 0..1 traveling luminous energy wave triggered on click/interaction
     }
 
     const rebuildSize = () => {
@@ -482,8 +483,15 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       ptr.active = false
     }
 
+    const onPointerDown = () => {
+      if (!reducedMotion) {
+        ptr.pulse = 1.0
+      }
+    }
+
     window.addEventListener('pointermove', onPointerMove, { passive: true })
     window.addEventListener('pointerleave', onPointerLeave)
+    window.addEventListener('pointerdown', onPointerDown, { passive: true })
 
     const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
     let reducedMotion = reducedMotionQuery.matches
@@ -514,6 +522,11 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       const ptrK = reducedMotion ? 0 : 1 - Math.exp(-8 * dt)
       ptr.smoothX += (ptr.targetX - ptr.smoothX) * ptrK
       ptr.smoothY += (ptr.targetY - ptr.smoothY) * ptrK
+      if (ptr.pulse > 0.005) {
+        ptr.pulse *= Math.exp(-2.6 * dt)
+      } else {
+        ptr.pulse = 0
+      }
 
       const rotY = reducedMotion ? 0 : ptr.smoothX * 0.2
       const rotX = reducedMotion ? 0 : -ptr.smoothY * 0.15
@@ -960,13 +973,16 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
           ctx.stroke()
         }
 
-        // Luminous golden tip glow sprite
+        // Luminous golden tip glow sprite (surges gently on click/interaction pulse + hover)
+        const pulseWave = ptr.pulse * (0.5 + 0.5 * Math.sin(s.baseAngle * 3 + elapsed * 10))
         const tipSize =
           (7.5 + 10.5 * s.tipGlowBias) *
           ps.projScaleTip *
-          (1 + 0.85 * ps.bloom) *
-          lerp(0.68, 1.15, isStateAWeight)
-        ctx.globalAlpha = clamp01(ps.alpha * (0.48 + 0.42 * ps.bloom + 0.25 * isStateAWeight))
+          (1 + 0.85 * ps.bloom + 0.65 * pulseWave) *
+          lerp(0.72, 1.18, isStateAWeight)
+        ctx.globalAlpha = clamp01(
+          ps.alpha * (0.5 + 0.42 * ps.bloom + 0.35 * pulseWave + 0.25 * isStateAWeight),
+        )
         ctx.drawImage(tipGlowSprite, sx[4] - tipSize, sy[4] - tipSize, tipSize * 2, tipSize * 2)
       }
 
@@ -1030,6 +1046,7 @@ export function PrompterIrisCanvas({ scrollMotionRef, className = '' }: Prompter
       window.removeEventListener('resize', rebuildSize)
       window.removeEventListener('pointermove', onPointerMove)
       window.removeEventListener('pointerleave', onPointerLeave)
+      window.removeEventListener('pointerdown', onPointerDown)
       reducedMotionQuery.removeEventListener('change', onMotionChange)
     }
   }, [scrollMotionRef])

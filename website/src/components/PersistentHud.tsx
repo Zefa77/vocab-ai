@@ -50,7 +50,7 @@ export function PersistentHud({ activeStage, onSelectStage }: PersistentHudProps
               type="button"
               onClick={() => onSelectStage(stage.index)}
               aria-current={isActive ? 'step' : undefined}
-              className={`relative inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 sm:px-4.5 py-1.5 text-[12.5px] sm:text-[13.5px] font-semibold tracking-[-0.01em] border-0 cursor-pointer transition-all duration-200 ${
+              className={`pressable relative inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 sm:px-4.5 py-1.5 text-[12.5px] sm:text-[13.5px] font-semibold tracking-[-0.01em] border-0 cursor-pointer ${
                 isActive
                   ? 'bg-[#241B14] text-[#FAF6F0] shadow-[0_6px_16px_-6px_rgba(36,27,20,0.55)]'
                   : 'bg-transparent text-[#534940] hover:text-[#221D19] hover:bg-[#241B14]/[0.06]'

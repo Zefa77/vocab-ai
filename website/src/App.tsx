@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Check, Copy } from 'lucide-react'
+import { Check, Copy, Sparkles } from 'lucide-react'
 import { AITelemetryOverlay } from '@/components/AITelemetryOverlay'
+import { HeroLiveTicker } from '@/components/HeroLiveTicker'
 import { PersistentHud } from '@/components/PersistentHud'
 import { PrompterIrisCanvas } from '@/components/PrompterIrisCanvas'
 import type { ScrollMotionState } from '@/components/PrompterIrisCanvas'
@@ -9,7 +10,8 @@ import {
   OLLAMA_SETUP_COMMANDS,
   PROMPTER_EXAMPLES,
 } from '@/data/prompterData'
-import type { StageIndex } from '@/data/prompterData'
+import type { ExampleMode, StageIndex } from '@/data/prompterData'
+import { simulateLiveSharpener } from '@/lib/liveSharpener'
 
 function clamp(v: number, min: number, max: number): number {
   return v < min ? min : v > max ? max : v
@@ -48,8 +50,11 @@ export function App() {
 
   const [activeStage, setActiveStage] = useState<StageIndex>(0)
   const [selectedExampleId, setSelectedExampleId] = useState<string>(PROMPTER_EXAMPLES[0].id)
+  const [customDraft, setCustomDraft] = useState<string>('')
+  const [isCustomMode, setIsCustomMode] = useState(false)
   const [showUntunedBase, setShowUntunedBase] = useState(false)
   const [copiedSetup, setCopiedSetup] = useState(false)
+  const [copiedOutput, setCopiedOutput] = useState(false)
 
   const activeStageRef = useRef<StageIndex>(0)
 
@@ -202,6 +207,22 @@ export function App() {
   const selectedExample =
     PROMPTER_EXAMPLES.find((ex) => ex.id === selectedExampleId) ?? PROMPTER_EXAMPLES[0]
 
+  const activeMode: ExampleMode = selectedExample.mode
+  const liveResult = isCustomMode ? simulateLiveSharpener(customDraft, activeMode) : null
+  const displayedOutput = liveResult ? liveResult.upgraded : selectedExample.afterPrompter
+  const displayedTokens = liveResult ? liveResult.protectedTokens : selectedExample.protectedTokens
+  const displayedHighlights = liveResult ? liveResult.highlights : selectedExample.upgradeHighlights
+
+  const handleCopyOutput = async () => {
+    try {
+      await navigator.clipboard.writeText(displayedOutput)
+      setCopiedOutput(true)
+      window.setTimeout(() => setCopiedOutput(false), 1800)
+    } catch {
+      // Clipboard blocked; ignore gracefully
+    }
+  }
+
   const handleCopySetup = async () => {
     try {
       await navigator.clipboard.writeText(OLLAMA_SETUP_COMMANDS.join('\n'))
@@ -258,14 +279,14 @@ export function App() {
               </h1>
             </div>
 
-            {/* Upper-Right Value-Prop Card + Flowing Gradient CTAs (uses the open upper-right space) */}
+            {/* Upper-Right Value-Prop Card + Live Prompt Sharpener Preview + CTAs */}
             <div
-              className={`mt-5 md:mt-0 md:absolute md:right-11 md:top-[24%] max-w-[390px] iris-glass rounded-2xl p-5 sm:p-6 text-left ${
+              className={`mt-5 md:mt-0 md:absolute md:right-11 md:top-[19%] max-w-[410px] iris-glass rounded-2xl p-5 sm:p-6 text-left ${
                 activeStage === 0 ? 'pointer-events-auto' : 'pointer-events-none'
               }`}
               data-interactive-surface="true"
             >
-              <p className="text-[16px] sm:text-[17.5px] font-medium leading-[1.54] text-[#221D19] mb-5 m-0">
+              <p className="text-[16px] sm:text-[17px] font-medium leading-[1.52] text-[#221D19] mb-4 m-0">
                 <strong className="font-bold text-[#241B14] underline decoration-[#E59A2B] decoration-2 underline-offset-4">
                   Prompter v1
                 </strong>{' '}
@@ -276,9 +297,9 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => scrollToStage(2)}
-                  className="iris-cta-primary px-6 py-3 cursor-pointer"
+                  className="iris-cta-primary px-6 py-2.5 cursor-pointer"
                 >
-                  See Examples
+                  Try Live Sharpener
                 </button>
                 <button
                   type="button"
@@ -288,6 +309,7 @@ export function App() {
                   <span className="iris-cta-explore-text">Explore AI ↓</span>
                 </button>
               </div>
+              <HeroLiveTicker onTryLive={() => scrollToStage(2)} />
             </div>
 
             {/* Bottom-Center Downward Scroll Indicator */}
@@ -388,18 +410,41 @@ export function App() {
                 </h2>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setShowUntunedBase((v) => !v)}
-                aria-pressed={showUntunedBase}
-                className={`font-display text-[12.5px] font-semibold px-4 py-1.5 rounded-full border cursor-pointer transition-colors ${
-                  showUntunedBase
-                    ? 'bg-[#241B14] text-[#FFF3D6] border-[#E59A2B]/60'
-                    : 'bg-[#FAF9F6] text-[#8C4D06] border-[#E59A2B]/55 hover:bg-[#FFF3D6]/75'
-                }`}
-              >
-                {showUntunedBase ? 'Showing Untuned Base' : 'Compare Untuned Base'}
-              </button>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (!isCustomMode) {
+                      setCustomDraft(selectedExample.input)
+                      setIsCustomMode(true)
+                    } else {
+                      setIsCustomMode(false)
+                    }
+                  }}
+                  className={`pressable inline-flex items-center gap-1.5 font-display text-[12.5px] font-semibold px-3.5 py-1.5 rounded-full border cursor-pointer ${
+                    isCustomMode
+                      ? 'bg-[#E59A2B] text-[#1F150E] border-[#B4690E]/50'
+                      : 'bg-[#FFF3D6] text-[#8C4D06] border-[#E59A2B]/60 hover:bg-[#E59A2B]/25'
+                  }`}
+                >
+                  <Sparkles className="w-3.5 h-3.5" />
+                  {isCustomMode ? 'Typing Live' : 'Type Your Own'}
+                </button>
+                {!isCustomMode && (
+                  <button
+                    type="button"
+                    onClick={() => setShowUntunedBase((v) => !v)}
+                    aria-pressed={showUntunedBase}
+                    className={`pressable font-display text-[12.5px] font-semibold px-3.5 py-1.5 rounded-full border cursor-pointer ${
+                      showUntunedBase
+                        ? 'bg-[#241B14] text-[#FFF3D6] border-[#E59A2B]/60'
+                        : 'bg-[#FAF9F6] text-[#8C4D06] border-[#E59A2B]/55 hover:bg-[#FFF3D6]/75'
+                    }`}
+                  >
+                    {showUntunedBase ? 'Showing Untuned Base' : 'Compare Untuned Base'}
+                  </button>
+                )}
+              </div>
             </div>
 
             {/* Popping Mode Selector Pills */}
@@ -416,8 +461,11 @@ export function App() {
                     type="button"
                     role="tab"
                     aria-selected={isSelected}
-                    onClick={() => setSelectedExampleId(ex.id)}
-                    className={`inline-flex items-center gap-1.5 font-display text-[13px] sm:text-[13.5px] font-semibold px-4 py-1.5 rounded-full border cursor-pointer transition-all duration-150 ${
+                    onClick={() => {
+                      setSelectedExampleId(ex.id)
+                      setIsCustomMode(false)
+                    }}
+                    className={`pressable inline-flex items-center gap-1.5 font-display text-[13px] sm:text-[13.5px] font-semibold px-4 py-1.5 rounded-full border cursor-pointer ${
                       isSelected
                         ? 'bg-gradient-to-br from-[#E59A2B] to-[#C97A14] text-[#1F150E] border-[#B4690E]/50 shadow-[0_6px_18px_-4px_rgba(180,105,14,0.45),inset_0_1px_0_rgba(255,243,214,0.6)]'
                         : 'bg-[#F3F0EA] text-[#463B32] border-[#241B14]/12 hover:bg-[#FFF3D6]/80 hover:border-[#E59A2B]/60 hover:text-[#241B14]'
@@ -437,22 +485,40 @@ export function App() {
 
             {/* Before / After Diff Grid — fixed height on desktop so switching tabs never resizes the card */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {/* Raw Draft */}
+              {/* Raw Draft (clickable preset OR live editable playground) */}
               <div className="rounded-xl bg-[#F3F0EA] border border-[#241B14]/12 p-4 sm:p-5 flex flex-col justify-between min-h-[240px] md:h-[310px] overflow-y-auto">
-                <div>
-                  <div className="font-mono-hud text-[10.5px] font-semibold tracking-[0.12em] uppercase text-[#7A6F65] mb-2.5">
-                    Raw Draft
-                  </div>
-                  <p className="text-[15px] sm:text-[16px] leading-[1.58] text-[#221D19] m-0">
-                    {renderWithProtectedTokens(
-                      selectedExample.input,
-                      selectedExample.protectedTokens,
-                      'light',
+                <div className="flex flex-col h-full">
+                  <div className="flex items-center justify-between gap-2 mb-2.5">
+                    <span className="font-mono-hud text-[10.5px] font-semibold tracking-[0.12em] uppercase text-[#7A6F65]">
+                      {isCustomMode ? 'Live Draft · Edit Below' : 'Raw Draft'}
+                    </span>
+                    {isCustomMode && (
+                      <span className="font-mono-hud text-[10px] text-[#8C4D06]">
+                        Wrap code in `backticks` to lock
+                      </span>
                     )}
-                  </p>
+                  </div>
+
+                  {isCustomMode ? (
+                    <textarea
+                      value={customDraft}
+                      onChange={(e) => setCustomDraft(e.target.value)}
+                      placeholder="Try: can u plz make `checkout.ts` faster when hitting https://api.stripe.com/v1"
+                      aria-label="Type your own draft prompt"
+                      className="w-full flex-1 resize-none bg-transparent border-0 p-0 text-[15px] sm:text-[16px] leading-[1.58] text-[#221D19] placeholder:text-[#7A6F65] focus:outline-none"
+                    />
+                  ) : (
+                    <p className="text-[15px] sm:text-[16px] leading-[1.58] text-[#221D19] m-0">
+                      {renderWithProtectedTokens(
+                        selectedExample.input,
+                        selectedExample.protectedTokens,
+                        'light',
+                      )}
+                    </p>
+                  )}
                 </div>
 
-                {showUntunedBase && (
+                {!isCustomMode && showUntunedBase && (
                   <div className="mt-4 pt-3 border-t border-[#241B14]/12">
                     <div className="font-mono-hud text-[10.5px] font-semibold tracking-[0.1em] uppercase text-[#B4690E] mb-1">
                       Untuned Base (Before Training)
@@ -469,26 +535,33 @@ export function App() {
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2.5">
                     <span className="font-mono-hud text-[10.5px] font-semibold tracking-[0.12em] uppercase text-[#F4B854]">
-                      Prompter v1 · {selectedExample.mode}
+                      Prompter v1 · {activeMode}
                     </span>
-                    {selectedExample.protectedTokens.length > 0 && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[#E59A2B]/22 border border-[#E59A2B]/55 px-2.5 py-0.5 font-mono-hud text-[10.5px] font-semibold text-[#FFE4A0]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#FFE4A0]" />
-                        {selectedExample.protectedTokens.length} Protected
-                      </span>
-                    )}
+                    <div className="flex items-center gap-2">
+                      {displayedTokens.length > 0 && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-[#E59A2B]/22 border border-[#E59A2B]/55 px-2.5 py-0.5 font-mono-hud text-[10.5px] font-semibold text-[#FFE4A0]">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#FFE4A0]" />
+                          {displayedTokens.length} Protected
+                        </span>
+                      )}
+                      <button
+                        type="button"
+                        onClick={handleCopyOutput}
+                        aria-label="Copy sharpened prompt"
+                        className="pressable inline-flex items-center gap-1 rounded-full bg-white/10 hover:bg-white/18 border border-white/15 px-2 py-0.5 font-mono-hud text-[10px] text-[#FAF6F0] cursor-pointer"
+                      >
+                        {copiedOutput ? <Check className="w-3 h-3 text-[#FFE4A0]" /> : <Copy className="w-3 h-3" />}
+                        {copiedOutput ? 'Copied' : 'Copy'}
+                      </button>
+                    </div>
                   </div>
                   <p className="text-[15px] sm:text-[16px] leading-[1.58] text-[#FAF6F0] m-0">
-                    {renderWithProtectedTokens(
-                      selectedExample.afterPrompter,
-                      selectedExample.protectedTokens,
-                      'dark',
-                    )}
+                    {renderWithProtectedTokens(displayedOutput, displayedTokens, 'dark')}
                   </p>
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-[#E59A2B]/20 flex flex-wrap gap-1.5">
-                  {selectedExample.upgradeHighlights.map((item) => (
+                  {displayedHighlights.map((item) => (
                     <span
                       key={item}
                       className="font-mono-hud text-[10.5px] px-2.5 py-1 rounded-md bg-[#FFF3D6]/10 border border-[#E59A2B]/28 text-[#F7E7CE]"
